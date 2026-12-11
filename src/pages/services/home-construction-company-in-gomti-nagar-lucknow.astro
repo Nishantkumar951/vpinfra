@@ -1,0 +1,424 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const schemas = [
+  {
+    "@context": "https://schema.org",
+    "@type": "ConstructionBusiness",
+    "name": "V.P. Infra Properties (OPC) Private Limited",
+    "url": "https://vpinfra.co.in/",
+    "logo": "https://vpinfra.co.in/images/logo.jpg",
+    "telephone": "+91 8840069902",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "M 652, Sector M, Ashiyana Colony, Kanpur Road",
+      "addressLocality": "Lucknow",
+      "postalCode": "226012",
+      "addressRegion": "UP",
+      "addressCountry": "IN"
+    },
+    "areaServed": {
+      "@type": "Place",
+      "name": "Gomti Nagar, Lucknow, Uttar Pradesh"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Home Construction",
+    "name": "Home Construction Company in Gomti Nagar, Lucknow",
+    "url": "https://vpinfra.co.in/services/home-construction-company-in-gomti-nagar-lucknow/",
+    "areaServed": {
+      "@type": "Place",
+      "name": "Gomti Nagar, Lucknow, Uttar Pradesh"
+    },
+    "provider": {
+      "@type": "ConstructionBusiness",
+      "name": "V.P. Infra Properties (OPC) Private Limited",
+      "url": "https://vpinfra.co.in/"
+    },
+    "description": "Trusted Home Construction Company in Gomti Nagar, Lucknow. VP Infra builds ISO 9001:2015 turnkey houses and villas with a clear written BOQ. Call 8840069902."
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How Is House Construction Cost Estimated in Gomti Nagar, Lucknow?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "VP Infra begins with a free site visit in Gomti Nagar to check plot dimensions, road levels, and soil bearing depth. Based on your floor layout and chosen cement, steel, tile, and sanitary brand tier, our engineers prepare an itemised written Bill of Quantities before work starts so every structural and finishing stage stays transparent."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I Need LDA OBPAS Approval Before Building a House in Gomti Nagar?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Every residential plot in Gomti Nagar khands requires a sanctioned building plan from the Lucknow Development Authority through the OBPAS portal. We prepare compliant architectural and structural drawings matching permissible ground coverage, front setbacks, and height limits so site work starts smoothly."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why Is Soil Testing Important Near the Gomti Riverfront Khands?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Gomti Nagar sits on Gangetic alluvial soil where groundwater levels can run shallow near the Gomti riverfront. A soil bearing test prevents uneven foundation settlement and dampness in lower walls, especially for G+1 and G+2 houses or homes with stilt parking."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How Long Does Turnkey House Construction Take in Gomti Nagar?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A G+1 independent house of about 3,000 sq ft built up area usually takes 12 to 15 months from excavation to key handover. Monsoon rains can add two to three weeks, so VP Infra shares a month wise schedule and weekly engineer site photos from start to finish."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://vpinfra.co.in/" },
+      { "@type": "ListItem", "position": 2, "name": "Home Construction Company in Lucknow", "item": "https://vpinfra.co.in/services/home-construction-company-in-lucknow/" },
+      { "@type": "ListItem", "position": 3, "name": "Home Construction Company in Gomti Nagar, Lucknow", "item": "https://vpinfra.co.in/services/home-construction-company-in-gomti-nagar-lucknow/" }
+    ]
+  }
+];
+---
+
+<Layout
+  titleOverride="Home Construction Company in Gomti Nagar, Lucknow | VP Infra"
+  description="Trusted Home Construction Company in Gomti Nagar, Lucknow. VP Infra builds ISO 9001:2015 turnkey houses and villas with a clear written BOQ. Call 8840069902."
+>
+  {schemas.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
+
+  <!-- Page Header -->
+  <section class="page-header text-center" style="background-image: linear-gradient(rgba(10, 25, 47, 0.8), rgba(10, 25, 47, 0.8)), url('/images/home-locations/home-construction-gomti-nagar-lucknow.webp');">
+    <div class="container">
+      <h1 class="fade-in-up">Home Construction Company in Gomti Nagar, Lucknow</h1>
+      <p class="fade-in-up mt-4">Custom family houses, duplexes, and turnkey villas built across Gomti Nagar khands with ISO 9001:2015 quality and written BOQ scope.</p>
+    </div>
+  </section>
+
+  <!-- Service Details -->
+  <section class="service-details">
+    <div class="container">
+      <div class="grid gap-8 service-grid">
+        <div class="service-content fade-in-up">
+          <h2 class="section-title" style="text-align: left; margin-bottom: 2rem;">Custom Family Homes Across Gomti Nagar Khands</h2>
+          <p class="mb-4 snapshot">V.P. Infra Properties (OPC) Private Limited is an ISO 9001:2015 certified Home Construction Company in Gomti Nagar, Lucknow, delivering custom houses, duplexes, and villas from soil test to handover. Our team manages drawings, LDA map support, and daily site supervision under one written Bill of Quantities.</p>
+          <p class="mb-4">Plots across Vibhuti Khand, Viraj Khand, Vineet Khand, and the streets near Patrakarpuram vary widely in frontage and setback norms. As an experienced house construction company in Lucknow, we inspect your plot documents and neighbourhood road levels before suggesting a floor plan. That upfront clarity keeps budgets steady and avoids mid build surprises.</p>
+          <p class="mb-4">Whether you are comparing independent house builders in Lucknow for a modern G+1 residence or planning two private floors for parents and children, one engineer stays accountable for steel checks, curing, and finishing schedules until you collect the keys.</p>
+
+          <div class="mt-8">
+            <a href="/contact-us/" class="btn btn-primary">Book a Free Site Visit</a>
+          </div>
+        </div>
+        <div class="service-image fade-in-up" style="animation-delay: 0.2s;">
+          <img src="/images/home-locations/home-construction-gomti-nagar-lucknow.webp" alt="Home Construction Company in Gomti Nagar, Lucknow building a modern G+1 family villa" width="1280" height="853" loading="eager" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Types of Homes -->
+  <section class="alt-section">
+    <div class="container">
+      <h2 class="section-title">Types of Homes We Build in Gomti Nagar</h2>
+      <div class="loc-intro">
+        <p class="snapshot">As trusted residential construction contractors in Lucknow, we design every Gomti Nagar home around family privacy, cross ventilation, and long term structural strength. Every project follows fixed milestone billing and branded material checks.</p>
+      </div>
+      <div class="grid gap-8 build-grid">
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Independent Family Homes</h3>
+            <p class="card-text">Ground floor and G+1 Vastu friendly layouts with generous setbacks, natural daylight, and dedicated car parking.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Luxury Duplex Villas</h3>
+            <p class="card-text">Double height living rooms, internal timber or stone staircases, and modern elevations suited to Vishal Khand and Viraj Khand.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Stilt Plus Floor Residences</h3>
+            <p class="card-text">Covered ground parking with two independent upper floors, separate electric meters, and acoustic privacy walls.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Old Plot Rebuilds</h3>
+            <p class="card-text">Controlled demolition of dated 1990s houses followed by fresh seismic Zone III RCC frames and solar ready roofs.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Soil & Approvals Section -->
+  <section>
+    <div class="container loc-text">
+      <h2 class="section-title">Soil, Map Approvals and Site Execution in Gomti Nagar</h2>
+      <p class="mb-4 snapshot">Gomti Nagar lies along the left bank of the Gomti river, where Gangetic alluvial soil shows bearing capacity around 8 to 12 tonnes per sq m and groundwater can run shallow in lower khands. We run a soil check before finalising footing depth, tie beams, and plinth waterproofing. This upfront planning keeps your house construction cost in Lucknow predictable from excavation to handover.</p>
+      <p class="mb-4">During turnkey house construction in Lucknow, our team coordinates OBPAS filings with Lucknow Development Authority setback and height rules, plans solar ready roof conduits for <a href="/services/solar-installation/" class="inline-link">PM Surya Ghar solar installation</a>, and pours M25 concrete early in summer mornings so slabs cure properly above 40 degrees. You can also explore our citywide <a href="/services/home-construction-company-in-lucknow/" class="inline-link">Lucknow home construction overview</a>, check specialized plans with our <a href="/services/duplex-construction-company-in-lucknow/" class="inline-link">duplex construction service</a>, or read our <a href="/blog/home-construction-company-in-lucknow/" class="inline-link">home construction guide for Lucknow plot owners</a>.</p>
+
+      <div class="nearby">
+        <p>Explore nearby home construction areas:</p>
+        <div class="area-links">
+          <a href="/services/home-construction-company-in-gomti-nagar-extension-lucknow/">Home Construction in Gomti Nagar Extension</a>
+          <a href="/services/home-construction-company-in-indira-nagar-lucknow/">Home Construction in Indira Nagar</a>
+          <a href="/services/home-construction-company-in-hazratganj-lucknow/">Home Construction in Hazratganj</a>
+          <a href="/services/home-construction-company-in-chinhat-lucknow/">Home Construction in Chinhat</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="alt-section">
+    <div class="container">
+      <h2 class="section-title">Frequently Asked Questions About Home Construction in Gomti Nagar</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>How Is House Construction Cost Estimated in Gomti Nagar, Lucknow?</h3>
+          <p>VP Infra begins with a free site visit in Gomti Nagar to check plot dimensions, road levels, and soil bearing depth. Based on your floor layout and chosen cement, steel, tile, and sanitary brand tier, our engineers prepare an itemised written Bill of Quantities before work starts so every structural and finishing stage stays transparent.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Do I Need LDA OBPAS Approval Before Building a House in Gomti Nagar?</h3>
+          <p>Yes. Every residential plot in Gomti Nagar khands requires a sanctioned building plan from the Lucknow Development Authority through the OBPAS portal. We prepare compliant architectural and structural drawings matching permissible ground coverage, front setbacks, and height limits so site work starts smoothly.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Why Is Soil Testing Important Near the Gomti Riverfront Khands?</h3>
+          <p>Gomti Nagar sits on Gangetic alluvial soil where groundwater levels can run shallow near the Gomti riverfront. A soil bearing test prevents uneven foundation settlement and dampness in lower walls, especially for G+1 and G+2 houses or homes with stilt parking.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How Long Does Turnkey House Construction Take in Gomti Nagar?</h3>
+          <p>A G+1 independent house of about 3,000 sq ft built up area usually takes 12 to 15 months from excavation to key handover. Monsoon rains can add two to three weeks, so VP Infra shares a month wise schedule and weekly engineer site photos from start to finish.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Conclusion Section -->
+  <section class="conclusion-section">
+    <div class="container loc-text">
+      <h2 class="section-title">Why Choose Our Home Construction Company in Gomti Nagar, Lucknow</h2>
+      <p class="mb-4">Choosing a dependable Home Construction Company in Gomti Nagar, Lucknow gives your family peace of mind over structural safety, steel grades, and final handover dates. V.P. Infra Properties (OPC) Private Limited brings ISO 9001:2015 processes, MSME registration (UDYAM UP 50 0085926), and local Lucknow engineering offices together under one contract. Call +91 8840069902 to book a free plot inspection and receive an itemised BOQ tailored to your khand and floor plan.</p>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Plan Your Gomti Nagar Home With VP Infra</h2>
+      <p>Share your khand, plot size, and floor requirement. We will inspect your site and send a written Bill of Quantities estimate.</p>
+      <a href="/contact-us/" class="btn btn-primary">Get a Free Quote</a>
+      <p class="phone">Call or WhatsApp +91 8840069902</p>
+    </div>
+  </section>
+
+  <!-- Other Areas -->
+  <section>
+    <div class="container text-center">
+      <h2 class="section-title" style="font-size: 1.8rem;">Other Areas We Serve in Lucknow</h2>
+      <div class="area-links">
+        <a href="/services/home-construction-company-in-gomti-nagar-extension-lucknow/">Gomti Nagar Extension</a>
+        <a href="/services/home-construction-company-in-hazratganj-lucknow/">Hazratganj</a>
+        <a href="/services/home-construction-company-in-aliganj-lucknow/">Aliganj</a>
+        <a href="/services/home-construction-company-in-indira-nagar-lucknow/">Indira Nagar</a>
+        <a href="/services/home-construction-company-in-mahanagar-lucknow/">Mahanagar</a>
+        <a href="/services/home-construction-company-in-jankipuram-lucknow/">Jankipuram</a>
+        <a href="/services/home-construction-company-in-ashiyana-lucknow/">Ashiyana</a>
+        <a href="/services/home-construction-company-in-alambagh-lucknow/">Alambagh</a>
+        <a href="/services/home-construction-company-in-rajajipuram-lucknow/">Rajajipuram</a>
+        <a href="/services/home-construction-company-in-chinhat-lucknow/">Chinhat</a>
+        <a href="/services/home-construction-company-in-faizabad-road-lucknow/">Faizabad Road</a>
+        <a href="/services/home-construction-company-in-sultanpur-road-lucknow/">Sultanpur Road</a>
+        <a href="/services/home-construction-company-in-shaheed-path-lucknow/">Shaheed Path</a>
+        <a href="/services/home-construction-company-in-kanpur-road-lucknow/">Kanpur Road</a>
+        <a href="/services/home-construction-company-in-vrindavan-yojana-lucknow/">Vrindavan Yojana</a>
+        <a href="/services/home-construction-company-in-sushant-golf-city-lucknow/">Sushant Golf City</a>
+        <a href="/services/home-construction-company-in-krishna-nagar-lucknow/">Krishna Nagar</a>
+        <a href="/services/home-construction-company-in-amausi-lucknow/">Amausi</a>
+        <a href="/services/home-construction-company-in-sitapur-road-lucknow/">Sitapur Road</a>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .page-header {
+    background-size: cover;
+    background-position: center;
+    color: var(--text-light);
+    padding: 8rem 0 6rem;
+  }
+  .page-header h1 {
+    color: var(--text-light);
+    font-size: 3.5rem;
+  }
+  .service-grid {
+    grid-template-columns: 3fr 2fr;
+    align-items: center;
+  }
+  @media (max-width: 992px) {
+    .service-grid { grid-template-columns: 1fr; }
+    .page-header h1 { font-size: 2.4rem; }
+  }
+  .service-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: var(--shadow-lg);
+  }
+  .service-content p,
+  .loc-text p,
+  .loc-body,
+  .snapshot,
+  .card-text,
+  .faq-item p,
+  .conclusion-section p {
+    text-align: justify;
+    overflow-wrap: break-word;
+  }
+  .snapshot {
+    border-left: 4px solid var(--primary);
+    padding-left: 1rem;
+    color: var(--secondary);
+    font-weight: 500;
+  }
+  .inline-link {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .alt-section {
+    background: var(--bg-gray);
+  }
+  .loc-intro {
+    max-width: 880px;
+    margin: 0 auto 2.5rem;
+    color: var(--text-gray);
+  }
+  .loc-body {
+    max-width: 900px;
+    margin: 1.5rem auto 0;
+    color: var(--text-gray);
+  }
+  .loc-text {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .build-grid {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  }
+  .build-grid .card-content {
+    padding: 1.75rem;
+  }
+  .build-grid .card-title {
+    border-top: 3px solid var(--primary);
+    padding-top: 1rem;
+  }
+  .build-grid .card-text {
+    margin-bottom: 0;
+  }
+  .faq-list {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    gap: 1.25rem;
+  }
+  .faq-item {
+    background: var(--bg-main);
+    border-radius: 8px;
+    box-shadow: var(--shadow-sm);
+    padding: 1.5rem 1.75rem;
+    border-left: 4px solid var(--primary);
+  }
+  .faq-item h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.6rem;
+  }
+  .faq-item p {
+    color: var(--text-gray);
+  }
+  .cta-banner {
+    background: var(--secondary);
+    color: var(--text-light);
+    text-align: center;
+    padding: 4rem 0;
+  }
+  .cta-banner h2 {
+    color: var(--text-light);
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+  }
+  .cta-banner p {
+    color: #cbd5e1;
+    max-width: 700px;
+    margin: 0 auto 1.75rem;
+  }
+  .cta-banner .phone {
+    margin-top: 1.25rem;
+    color: var(--accent);
+    font-weight: 600;
+  }
+  .area-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    justify-content: center;
+    margin-top: 1.5rem;
+  }
+  .area-links a {
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--bg-gray);
+    background: var(--bg-main);
+    border-radius: 999px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--secondary);
+    box-shadow: var(--shadow-sm);
+  }
+  .area-links a:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+  }
+  .nearby {
+    margin-top: 2rem;
+    text-align: center;
+    color: var(--text-gray);
+  }
+  .nearby p {
+    text-align: center;
+  }
+  .nearby .area-links {
+    margin-top: 0.75rem;
+  }
+
+  @media (max-width: 768px) {
+    .page-header { padding: 4.5rem 0 3.5rem; }
+    .page-header h1 { font-size: 1.95rem; line-height: 1.25; }
+    .cta-banner { padding: 3rem 0; }
+    .cta-banner h2 { font-size: 1.65rem; }
+  }
+  @media (max-width: 640px) {
+    .page-header h1 { font-size: 1.65rem; }
+    .build-grid { grid-template-columns: 1fr; }
+    .faq-item { padding: 1.25rem; }
+    .faq-item h3 { font-size: 1.05rem; }
+    .area-links { gap: 0.5rem; }
+    .area-links a { padding: 0.48rem 0.9rem; font-size: 0.85rem; }
+  }
+  @media (max-width: 480px) {
+    .service-content .btn,
+    .cta-banner .btn {
+      width: 100%;
+    }
+  }
+</style>

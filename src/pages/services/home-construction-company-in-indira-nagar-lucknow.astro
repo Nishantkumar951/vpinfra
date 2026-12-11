@@ -1,0 +1,424 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const schemas = [
+  {
+    "@context": "https://schema.org",
+    "@type": "ConstructionBusiness",
+    "name": "V.P. Infra Properties (OPC) Private Limited",
+    "url": "https://vpinfra.co.in/",
+    "logo": "https://vpinfra.co.in/images/logo.jpg",
+    "telephone": "+91 8840069902",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "M 652, Sector M, Ashiyana Colony, Kanpur Road",
+      "addressLocality": "Lucknow",
+      "postalCode": "226012",
+      "addressRegion": "UP",
+      "addressCountry": "IN"
+    },
+    "areaServed": {
+      "@type": "Place",
+      "name": "Indira Nagar, Lucknow, Uttar Pradesh"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Home Construction",
+    "name": "Home Construction Company in Indira Nagar, Lucknow",
+    "url": "https://vpinfra.co.in/services/home-construction-company-in-indira-nagar-lucknow/",
+    "areaServed": {
+      "@type": "Place",
+      "name": "Indira Nagar, Lucknow, Uttar Pradesh"
+    },
+    "provider": {
+      "@type": "ConstructionBusiness",
+      "name": "V.P. Infra Properties (OPC) Private Limited",
+      "url": "https://vpinfra.co.in/"
+    },
+    "description": "Trusted Home Construction Company in Indira Nagar, Lucknow. VP Infra builds ISO 9001:2015 turnkey houses and duplexes with clear written BOQ. Call 8840069902."
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How Is House Construction Cost Estimated in Indira Nagar, Lucknow?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "VP Infra begins with a free site inspection in Indira Nagar to check plot dimensions, road levels, and soil bearing capacity. Based on your floor layout, multi unit meter planning, and chosen material brand tier, our engineers share an itemised written Bill of Quantities before execution starts."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do Indira Nagar Plots Fall Under UPAVP or LDA Map Approvals?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Indira Nagar includes sectors originally developed by UP Avas Vikas Parishad alongside plots under LDA OBPAS scrutiny. Before designing your house, we verify your sector authority, land use status, ground coverage, and stilt parking rules."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can You Build Separate Rental Floors With Independent Meters in Indira Nagar?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Many homeowners near Bhootnath Market and Munshipulia build a family residence on one level and self contained rental units on upper floors. We design separate staircase access, dedicated electrical distribution boards, and sound insulated partition walls."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How Do You Manage Construction Material on Busy Lanes Near Bhootnath and Munshipulia?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We schedule steel, aggregate, and brick deliveries outside school and market rush hours, stack materials strictly inside plot boundaries, cover scaffolding with safety netting, and clear construction debris regularly so neighbours face minimal inconvenience."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://vpinfra.co.in/" },
+      { "@type": "ListItem", "position": 2, "name": "Home Construction Company in Lucknow", "item": "https://vpinfra.co.in/services/home-construction-company-in-lucknow/" },
+      { "@type": "ListItem", "position": 3, "name": "Home Construction Company in Indira Nagar, Lucknow", "item": "https://vpinfra.co.in/services/home-construction-company-in-indira-nagar-lucknow/" }
+    ]
+  }
+];
+---
+
+<Layout
+  titleOverride="Home Construction Company in Indira Nagar, Lucknow | VP Infra"
+  description="Trusted Home Construction Company in Indira Nagar, Lucknow. VP Infra builds ISO 9001:2015 turnkey houses and duplexes with clear written BOQ. Call 8840069902."
+>
+  {schemas.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
+
+  <!-- Page Header -->
+  <section class="page-header text-center" style="background-image: linear-gradient(rgba(10, 25, 47, 0.8), rgba(10, 25, 47, 0.8)), url('/images/home-locations/home-construction-indira-nagar-lucknow.webp');">
+    <div class="container">
+      <h1 class="fade-in-up">Home Construction Company in Indira Nagar, Lucknow</h1>
+      <p class="fade-in-up mt-4">Turnkey family houses, duplexes, and rental floor residences built across Indira Nagar sectors near Bhootnath and Munshipulia.</p>
+    </div>
+  </section>
+
+  <!-- Service Details -->
+  <section class="service-details">
+    <div class="container">
+      <div class="grid gap-8 service-grid">
+        <div class="service-content fade-in-up">
+          <h2 class="section-title" style="text-align: left; margin-bottom: 2rem;">Family Homes and Duplexes for Indira Nagar Sectors</h2>
+          <p class="mb-4 snapshot">V.P. Infra Properties (OPC) Private Limited is an ISO 9001:2015 certified Home Construction Company in Indira Nagar, Lucknow, delivering custom houses, duplex villas, and two unit family residences from soil testing to key handover. Every build runs on a written Bill of Quantities with clear unit specifications.</p>
+          <p class="mb-4">Indira Nagar stretches from Sector 8 and Lekhraj Market out to Munshipulia and Ring Road, with busy pockets around Bhootnath Market. Many families here balance two goals on one plot: a comfortable home for parents and children plus an independent upper floor for future rental income. As a practical house construction company in Lucknow, we plan separate staircases, plumbing shafts, and meter boards upfront.</p>
+          <p class="mb-4">Homeowners looking for reliable independent house builders in Lucknow often worry about site delays in active residential lanes. Our engineers coordinate early morning material deliveries and clean site stacking so neighbours stay happy throughout construction.</p>
+
+          <div class="mt-8">
+            <a href="/contact-us/" class="btn btn-primary">Book a Free Site Visit</a>
+          </div>
+        </div>
+        <div class="service-image fade-in-up" style="animation-delay: 0.2s;">
+          <img src="/images/home-locations/home-construction-indira-nagar-lucknow.webp" alt="Home Construction Company in Indira Nagar, Lucknow building a turnkey duplex residence" width="1280" height="853" loading="eager" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Types of Homes -->
+  <section class="alt-section">
+    <div class="container">
+      <h2 class="section-title">Types of Homes We Build in Indira Nagar</h2>
+      <div class="loc-intro">
+        <p class="snapshot">As experienced residential construction contractors in Lucknow, we design Indira Nagar homes for high day to day comfort, strong ventilation, and smart parking inside residential sector plots. Every unit is built to seismic Zone III RCC standards.</p>
+      </div>
+      <div class="grid gap-8 build-grid">
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Independent Family Houses</h3>
+            <p class="card-text">Vastu friendly ground floor and G+1 plans with wide drawing rooms, pooja niches, and shaded balconies.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Two Unit Rental Floors</h3>
+            <p class="card-text">Self contained floors with private entries, independent water tanks, and separate power meters for rental income.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Corner Plot Duplexes</h3>
+            <p class="card-text">Bright cross ventilated duplexes built for Sector 14, Sector 18, and Ring Road lanes with covered car parking.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Old Colony House Rebuilds</h3>
+            <p class="card-text">Safe demolition of ageing single storey homes followed by modern multi floor RCC framing and waterproofing.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Soil & Approvals Section -->
+  <section>
+    <div class="container loc-text">
+      <h2 class="section-title">Soil, Map Approvals and Site Execution in Indira Nagar</h2>
+      <p class="mb-4 snapshot">Indira Nagar includes plots governed by UPAVP colony rules alongside sectors under LDA OBPAS regulations, and Gangetic alluvial soil here averages 8 to 12 tonnes per sq m bearing capacity. We verify both soil strength and your sector authority rules before finalising structural drawings. This upfront planning keeps your house construction cost in Lucknow predictable from excavation to handover.</p>
+      <p class="mb-4">During turnkey house construction in Lucknow, our team builds stilt parking cleanly where multi unit plans require it, protects existing neighbour walls during foundation excavation, and installs concealed roof conduits ready for <a href="/services/solar-installation/" class="inline-link">PM Surya Ghar solar installation</a>. You can also explore our citywide <a href="/services/home-construction-company-in-lucknow/" class="inline-link">Lucknow home construction overview</a>, plan multi level layouts with our <a href="/services/duplex-construction-company-in-lucknow/" class="inline-link">duplex construction specialists</a>, or read our <a href="/blog/home-construction-company-in-lucknow/" class="inline-link">complete house building guide for Lucknow</a>.</p>
+
+      <div class="nearby">
+        <p>Explore nearby home construction areas:</p>
+        <div class="area-links">
+          <a href="/services/home-construction-company-in-gomti-nagar-lucknow/">Home Construction in Gomti Nagar</a>
+          <a href="/services/home-construction-company-in-mahanagar-lucknow/">Home Construction in Mahanagar</a>
+          <a href="/services/home-construction-company-in-faizabad-road-lucknow/">Home Construction in Faizabad Road</a>
+          <a href="/services/home-construction-company-in-chinhat-lucknow/">Home Construction in Chinhat</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="alt-section">
+    <div class="container">
+      <h2 class="section-title">Frequently Asked Questions About Home Construction in Indira Nagar</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>How Is House Construction Cost Estimated in Indira Nagar, Lucknow?</h3>
+          <p>VP Infra begins with a free site inspection in Indira Nagar to check plot dimensions, road levels, and soil bearing capacity. Based on your floor layout, multi unit meter planning, and chosen material brand tier, our engineers share an itemised written Bill of Quantities before execution starts.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Do Indira Nagar Plots Fall Under UPAVP or LDA Map Approvals?</h3>
+          <p>Indira Nagar includes sectors originally developed by UP Avas Vikas Parishad alongside plots under LDA OBPAS scrutiny. Before designing your house, we verify your sector authority, land use status, ground coverage, and stilt parking rules.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Can You Build Separate Rental Floors With Independent Meters in Indira Nagar?</h3>
+          <p>Yes. Many homeowners near Bhootnath Market and Munshipulia build a family residence on one level and self contained rental units on upper floors. We design separate staircase access, dedicated electrical distribution boards, and sound insulated partition walls.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How Do You Manage Construction Material on Busy Lanes Near Bhootnath and Munshipulia?</h3>
+          <p>We schedule steel, aggregate, and brick deliveries outside school and market rush hours, stack materials strictly inside plot boundaries, cover scaffolding with safety netting, and clear construction debris regularly so neighbours face minimal inconvenience.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Conclusion Section -->
+  <section class="conclusion-section">
+    <div class="container loc-text">
+      <h2 class="section-title">Why Choose Our Home Construction Company in Indira Nagar, Lucknow</h2>
+      <p class="mb-4">Working with a trusted Home Construction Company in Indira Nagar, Lucknow ensures your family gets honest material quality, neat lane management, and on schedule key handover. V.P. Infra Properties (OPC) Private Limited brings ISO 9001:2015 processes, MSME registration (UDYAM UP 50 0085926), and dedicated Lucknow civil engineers to every residential plot. Call +91 8840069902 today to book a free site assessment and receive a detailed BOQ quote.</p>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Plan Your Indira Nagar Home With VP Infra</h2>
+      <p>Share your sector, plot size, and floor layout needs. We will inspect your site and send a written Bill of Quantities estimate.</p>
+      <a href="/contact-us/" class="btn btn-primary">Get a Free Quote</a>
+      <p class="phone">Call or WhatsApp +91 8840069902</p>
+    </div>
+  </section>
+
+  <!-- Other Areas -->
+  <section>
+    <div class="container text-center">
+      <h2 class="section-title" style="font-size: 1.8rem;">Other Areas We Serve in Lucknow</h2>
+      <div class="area-links">
+        <a href="/services/home-construction-company-in-gomti-nagar-lucknow/">Gomti Nagar</a>
+        <a href="/services/home-construction-company-in-gomti-nagar-extension-lucknow/">Gomti Nagar Extension</a>
+        <a href="/services/home-construction-company-in-hazratganj-lucknow/">Hazratganj</a>
+        <a href="/services/home-construction-company-in-aliganj-lucknow/">Aliganj</a>
+        <a href="/services/home-construction-company-in-mahanagar-lucknow/">Mahanagar</a>
+        <a href="/services/home-construction-company-in-jankipuram-lucknow/">Jankipuram</a>
+        <a href="/services/home-construction-company-in-ashiyana-lucknow/">Ashiyana</a>
+        <a href="/services/home-construction-company-in-alambagh-lucknow/">Alambagh</a>
+        <a href="/services/home-construction-company-in-rajajipuram-lucknow/">Rajajipuram</a>
+        <a href="/services/home-construction-company-in-chinhat-lucknow/">Chinhat</a>
+        <a href="/services/home-construction-company-in-faizabad-road-lucknow/">Faizabad Road</a>
+        <a href="/services/home-construction-company-in-sultanpur-road-lucknow/">Sultanpur Road</a>
+        <a href="/services/home-construction-company-in-shaheed-path-lucknow/">Shaheed Path</a>
+        <a href="/services/home-construction-company-in-kanpur-road-lucknow/">Kanpur Road</a>
+        <a href="/services/home-construction-company-in-vrindavan-yojana-lucknow/">Vrindavan Yojana</a>
+        <a href="/services/home-construction-company-in-sushant-golf-city-lucknow/">Sushant Golf City</a>
+        <a href="/services/home-construction-company-in-krishna-nagar-lucknow/">Krishna Nagar</a>
+        <a href="/services/home-construction-company-in-amausi-lucknow/">Amausi</a>
+        <a href="/services/home-construction-company-in-sitapur-road-lucknow/">Sitapur Road</a>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .page-header {
+    background-size: cover;
+    background-position: center;
+    color: var(--text-light);
+    padding: 8rem 0 6rem;
+  }
+  .page-header h1 {
+    color: var(--text-light);
+    font-size: 3.5rem;
+  }
+  .service-grid {
+    grid-template-columns: 3fr 2fr;
+    align-items: center;
+  }
+  @media (max-width: 992px) {
+    .service-grid { grid-template-columns: 1fr; }
+    .page-header h1 { font-size: 2.4rem; }
+  }
+  .service-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: var(--shadow-lg);
+  }
+  .service-content p,
+  .loc-text p,
+  .loc-body,
+  .snapshot,
+  .card-text,
+  .faq-item p,
+  .conclusion-section p {
+    text-align: justify;
+    overflow-wrap: break-word;
+  }
+  .snapshot {
+    border-left: 4px solid var(--primary);
+    padding-left: 1rem;
+    color: var(--secondary);
+    font-weight: 500;
+  }
+  .inline-link {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .alt-section {
+    background: var(--bg-gray);
+  }
+  .loc-intro {
+    max-width: 880px;
+    margin: 0 auto 2.5rem;
+    color: var(--text-gray);
+  }
+  .loc-body {
+    max-width: 900px;
+    margin: 1.5rem auto 0;
+    color: var(--text-gray);
+  }
+  .loc-text {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .build-grid {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  }
+  .build-grid .card-content {
+    padding: 1.75rem;
+  }
+  .build-grid .card-title {
+    border-top: 3px solid var(--primary);
+    padding-top: 1rem;
+  }
+  .build-grid .card-text {
+    margin-bottom: 0;
+  }
+  .faq-list {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    gap: 1.25rem;
+  }
+  .faq-item {
+    background: var(--bg-main);
+    border-radius: 8px;
+    box-shadow: var(--shadow-sm);
+    padding: 1.5rem 1.75rem;
+    border-left: 4px solid var(--primary);
+  }
+  .faq-item h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.6rem;
+  }
+  .faq-item p {
+    color: var(--text-gray);
+  }
+  .cta-banner {
+    background: var(--secondary);
+    color: var(--text-light);
+    text-align: center;
+    padding: 4rem 0;
+  }
+  .cta-banner h2 {
+    color: var(--text-light);
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+  }
+  .cta-banner p {
+    color: #cbd5e1;
+    max-width: 700px;
+    margin: 0 auto 1.75rem;
+  }
+  .cta-banner .phone {
+    margin-top: 1.25rem;
+    color: var(--accent);
+    font-weight: 600;
+  }
+  .area-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    justify-content: center;
+    margin-top: 1.5rem;
+  }
+  .area-links a {
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--bg-gray);
+    background: var(--bg-main);
+    border-radius: 999px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--secondary);
+    box-shadow: var(--shadow-sm);
+  }
+  .area-links a:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+  }
+  .nearby {
+    margin-top: 2rem;
+    text-align: center;
+    color: var(--text-gray);
+  }
+  .nearby p {
+    text-align: center;
+  }
+  .nearby .area-links {
+    margin-top: 0.75rem;
+  }
+
+  @media (max-width: 768px) {
+    .page-header { padding: 4.5rem 0 3.5rem; }
+    .page-header h1 { font-size: 1.95rem; line-height: 1.25; }
+    .cta-banner { padding: 3rem 0; }
+    .cta-banner h2 { font-size: 1.65rem; }
+  }
+  @media (max-width: 640px) {
+    .page-header h1 { font-size: 1.65rem; }
+    .build-grid { grid-template-columns: 1fr; }
+    .faq-item { padding: 1.25rem; }
+    .faq-item h3 { font-size: 1.05rem; }
+    .area-links { gap: 0.5rem; }
+    .area-links a { padding: 0.48rem 0.9rem; font-size: 0.85rem; }
+  }
+  @media (max-width: 480px) {
+    .service-content .btn,
+    .cta-banner .btn {
+      width: 100%;
+    }
+  }
+</style>

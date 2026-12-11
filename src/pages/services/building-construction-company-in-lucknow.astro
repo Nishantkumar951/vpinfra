@@ -1,16 +1,112 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+
+const schemas = [
+  {
+    "@context": "https://schema.org",
+    "@type": "ConstructionBusiness",
+    "name": "V.P. Infra Properties (OPC) Private Limited",
+    "url": "https://vpinfra.co.in/",
+    "logo": "https://vpinfra.co.in/images/logo.jpg",
+    "telephone": "+91-8840069902",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "M 652, Sector M, Ashiyana Colony, Kanpur Road",
+      "addressLocality": "Lucknow",
+      "postalCode": "226012",
+      "addressRegion": "UP",
+      "addressCountry": "IN"
+    },
+    "areaServed": {
+      "@type": "Place",
+      "name": "Lucknow, Uttar Pradesh"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Building Construction",
+    "name": "Building Construction Company in Lucknow",
+    "url": "https://vpinfra.co.in/services/building-construction-company-in-lucknow/",
+    "areaServed": {
+      "@type": "Place",
+      "name": "Lucknow, Uttar Pradesh"
+    },
+    "provider": {
+      "@type": "ConstructionBusiness",
+      "name": "V.P. Infra Properties (OPC) Private Limited",
+      "url": "https://vpinfra.co.in/"
+    },
+    "description": "Looking for a Building Construction Company in Lucknow? VP Infra delivers ISO 9001:2015 residential and commercial turnkey projects on time. Call 8840069902."
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How Does VP Infra Estimate Building Construction Cost in Lucknow?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Every Lucknow plot differs in soil depth, floor span, parking structure, and material specifications. VP Infra inspects your plot, reviews structural requirements, and delivers a written Bill of Quantities naming cement, steel, plumbing, electrical, and finishing brands before any contract is signed."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How Long Does LDA Building Map Approval Take in Lucknow?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Plots up to 100 sq m can receive quick clearance under OBPAS Fastpass, and plans up to 500 sq m qualify for architect certified filing. Standard multi floor residential and commercial drawings take 45 to 75 days through AutoDCR scrutiny, provided ownership papers and structural reports are complete."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How Do Commercial Building Contractors in Lucknow Handle Fire Safety and Parking?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Buildings above 15 metres or commercial showrooms require dedicated setback widths, basement or stilt parking ratios, staircase width compliance, and a Fire NOC before occupancy. VP Infra integrates these requirements into the structural layout before excavation begins."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How Do I Verify Reliable Turnkey Construction Contractors in Lucknow?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Check the contractor's ISO 9001:2015 certificate, MSME Udyam registration, local office address, and active sites. Insist on a written Bill of Quantities specifying cement and TMT steel brands, plus milestone payments linked to inspected slab stages rather than large upfront advances."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does VP Infra Follow Seismic Zone III Rules for Lucknow Buildings?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Lucknow lies in Seismic Zone III on deep Gangetic alluvial soil, so every VP Infra structure follows IS 1893 and IS 13920 ductile detailing norms. We conduct soil bearing tests and use M25 grade concrete with Fe 500D steel in columns and footings."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://vpinfra.co.in/" },
+      { "@type": "ListItem", "position": 2, "name": "Building Construction Company in Lucknow", "item": "https://vpinfra.co.in/services/building-construction-company-in-lucknow/" }
+    ]
+  }
+];
 ---
 
 <Layout 
-  titleOverride="Top Building construction company in Lucknow | VP Infra"
-  description="VP Infra is the premier Building construction company in Lucknow, delivering top-quality residential and commercial turnkey construction. Contact us today!"
+  titleOverride="Best Building Construction Company in Lucknow | VP Infra"
+  description="Looking for a Building Construction Company in Lucknow? VP Infra delivers ISO 9001:2015 residential and commercial turnkey projects on time. Call 8840069902."
 >
+  {schemas.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
+
   <!-- Page Header -->
-  <section class="page-header text-center" style="background-image: linear-gradient(rgba(10, 25, 47, 0.8), rgba(10, 25, 47, 0.8)), url('/images/building_construction.png');">
+  <section class="page-header text-center" style="background-image: linear-gradient(rgba(10, 25, 47, 0.8), rgba(10, 25, 47, 0.8)), url('/images/building-construction-company-lucknow.webp');">
     <div class="container">
       <h1 class="fade-in-up">Building Construction Company in Lucknow</h1>
-      <p class="fade-in-up mt-4">Creating robust, modern, and aesthetic spaces for residential and commercial needs.</p>
+      <p class="fade-in-up mt-4">Strong, modern residential and commercial spaces engineered for Lucknow plots.</p>
     </div>
   </section>
 
@@ -19,23 +115,73 @@ import Layout from '../../layouts/Layout.astro';
     <div class="container">
       <div class="grid gap-8 service-grid">
         <div class="service-content fade-in-up">
-          <h2 class="section-title" style="text-align: left; margin-bottom: 2rem;">Excellence in Every Brick</h2>
-          <p class="mb-4">At V.P. Infra Properties (OPC) Pvt Ltd., building construction is our core expertise. We transform architectural visions into reality by employing modern construction techniques, rigorous quality control, and top-grade materials. Our ISO 9001:2015 certification reflects our uncompromising dedication to quality.</p>
+          <h2 class="section-title" style="text-align: left; margin-bottom: 2rem;">Excellence in Every Brick and Column</h2>
+          <p class="mb-4 snapshot">V.P. Infra Properties (OPC) Private Limited is an ISO 9001:2015 certified Building Construction Company in Lucknow delivering residential apartments, independent homes, and commercial complexes. Based in Ashiyana Colony, our civil engineers manage soil testing, LDA map sanctions, RCC framing, and turnkey finishing under one written contract.</p>
+          <p class="mb-4">Most construction disputes in Lucknow start with vague verbal promises or sudden scope jumps once the foundation goes up. As an experienced civil construction company in Lucknow, we avoid that completely. Before a single trench is dug on your plot, you receive a clear Bill of Quantities naming the exact cement, TMT steel, brick, pipe, and tile brands going into your building.</p>
+          <p class="mb-4">Whether you are planning a multi storey residential block with our <a href="/services/home-construction-company-in-lucknow/" class="inline-link">home construction</a> division, comparing <a href="/services/turnkey-building-contractors-in-lucknow/" class="inline-link">turnkey construction contractors in Lucknow</a>, or building a showroom through our <a href="/services/commercial-construction-company-in-lucknow/" class="inline-link">commercial construction team</a>, one site engineer stays accountable from excavation to key handover.</p>
           
-          <h3 class="mt-8 mb-4">Our Construction Expertise</h3>
+          <h3 class="mt-8 mb-4">Our Building Construction Expertise</h3>
           <ul class="benefits-list">
-            <li><strong>Residential Projects:</strong> Custom homes, apartments, and housing societies built for comfort and longevity.</li>
-            <li><strong>Commercial Complexes:</strong> Office spaces, showrooms, and retail centers tailored for business efficiency.</li>
-            <li><strong>Turnkey Solutions:</strong> Complete project management from foundation to final finishing and interior works.</li>
-            <li><strong>Safety & Compliance:</strong> Strict adherence to structural safety standards and local building codes.</li>
+            <li><strong>Residential Projects:</strong> Custom houses, builder floors, and multi unit apartment blocks built for lasting comfort.</li>
+            <li><strong>Commercial Complexes:</strong> Office floors, clinics, showrooms, and retail plazas planned for high footfall and parking access.</li>
+            <li><strong>Turnkey Solutions:</strong> Full project execution from soil tests and structural drawings to plastering, flooring, and interiors.</li>
+            <li><strong>Safety and Compliance:</strong> Strict adherence to Seismic Zone III norms, Fire NOC rules, and LDA or UPAVP building byelaws.</li>
           </ul>
 
           <div class="mt-8">
-            <a href="/contact-us" class="btn btn-primary">Start Your Project</a>
+            <a href="/contact-us/" class="btn btn-primary">Start Your Project</a>
           </div>
         </div>
         <div class="service-image fade-in-up" style="animation-delay: 0.2s;">
-          <img src="/images/building_construction.png" alt="Building Construction" />
+          <img src="/images/building-construction-company-lucknow.webp" alt="Building Construction Company in Lucknow by VP Infra showing RCC building site" width="1280" height="853" loading="eager" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6-Stage Quality System (Added Meaningful Section) -->
+  <section class="alt-section engineering-section">
+    <div class="container">
+      <h2 class="section-title">Our Six Stage Engineering and Quality Control System</h2>
+      <div class="loc-intro">
+        <p class="snapshot">Reliable residential building contractors in Lucknow never guess foundation depth or concrete mix ratios. VP Infra follows a six stage engineering protocol tested for Gangetic alluvial soil, shallow riverfront water tables, and hot summer slab curing across every site.</p>
+      </div>
+      <div class="grid gap-8 build-grid">
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">1. Soil Bearing Investigation</h3>
+            <p class="card-text">Lucknow alluvium varies from 8 to 12 tonnes per sq m. We test bearing capacity and water tables before sizing footings or rafts.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">2. LDA OBPAS and NOC Drawings</h3>
+            <p class="card-text">Our architects prepare sanction sets matching LDA or UPAVP ground coverage, setbacks, FAR, and Fire NOC norms above 15 metres.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">3. Seismic Zone III RCC Framing</h3>
+            <p class="card-text">Columns, beams, and shear walls follow IS 1893 and IS 13920 ductile detailing with verified Fe 500D reinforcement steel.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">4. Concrete Cube and Slump Checks</h3>
+            <p class="card-text">We pour M25 grade concrete for structural columns and test sample cubes so compressive strength matches structural drawings.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">5. Waterproofing and Solar Readiness</h3>
+            <p class="card-text">Damp proof plinth courses, bathroom membranes, terrace coatings, and roof conduits ready for future <a href="/services/solar-installation/" class="inline-link">solar installation</a> go in early.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">6. Milestone Audits and Handover</h3>
+            <p class="card-text">As trusted turnkey construction contractors in Lucknow, we complete pressure checks, snag fixes, and hand over all warranty records.</p>
+          </div>
         </div>
       </div>
     </div>
@@ -71,6 +217,52 @@ import Layout from '../../layouts/Layout.astro';
   </div>
   </section>
 
+  <!-- FAQ Section (Added Meaningful Section 3) -->
+  <section class="alt-section">
+    <div class="container">
+      <h2 class="section-title">Frequently Asked Questions About Building Construction in Lucknow</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>How Does VP Infra Estimate Building Construction Cost in Lucknow?</h3>
+          <p>Every Lucknow plot differs in soil depth, floor span, parking structure, and material specifications. VP Infra inspects your plot, reviews structural requirements, and delivers a written Bill of Quantities naming cement, steel, plumbing, electrical, and finishing brands before any contract is signed.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How Long Does LDA Building Map Approval Take in Lucknow?</h3>
+          <p>Plots up to 100 sq m can receive quick clearance under OBPAS Fastpass, and plans up to 500 sq m qualify for architect certified filing. Standard multi floor residential and commercial drawings take 45 to 75 days through AutoDCR scrutiny, provided ownership papers and structural reports are complete.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How Do Commercial Building Contractors in Lucknow Handle Fire Safety and Parking?</h3>
+          <p>Buildings above 15 metres or commercial showrooms require dedicated setback widths, basement or stilt parking ratios, staircase width compliance, and a Fire NOC before occupancy. VP Infra integrates these requirements into the structural layout before excavation begins.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How Do I Verify Reliable Turnkey Construction Contractors in Lucknow?</h3>
+          <p>Check the contractor's ISO 9001:2015 certificate, MSME Udyam registration, local office address, and active sites. Insist on a written Bill of Quantities specifying cement and TMT steel brands, plus milestone payments linked to inspected slab stages rather than large upfront advances.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Does VP Infra Follow Seismic Zone III Rules for Lucknow Buildings?</h3>
+          <p>Yes. Lucknow lies in Seismic Zone III on deep Gangetic alluvial soil, so every VP Infra structure follows IS 1893 and IS 13920 ductile detailing norms. We conduct soil bearing tests and use M25 grade concrete with Fe 500D steel in columns and footings.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Conclusion Section -->
+  <section class="conclusion-section">
+    <div class="container loc-text">
+      <h2 class="section-title">Start Your Project With a Trusted Building Construction Company in Lucknow</h2>
+      <p class="mb-4">Selecting the right Building Construction Company in Lucknow determines how long your structure stays crack free, dry, and valuable for decades. V.P. Infra Properties (OPC) Private Limited pairs MSME accountability (UDYAM UP 50 0085926) and ISO 9001:2015 processes with practical local supervision from our offices in Ashiyana Colony. Whether you want clarity on building construction cost in Lucknow for a custom residence, rental apartments, or a commercial building, explore our <a href="/services/home-construction-company-in-lucknow/" class="inline-link">dedicated home construction services</a> or reach out to schedule a site inspection within 48 hours.</p>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Plan Your Lucknow Building Project With VP Infra</h2>
+      <p>Tell us your plot size, locality, and floor requirement. Our civil engineer will inspect the site and send a written Bill of Quantities estimate.</p>
+      <a href="/contact-us/" class="btn btn-primary">Get a Quote</a>
+      <p class="phone">Call or WhatsApp 8840069902</p>
+    </div>
+  </section>
 </Layout>
 
 <style>
@@ -90,11 +282,34 @@ import Layout from '../../layouts/Layout.astro';
   }
   @media (max-width: 992px) {
     .service-grid { grid-template-columns: 1fr; }
+    .page-header h1 { font-size: 2.4rem; }
   }
   .service-image img {
     width: 100%;
+    height: auto;
     border-radius: 8px;
     box-shadow: var(--shadow-lg);
+  }
+  .service-content p,
+  .loc-text p,
+  .loc-body,
+  .benefits-list li,
+  .card-text,
+  .faq-item p {
+    text-align: justify;
+    overflow-wrap: break-word;
+  }
+  .snapshot {
+    border-left: 4px solid var(--primary);
+    padding-left: 1rem;
+    color: var(--secondary);
+    font-weight: 500;
+    text-align: justify;
+  }
+  .inline-link {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
   }
   .benefits-list {
     list-style: none;
@@ -115,17 +330,155 @@ import Layout from '../../layouts/Layout.astro';
   .benefits-list strong {
     color: var(--secondary);
   }
-
-  .locations-section{background:var(--bg-gray)}
-  .locations-section .loc-intro{max-width:800px;margin:0 auto 3rem;text-align:center;color:var(--text-gray)}
-  .loc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem}
-  @media(max-width:992px){.loc-grid{grid-template-columns:repeat(3,1fr)}}
-  @media(max-width:700px){.loc-grid{grid-template-columns:repeat(2,1fr);gap:1rem}}
-  @media(max-width:420px){.loc-grid{grid-template-columns:1fr}}
-  .loc-card{display:flex;flex-direction:column;align-items:center;text-align:center;background:var(--bg-main);border-radius:8px;padding:1.75rem 1rem;box-shadow:var(--shadow-md);border-bottom:3px solid transparent;transition:var(--transition)}
-  .loc-card:hover{transform:translateY(-8px);box-shadow:var(--shadow-hover);border-bottom-color:var(--primary)}
-  .loc-icon{display:flex;align-items:center;justify-content:center;width:76px;height:76px;border-radius:50%;background:rgba(255,123,0,.1);color:var(--primary);margin-bottom:1rem;transition:var(--transition)}
-  .loc-card:hover .loc-icon{background:var(--primary);color:var(--text-light)}
-  .loc-name{font-family:var(--font-heading);font-weight:700;font-size:1.15rem;color:var(--secondary);line-height:1.25}
-  .loc-sub{margin-top:.4rem;font-size:.85rem;color:var(--text-gray)}
+  .alt-section {
+    background: var(--bg-gray);
+  }
+  .loc-intro {
+    max-width: 880px;
+    margin: 0 auto 2.5rem;
+    color: var(--text-gray);
+  }
+  .loc-body {
+    max-width: 900px;
+    margin: 1.5rem auto 0;
+    color: var(--text-gray);
+  }
+  .loc-text {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .build-grid {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  }
+  .build-grid .card-content {
+    padding: 1.75rem;
+  }
+  .build-grid .card-title {
+    border-top: 3px solid var(--primary);
+    padding-top: 1rem;
+  }
+  .build-grid .card-text {
+    margin-bottom: 0;
+  }
+  .locations-section {
+    background: var(--bg-main);
+  }
+  .locations-section .loc-intro {
+    max-width: 800px;
+    margin: 0 auto 3rem;
+    text-align: center;
+    color: var(--text-gray);
+  }
+  .loc-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+  }
+  @media (max-width: 992px) { .loc-grid { grid-template-columns: repeat(3, 1fr); } }
+  @media (max-width: 700px) { .loc-grid { grid-template-columns: repeat(2, 1fr); gap: 1rem; } }
+  @media (max-width: 420px) { .loc-grid { grid-template-columns: 1fr; } }
+  .loc-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background: var(--bg-gray);
+    border-radius: 8px;
+    padding: 1.75rem 1rem;
+    box-shadow: var(--shadow-md);
+    border-bottom: 3px solid transparent;
+    transition: var(--transition);
+  }
+  .loc-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-hover);
+    border-bottom-color: var(--primary);
+  }
+  .loc-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 76px;
+    height: 76px;
+    border-radius: 50%;
+    background: rgba(255, 123, 0, 0.1);
+    color: var(--primary);
+    margin-bottom: 1rem;
+    transition: var(--transition);
+  }
+  .loc-card:hover .loc-icon {
+    background: var(--primary);
+    color: var(--text-light);
+  }
+  .loc-name {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 1.15rem;
+    color: var(--secondary);
+    line-height: 1.25;
+  }
+  .loc-sub {
+    margin-top: 0.4rem;
+    font-size: 0.85rem;
+    color: var(--text-gray);
+  }
+  .faq-list {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    gap: 1.25rem;
+  }
+  .faq-item {
+    background: var(--bg-main);
+    border-radius: 8px;
+    box-shadow: var(--shadow-sm);
+    padding: 1.5rem 1.75rem;
+    border-left: 4px solid var(--primary);
+  }
+  .faq-item h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.6rem;
+  }
+  .faq-item p {
+    color: var(--text-gray);
+  }
+  .cta-banner {
+    background: var(--secondary);
+    color: var(--text-light);
+    text-align: center;
+    padding: 4rem 0;
+  }
+  .cta-banner h2 {
+    color: var(--text-light);
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+  }
+  .cta-banner p {
+    color: #cbd5e1;
+    max-width: 700px;
+    margin: 0 auto 1.75rem;
+  }
+  .cta-banner .phone {
+    margin-top: 1.25rem;
+    color: var(--accent);
+    font-weight: 600;
+  }
+  @media (max-width: 768px) {
+    .page-header { padding: 4.5rem 0 3.5rem; }
+    .page-header h1 { font-size: 1.95rem; line-height: 1.25; }
+    .cta-banner { padding: 3rem 0; }
+    .cta-banner h2 { font-size: 1.65rem; }
+  }
+  @media (max-width: 640px) {
+    .page-header h1 { font-size: 1.65rem; }
+    .build-grid { grid-template-columns: 1fr; }
+    .faq-item { padding: 1.25rem; }
+    .faq-item h3 { font-size: 1.05rem; }
+  }
+  @media (max-width: 480px) {
+    .service-content .btn,
+    .cta-banner .btn {
+      width: 100%;
+    }
+  }
 </style>

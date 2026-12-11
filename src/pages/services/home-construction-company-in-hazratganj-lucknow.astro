@@ -1,0 +1,424 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const schemas = [
+  {
+    "@context": "https://schema.org",
+    "@type": "ConstructionBusiness",
+    "name": "V.P. Infra Properties (OPC) Private Limited",
+    "url": "https://vpinfra.co.in/",
+    "logo": "https://vpinfra.co.in/images/logo.jpg",
+    "telephone": "+91 8840069902",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "M 652, Sector M, Ashiyana Colony, Kanpur Road",
+      "addressLocality": "Lucknow",
+      "postalCode": "226012",
+      "addressRegion": "UP",
+      "addressCountry": "IN"
+    },
+    "areaServed": {
+      "@type": "Place",
+      "name": "Hazratganj, Lucknow, Uttar Pradesh"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Home Construction",
+    "name": "Home Construction Company in Hazratganj, Lucknow",
+    "url": "https://vpinfra.co.in/services/home-construction-company-in-hazratganj-lucknow/",
+    "areaServed": {
+      "@type": "Place",
+      "name": "Hazratganj, Lucknow, Uttar Pradesh"
+    },
+    "provider": {
+      "@type": "ConstructionBusiness",
+      "name": "V.P. Infra Properties (OPC) Private Limited",
+      "url": "https://vpinfra.co.in/"
+    },
+    "description": "Trusted Home Construction Company in Hazratganj, Lucknow. VP Infra builds ISO 9001:2015 custom houses and rebuilds with a clear written BOQ. Call 8840069902."
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Who Is a Trusted Home Construction Company in Hazratganj, Lucknow?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "V.P. Infra Properties (OPC) Private Limited is an ISO 9001:2015 certified Home Construction Company in Hazratganj, Lucknow, handling custom houses, full rebuilds, and structural floor additions under written Bill of Quantities agreements. Call 8840069902 to book a plot assessment."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How Do You Manage Demolition and Rebuilding on Tight Hazratganj Plots?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We survey neighbouring party walls first, brace adjoining structures where needed, and dismantle old brickwork in planned stages. Construction materials arrive in compact off peak loads so narrow lanes near Ashok Marg, Park Road, and Lalbagh stay clear."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I Add an Upper Floor to an Old House in Hazratganj?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Only after a structural audit. Many central Lucknow bungalows sit on load bearing walls without modern RCC columns. We inspect footing capacity and column health first, then advise whether retrofitting with jacketing or a fresh RCC frame is safer."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How Is House Construction Cost Estimated in Hazratganj, Lucknow?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "VP Infra starts with a free plot and structural inspection in Hazratganj to assess lane access, adjoining party walls, and soil bearing depth. Based on whether you need controlled demolition or fresh construction, plus your floor layout and chosen material brand tier, we prepare an itemised written Bill of Quantities."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://vpinfra.co.in/" },
+      { "@type": "ListItem", "position": 2, "name": "Home Construction Company in Lucknow", "item": "https://vpinfra.co.in/services/home-construction-company-in-lucknow/" },
+      { "@type": "ListItem", "position": 3, "name": "Home Construction Company in Hazratganj, Lucknow", "item": "https://vpinfra.co.in/services/home-construction-company-in-hazratganj-lucknow/" }
+    ]
+  }
+];
+---
+
+<Layout
+  titleOverride="Home Construction Company in Hazratganj, Lucknow | VP Infra"
+  description="Trusted Home Construction Company in Hazratganj, Lucknow. VP Infra builds ISO 9001:2015 custom houses and rebuilds with a clear written BOQ. Call 8840069902."
+>
+  {schemas.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
+
+  <!-- Page Header -->
+  <section class="page-header text-center" style="background-image: linear-gradient(rgba(10, 25, 47, 0.8), rgba(10, 25, 47, 0.8)), url('/images/home-locations/home-construction-hazratganj-lucknow.webp');">
+    <div class="container">
+      <h1 class="fade-in-up">Home Construction Company in Hazratganj, Lucknow</h1>
+      <p class="fade-in-up mt-4">Custom townhouses, heritage plot rebuilds, and multi generation residences built cleanly inside central Lucknow lanes.</p>
+    </div>
+  </section>
+
+  <!-- Service Details -->
+  <section class="service-details">
+    <div class="container">
+      <div class="grid gap-8 service-grid">
+        <div class="service-content fade-in-up">
+          <h2 class="section-title" style="text-align: left; margin-bottom: 2rem;">Custom Houses and Rebuilds for Central Hazratganj Plots</h2>
+          <p class="mb-4 snapshot">V.P. Infra Properties (OPC) Private Limited is an ISO 9001:2015 certified Home Construction Company in Hazratganj, Lucknow, specialising in custom family houses, old bungalow rebuilds, and compact urban residences. We handle structural audits, LDA approvals, and turnkey execution with one accountable site team.</p>
+          <p class="mb-4">Building near Mahatma Gandhi Marg, Ashok Marg, Butler Palace Road, Park Road, or Lalbagh brings real central city constraints. Plots sit tight against occupied homes, parking space is limited, and daytime traffic restricts large delivery trucks. As a seasoned house construction company in Lucknow, we stage material in smaller batches outside peak hours and keep scaffolding covered.</p>
+          <p class="mb-4">Many families comparing independent house builders in Lucknow for Hazratganj already own an older house that needs complete replacement rather than patchwork repairs. We document adjoining walls, check drainage slopes, and lock a clear written Bill of Quantities before starting.</p>
+
+          <div class="mt-8">
+            <a href="/contact-us/" class="btn btn-primary">Book a Free Site Visit</a>
+          </div>
+        </div>
+        <div class="service-image fade-in-up" style="animation-delay: 0.2s;">
+          <img src="/images/home-locations/home-construction-hazratganj-lucknow.webp" alt="Home Construction Company in Hazratganj, Lucknow building a modern urban family residence" width="1280" height="853" loading="eager" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Types of Homes -->
+  <section class="alt-section">
+    <div class="container">
+      <h2 class="section-title">Types of Homes We Build in Hazratganj</h2>
+      <div class="loc-intro">
+        <p class="snapshot">As reliable residential construction contractors in Lucknow, we design Hazratganj homes around quiet interiors, smart vertical light wells, and clean parking layouts. Every build uses branded cement, TMT steel, and acoustic glazing suited to central city streets.</p>
+      </div>
+      <div class="grid gap-8 build-grid">
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Heritage Plot Rebuilds</h3>
+            <p class="card-text">Safe dismantling of ageing masonry bungalows followed by fresh seismic Zone III RCC residences on the same plot.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Compact Urban Townhouses</h3>
+            <p class="card-text">G+1 and G+2 designs with stilt parking, central skylights, and soundproof UPVC windows for busy central lanes.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Multi Generation Family Homes</h3>
+            <p class="card-text">Independent bedroom suites across multiple levels with lift shafts and private lounge areas for joint families.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Structural Floor Additions</h3>
+            <p class="card-text">Tested upper floor extensions with column jacketing where existing foundations and sanctioned norms allow added height.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Soil & Approvals Section -->
+  <section>
+    <div class="container loc-text">
+      <h2 class="section-title">Soil, Map Approvals and Site Execution in Hazratganj</h2>
+      <p class="mb-4 snapshot">Older Hazratganj plots often carry shared party walls, shallow old brick foundations, and specific LDA facade or heritage zone guidelines. Before drafting drawings, our engineers verify Gangetic alluvial soil bearing capacity and inspect neighbouring structures to protect every adjoining wall. This upfront planning keeps your house construction cost in Lucknow predictable from excavation to handover.</p>
+      <p class="mb-4">For smooth turnkey house construction in Lucknow, we schedule concrete pours and debris removal early in the morning near Hazratganj Metro and Ashok Marg, while keeping roof layouts ready for <a href="/services/solar-installation/" class="inline-link">PM Surya Ghar solar installation</a>. You can also compare citywide packages on our <a href="/services/home-construction-company-in-lucknow/" class="inline-link">Lucknow home construction page</a>, review multi level layouts with our <a href="/services/duplex-construction-company-in-lucknow/" class="inline-link">duplex construction team</a>, or read our <a href="/blog/home-construction-company-in-lucknow/" class="inline-link">home construction planning guide</a>.</p>
+
+      <div class="nearby">
+        <p>Explore nearby home construction areas:</p>
+        <div class="area-links">
+          <a href="/services/home-construction-company-in-mahanagar-lucknow/">Home Construction in Mahanagar</a>
+          <a href="/services/home-construction-company-in-aliganj-lucknow/">Home Construction in Aliganj</a>
+          <a href="/services/home-construction-company-in-gomti-nagar-lucknow/">Home Construction in Gomti Nagar</a>
+          <a href="/services/home-construction-company-in-indira-nagar-lucknow/">Home Construction in Indira Nagar</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="alt-section">
+    <div class="container">
+      <h2 class="section-title">Frequently Asked Questions About Home Construction in Hazratganj</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>Who Is a Trusted Home Construction Company in Hazratganj, Lucknow?</h3>
+          <p>V.P. Infra Properties (OPC) Private Limited is an ISO 9001:2015 certified Home Construction Company in Hazratganj, Lucknow, handling custom houses, full rebuilds, and structural floor additions under written Bill of Quantities agreements. Call 8840069902 to book a plot assessment.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How Do You Manage Demolition and Rebuilding on Tight Hazratganj Plots?</h3>
+          <p>We survey neighbouring party walls first, brace adjoining structures where needed, and dismantle old brickwork in planned stages. Construction materials arrive in compact off peak loads so narrow lanes near Ashok Marg, Park Road, and Lalbagh stay clear.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Can I Add an Upper Floor to an Old House in Hazratganj?</h3>
+          <p>Only after a structural audit. Many central Lucknow bungalows sit on load bearing walls without modern RCC columns. We inspect footing capacity and column health first, then advise whether retrofitting with jacketing or a fresh RCC frame is safer.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How Is House Construction Cost Estimated in Hazratganj, Lucknow?</h3>
+          <p>VP Infra starts with a free plot and structural inspection in Hazratganj to assess lane access, adjoining party walls, and soil bearing depth. Based on whether you need controlled demolition or fresh construction, plus your floor layout and chosen material brand tier, we prepare an itemised written Bill of Quantities.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Conclusion Section -->
+  <section class="conclusion-section">
+    <div class="container loc-text">
+      <h2 class="section-title">Why Choose Our Home Construction Company in Hazratganj, Lucknow</h2>
+      <p class="mb-4">Selecting an organised Home Construction Company in Hazratganj, Lucknow matters when tight lanes, shared walls, and heritage zone rules leave no margin for guesswork. V.P. Infra Properties (OPC) Private Limited combines ISO 9001:2015 quality control, MSME registration (UDYAM UP 50 0085926), and local civil engineers who oversee every slab and finishing detail. Call +91 8840069902 to schedule a site check and receive a clear written BOQ.</p>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Plan Your Hazratganj Home With VP Infra</h2>
+      <p>Tell us whether you are rebuilding an old plot or building fresh. We will inspect your site and send a written BOQ estimate.</p>
+      <a href="/contact-us/" class="btn btn-primary">Get a Free Quote</a>
+      <p class="phone">Call or WhatsApp +91 8840069902</p>
+    </div>
+  </section>
+
+  <!-- Other Areas -->
+  <section>
+    <div class="container text-center">
+      <h2 class="section-title" style="font-size: 1.8rem;">Other Areas We Serve in Lucknow</h2>
+      <div class="area-links">
+        <a href="/services/home-construction-company-in-gomti-nagar-lucknow/">Gomti Nagar</a>
+        <a href="/services/home-construction-company-in-gomti-nagar-extension-lucknow/">Gomti Nagar Extension</a>
+        <a href="/services/home-construction-company-in-aliganj-lucknow/">Aliganj</a>
+        <a href="/services/home-construction-company-in-indira-nagar-lucknow/">Indira Nagar</a>
+        <a href="/services/home-construction-company-in-mahanagar-lucknow/">Mahanagar</a>
+        <a href="/services/home-construction-company-in-jankipuram-lucknow/">Jankipuram</a>
+        <a href="/services/home-construction-company-in-ashiyana-lucknow/">Ashiyana</a>
+        <a href="/services/home-construction-company-in-alambagh-lucknow/">Alambagh</a>
+        <a href="/services/home-construction-company-in-rajajipuram-lucknow/">Rajajipuram</a>
+        <a href="/services/home-construction-company-in-chinhat-lucknow/">Chinhat</a>
+        <a href="/services/home-construction-company-in-faizabad-road-lucknow/">Faizabad Road</a>
+        <a href="/services/home-construction-company-in-sultanpur-road-lucknow/">Sultanpur Road</a>
+        <a href="/services/home-construction-company-in-shaheed-path-lucknow/">Shaheed Path</a>
+        <a href="/services/home-construction-company-in-kanpur-road-lucknow/">Kanpur Road</a>
+        <a href="/services/home-construction-company-in-vrindavan-yojana-lucknow/">Vrindavan Yojana</a>
+        <a href="/services/home-construction-company-in-sushant-golf-city-lucknow/">Sushant Golf City</a>
+        <a href="/services/home-construction-company-in-krishna-nagar-lucknow/">Krishna Nagar</a>
+        <a href="/services/home-construction-company-in-amausi-lucknow/">Amausi</a>
+        <a href="/services/home-construction-company-in-sitapur-road-lucknow/">Sitapur Road</a>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .page-header {
+    background-size: cover;
+    background-position: center;
+    color: var(--text-light);
+    padding: 8rem 0 6rem;
+  }
+  .page-header h1 {
+    color: var(--text-light);
+    font-size: 3.5rem;
+  }
+  .service-grid {
+    grid-template-columns: 3fr 2fr;
+    align-items: center;
+  }
+  @media (max-width: 992px) {
+    .service-grid { grid-template-columns: 1fr; }
+    .page-header h1 { font-size: 2.4rem; }
+  }
+  .service-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: var(--shadow-lg);
+  }
+  .service-content p,
+  .loc-text p,
+  .loc-body,
+  .snapshot,
+  .card-text,
+  .faq-item p,
+  .conclusion-section p {
+    text-align: justify;
+    overflow-wrap: break-word;
+  }
+  .snapshot {
+    border-left: 4px solid var(--primary);
+    padding-left: 1rem;
+    color: var(--secondary);
+    font-weight: 500;
+  }
+  .inline-link {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .alt-section {
+    background: var(--bg-gray);
+  }
+  .loc-intro {
+    max-width: 880px;
+    margin: 0 auto 2.5rem;
+    color: var(--text-gray);
+  }
+  .loc-body {
+    max-width: 900px;
+    margin: 1.5rem auto 0;
+    color: var(--text-gray);
+  }
+  .loc-text {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .build-grid {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  }
+  .build-grid .card-content {
+    padding: 1.75rem;
+  }
+  .build-grid .card-title {
+    border-top: 3px solid var(--primary);
+    padding-top: 1rem;
+  }
+  .build-grid .card-text {
+    margin-bottom: 0;
+  }
+  .faq-list {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    gap: 1.25rem;
+  }
+  .faq-item {
+    background: var(--bg-main);
+    border-radius: 8px;
+    box-shadow: var(--shadow-sm);
+    padding: 1.5rem 1.75rem;
+    border-left: 4px solid var(--primary);
+  }
+  .faq-item h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.6rem;
+  }
+  .faq-item p {
+    color: var(--text-gray);
+  }
+  .cta-banner {
+    background: var(--secondary);
+    color: var(--text-light);
+    text-align: center;
+    padding: 4rem 0;
+  }
+  .cta-banner h2 {
+    color: var(--text-light);
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+  }
+  .cta-banner p {
+    color: #cbd5e1;
+    max-width: 700px;
+    margin: 0 auto 1.75rem;
+  }
+  .cta-banner .phone {
+    margin-top: 1.25rem;
+    color: var(--accent);
+    font-weight: 600;
+  }
+  .area-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    justify-content: center;
+    margin-top: 1.5rem;
+  }
+  .area-links a {
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--bg-gray);
+    background: var(--bg-main);
+    border-radius: 999px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--secondary);
+    box-shadow: var(--shadow-sm);
+  }
+  .area-links a:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+  }
+  .nearby {
+    margin-top: 2rem;
+    text-align: center;
+    color: var(--text-gray);
+  }
+  .nearby p {
+    text-align: center;
+  }
+  .nearby .area-links {
+    margin-top: 0.75rem;
+  }
+
+  @media (max-width: 768px) {
+    .page-header { padding: 4.5rem 0 3.5rem; }
+    .page-header h1 { font-size: 1.95rem; line-height: 1.25; }
+    .cta-banner { padding: 3rem 0; }
+    .cta-banner h2 { font-size: 1.65rem; }
+  }
+  @media (max-width: 640px) {
+    .page-header h1 { font-size: 1.65rem; }
+    .build-grid { grid-template-columns: 1fr; }
+    .faq-item { padding: 1.25rem; }
+    .faq-item h3 { font-size: 1.05rem; }
+    .area-links { gap: 0.5rem; }
+    .area-links a { padding: 0.48rem 0.9rem; font-size: 0.85rem; }
+  }
+  @media (max-width: 480px) {
+    .service-content .btn,
+    .cta-banner .btn {
+      width: 100%;
+    }
+  }
+</style>

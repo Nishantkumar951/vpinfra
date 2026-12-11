@@ -1,0 +1,424 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const schemas = [
+  {
+    "@context": "https://schema.org",
+    "@type": "ConstructionBusiness",
+    "name": "V.P. Infra Properties (OPC) Private Limited",
+    "url": "https://vpinfra.co.in/",
+    "logo": "https://vpinfra.co.in/images/logo.jpg",
+    "telephone": "+91 8840069902",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "M 652, Sector M, Ashiyana Colony, Kanpur Road",
+      "addressLocality": "Lucknow",
+      "postalCode": "226012",
+      "addressRegion": "UP",
+      "addressCountry": "IN"
+    },
+    "areaServed": {
+      "@type": "Place",
+      "name": "Aliganj, Lucknow, Uttar Pradesh"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Home Construction",
+    "name": "Home Construction Company in Aliganj, Lucknow",
+    "url": "https://vpinfra.co.in/services/home-construction-company-in-aliganj-lucknow/",
+    "areaServed": {
+      "@type": "Place",
+      "name": "Aliganj, Lucknow, Uttar Pradesh"
+    },
+    "provider": {
+      "@type": "ConstructionBusiness",
+      "name": "V.P. Infra Properties (OPC) Private Limited",
+      "url": "https://vpinfra.co.in/"
+    },
+    "description": "Hire a trusted Home Construction Company in Aliganj, Lucknow. VP Infra builds ISO 9001:2015 custom homes and rebuilds with clear written BOQ. Call 8840069902."
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Should I Rebuild or Add a Floor to My Old House in Aliganj?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Our engineer inspects column dimensions, footing depth, and steel condition first. If existing slabs and columns are sound, a floor addition saves money. If the 30 year old structure shows damp corrosion or weak brick walls, a fresh RCC rebuild is safer and offers better long term value."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How Do You Protect Neighbouring Shared Walls During Demolition in Aliganj?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Before dismantling starts in lettered sectors near Kapoorthala or Purania, we photograph adjoining walls, disconnect common masonry cleanly using manual cutting tools, and install timber or steel props wherever support is needed."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How Is House Construction Cost Estimated in Aliganj, Lucknow?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "VP Infra conducts a free site visit in Aliganj to inspect existing structures, party walls, and soil bearing capacity before drafting a plan. Depending on your floor layout, foundation depth, and chosen material brand tier, our engineers provide an itemised written Bill of Quantities covering every build stage."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How Does LDA Approval Work for Rebuilding in Aliganj Sectors?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Rebuilding an old residential house in Aliganj requires a fresh map sanction through the OBPAS portal under LDA or UPAVP colony guidelines, depending on your sector. We prepare compliant drawings matching setbacks, FAR, and parking norms."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://vpinfra.co.in/" },
+      { "@type": "ListItem", "position": 2, "name": "Home Construction Company in Lucknow", "item": "https://vpinfra.co.in/services/home-construction-company-in-lucknow/" },
+      { "@type": "ListItem", "position": 3, "name": "Home Construction Company in Aliganj, Lucknow", "item": "https://vpinfra.co.in/services/home-construction-company-in-aliganj-lucknow/" }
+    ]
+  }
+];
+---
+
+<Layout
+  titleOverride="Home Construction Company in Aliganj, Lucknow | VP Infra"
+  description="Hire a trusted Home Construction Company in Aliganj, Lucknow. VP Infra builds ISO 9001:2015 custom homes and rebuilds with clear written BOQ. Call 8840069902."
+>
+  {schemas.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
+
+  <!-- Page Header -->
+  <section class="page-header text-center" style="background-image: linear-gradient(rgba(10, 25, 47, 0.8), rgba(10, 25, 47, 0.8)), url('/images/home-locations/home-construction-aliganj-lucknow.webp');">
+    <div class="container">
+      <h1 class="fade-in-up">Home Construction Company in Aliganj, Lucknow</h1>
+      <p class="fade-in-up mt-4">New family homes, safe old house rebuilds, and structural floor additions across Aliganj sectors near Kapoorthala and Purania.</p>
+    </div>
+  </section>
+
+  <!-- Service Details -->
+  <section class="service-details">
+    <div class="container">
+      <div class="grid gap-8 service-grid">
+        <div class="service-content fade-in-up">
+          <h2 class="section-title" style="text-align: left; margin-bottom: 2rem;">New Homes and Safe Rebuilds Across Aliganj Sectors</h2>
+          <p class="mb-4 snapshot">V.P. Infra Properties (OPC) Private Limited is an ISO 9001:2015 certified Home Construction Company in Aliganj, Lucknow, helping homeowners replace ageing houses, build new G+1 residences, and add tested upper floors. Every build runs on a written Bill of Quantities with strict site supervision.</p>
+          <p class="mb-4">Across Sector A to Sector Q, the lanes around Kapoorthala, Purania, and Kendriya Bhawan mostly hold 30 to 40 year old homes sitting close to occupied neighbours. As a reliable house construction company in Lucknow, we inspect the existing foundation before recommending either a floor addition or a clean rebuild.</p>
+          <p class="mb-4">Homeowners comparing independent house builders in Lucknow for settled Aliganj blocks need careful party wall protection and narrow lane material planning. We document adjoining houses beforehand, stage compact loads, and keep construction debris moving out daily.</p>
+
+          <div class="mt-8">
+            <a href="/contact-us/" class="btn btn-primary">Book a Free Site Visit</a>
+          </div>
+        </div>
+        <div class="service-image fade-in-up" style="animation-delay: 0.2s;">
+          <img src="/images/home-locations/home-construction-aliganj-lucknow.webp" alt="Home Construction Company in Aliganj, Lucknow building an independent G+1 house" width="1280" height="853" loading="eager" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Types of Homes -->
+  <section class="alt-section">
+    <div class="container">
+      <h2 class="section-title">Types of Homes We Build in Aliganj</h2>
+      <div class="loc-intro">
+        <p class="snapshot">As dedicated residential construction contractors in Lucknow, we tailor every Aliganj build to settled neighbourhood lanes, family privacy, and low maintenance exteriors. All work follows seismic Zone III norms and written stage schedules.</p>
+      </div>
+      <div class="grid gap-8 build-grid">
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Old House Demolition and Rebuilds</h3>
+            <p class="card-text">Controlled dismantling with shared wall bracing followed by a fresh earthquake resistant RCC frame and damp proof plinth.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Ground Plus One Family Homes</h3>
+            <p class="card-text">Comfortable ground suites for elders and bright upper bedrooms for children with internal car parking.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Structural Floor Additions</h3>
+            <p class="card-text">First or second floor extensions using lightweight AAC blocks after load testing existing columns and footings.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Turnkey Duplex Residences</h3>
+            <p class="card-text">Complete architecture, plumbing, concealed FR wiring, modular kitchen readiness, and painting under one contract.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Soil & Approvals Section -->
+  <section>
+    <div class="container loc-text">
+      <h2 class="section-title">Soil, Map Approvals and Site Execution in Aliganj</h2>
+      <p class="mb-4 snapshot">Older Aliganj houses rarely come with original soil test records, and decades of garden watering or old soak pits can soften upper Gangetic alluvial layers. We test bearing capacity before laying new footings and verify shared boundary walls so neighbours remain protected. This upfront planning keeps your house construction cost in Lucknow predictable from excavation to handover.</p>
+      <p class="mb-4">Whether your sector falls under LDA or UPAVP map jurisdiction, our turnkey house construction in Lucknow covers compliant OBPAS drawings, three layer plinth waterproofing, and solar ready roof conduits for <a href="/services/solar-installation/" class="inline-link">PM Surya Ghar solar installation</a>. You can also compare citywide specifications on our <a href="/services/home-construction-company-in-lucknow/" class="inline-link">Lucknow home construction page</a>, explore multi level homes with our <a href="/services/duplex-construction-company-in-lucknow/" class="inline-link">duplex construction service</a>, or check contract tips in our <a href="/blog/home-construction-company-in-lucknow/" class="inline-link">Lucknow home building guide</a>.</p>
+
+      <div class="nearby">
+        <p>Explore nearby home construction areas:</p>
+        <div class="area-links">
+          <a href="/services/home-construction-company-in-mahanagar-lucknow/">Home Construction in Mahanagar</a>
+          <a href="/services/home-construction-company-in-jankipuram-lucknow/">Home Construction in Jankipuram</a>
+          <a href="/services/home-construction-company-in-hazratganj-lucknow/">Home Construction in Hazratganj</a>
+          <a href="/services/home-construction-company-in-indira-nagar-lucknow/">Home Construction in Indira Nagar</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="alt-section">
+    <div class="container">
+      <h2 class="section-title">Frequently Asked Questions About Home Construction in Aliganj</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>Should I Rebuild or Add a Floor to My Old House in Aliganj?</h3>
+          <p>Our engineer inspects column dimensions, footing depth, and steel condition first. If existing slabs and columns are sound, a floor addition saves money. If the 30 year old structure shows damp corrosion or weak brick walls, a fresh RCC rebuild is safer and offers better long term value.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How Do You Protect Neighbouring Shared Walls During Demolition in Aliganj?</h3>
+          <p>Before dismantling starts in lettered sectors near Kapoorthala or Purania, we photograph adjoining walls, disconnect common masonry cleanly using manual cutting tools, and install timber or steel props wherever support is needed.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How Is House Construction Cost Estimated in Aliganj, Lucknow?</h3>
+          <p>VP Infra conducts a free site visit in Aliganj to inspect existing structures, party walls, and soil bearing capacity before drafting a plan. Depending on your floor layout, foundation depth, and chosen material brand tier, our engineers provide an itemised written Bill of Quantities covering every build stage.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How Does LDA Approval Work for Rebuilding in Aliganj Sectors?</h3>
+          <p>Rebuilding an old residential house in Aliganj requires a fresh map sanction through the OBPAS portal under LDA or UPAVP colony guidelines, depending on your sector. We prepare compliant drawings matching setbacks, FAR, and parking norms.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Conclusion Section -->
+  <section class="conclusion-section">
+    <div class="container loc-text">
+      <h2 class="section-title">Why Choose Our Home Construction Company in Aliganj, Lucknow</h2>
+      <p class="mb-4">Hiring a careful Home Construction Company in Aliganj, Lucknow ensures your new build or rebuild respects adjoining homes while meeting modern structural codes. V.P. Infra Properties (OPC) Private Limited brings ISO 9001:2015 supervision, MSME registration (UDYAM UP 50 0085926), and written BOQ clarity backed by our Lucknow engineering office. Call +91 8840069902 to book a structural or plot inspection today.</p>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Plan Your Aliganj Home With VP Infra</h2>
+      <p>Share your sector, plot size, or old structure details. We will inspect your site and share a written BOQ estimate.</p>
+      <a href="/contact-us/" class="btn btn-primary">Get a Free Quote</a>
+      <p class="phone">Call or WhatsApp +91 8840069902</p>
+    </div>
+  </section>
+
+  <!-- Other Areas -->
+  <section>
+    <div class="container text-center">
+      <h2 class="section-title" style="font-size: 1.8rem;">Other Areas We Serve in Lucknow</h2>
+      <div class="area-links">
+        <a href="/services/home-construction-company-in-gomti-nagar-lucknow/">Gomti Nagar</a>
+        <a href="/services/home-construction-company-in-gomti-nagar-extension-lucknow/">Gomti Nagar Extension</a>
+        <a href="/services/home-construction-company-in-hazratganj-lucknow/">Hazratganj</a>
+        <a href="/services/home-construction-company-in-indira-nagar-lucknow/">Indira Nagar</a>
+        <a href="/services/home-construction-company-in-mahanagar-lucknow/">Mahanagar</a>
+        <a href="/services/home-construction-company-in-jankipuram-lucknow/">Jankipuram</a>
+        <a href="/services/home-construction-company-in-ashiyana-lucknow/">Ashiyana</a>
+        <a href="/services/home-construction-company-in-alambagh-lucknow/">Alambagh</a>
+        <a href="/services/home-construction-company-in-rajajipuram-lucknow/">Rajajipuram</a>
+        <a href="/services/home-construction-company-in-chinhat-lucknow/">Chinhat</a>
+        <a href="/services/home-construction-company-in-faizabad-road-lucknow/">Faizabad Road</a>
+        <a href="/services/home-construction-company-in-sultanpur-road-lucknow/">Sultanpur Road</a>
+        <a href="/services/home-construction-company-in-shaheed-path-lucknow/">Shaheed Path</a>
+        <a href="/services/home-construction-company-in-kanpur-road-lucknow/">Kanpur Road</a>
+        <a href="/services/home-construction-company-in-vrindavan-yojana-lucknow/">Vrindavan Yojana</a>
+        <a href="/services/home-construction-company-in-sushant-golf-city-lucknow/">Sushant Golf City</a>
+        <a href="/services/home-construction-company-in-krishna-nagar-lucknow/">Krishna Nagar</a>
+        <a href="/services/home-construction-company-in-amausi-lucknow/">Amausi</a>
+        <a href="/services/home-construction-company-in-sitapur-road-lucknow/">Sitapur Road</a>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .page-header {
+    background-size: cover;
+    background-position: center;
+    color: var(--text-light);
+    padding: 8rem 0 6rem;
+  }
+  .page-header h1 {
+    color: var(--text-light);
+    font-size: 3.5rem;
+  }
+  .service-grid {
+    grid-template-columns: 3fr 2fr;
+    align-items: center;
+  }
+  @media (max-width: 992px) {
+    .service-grid { grid-template-columns: 1fr; }
+    .page-header h1 { font-size: 2.4rem; }
+  }
+  .service-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: var(--shadow-lg);
+  }
+  .service-content p,
+  .loc-text p,
+  .loc-body,
+  .snapshot,
+  .card-text,
+  .faq-item p,
+  .conclusion-section p {
+    text-align: justify;
+    overflow-wrap: break-word;
+  }
+  .snapshot {
+    border-left: 4px solid var(--primary);
+    padding-left: 1rem;
+    color: var(--secondary);
+    font-weight: 500;
+  }
+  .inline-link {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .alt-section {
+    background: var(--bg-gray);
+  }
+  .loc-intro {
+    max-width: 880px;
+    margin: 0 auto 2.5rem;
+    color: var(--text-gray);
+  }
+  .loc-body {
+    max-width: 900px;
+    margin: 1.5rem auto 0;
+    color: var(--text-gray);
+  }
+  .loc-text {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .build-grid {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  }
+  .build-grid .card-content {
+    padding: 1.75rem;
+  }
+  .build-grid .card-title {
+    border-top: 3px solid var(--primary);
+    padding-top: 1rem;
+  }
+  .build-grid .card-text {
+    margin-bottom: 0;
+  }
+  .faq-list {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    gap: 1.25rem;
+  }
+  .faq-item {
+    background: var(--bg-main);
+    border-radius: 8px;
+    box-shadow: var(--shadow-sm);
+    padding: 1.5rem 1.75rem;
+    border-left: 4px solid var(--primary);
+  }
+  .faq-item h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.6rem;
+  }
+  .faq-item p {
+    color: var(--text-gray);
+  }
+  .cta-banner {
+    background: var(--secondary);
+    color: var(--text-light);
+    text-align: center;
+    padding: 4rem 0;
+  }
+  .cta-banner h2 {
+    color: var(--text-light);
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+  }
+  .cta-banner p {
+    color: #cbd5e1;
+    max-width: 700px;
+    margin: 0 auto 1.75rem;
+  }
+  .cta-banner .phone {
+    margin-top: 1.25rem;
+    color: var(--accent);
+    font-weight: 600;
+  }
+  .area-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    justify-content: center;
+    margin-top: 1.5rem;
+  }
+  .area-links a {
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--bg-gray);
+    background: var(--bg-main);
+    border-radius: 999px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--secondary);
+    box-shadow: var(--shadow-sm);
+  }
+  .area-links a:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+  }
+  .nearby {
+    margin-top: 2rem;
+    text-align: center;
+    color: var(--text-gray);
+  }
+  .nearby p {
+    text-align: center;
+  }
+  .nearby .area-links {
+    margin-top: 0.75rem;
+  }
+
+  @media (max-width: 768px) {
+    .page-header { padding: 4.5rem 0 3.5rem; }
+    .page-header h1 { font-size: 1.95rem; line-height: 1.25; }
+    .cta-banner { padding: 3rem 0; }
+    .cta-banner h2 { font-size: 1.65rem; }
+  }
+  @media (max-width: 640px) {
+    .page-header h1 { font-size: 1.65rem; }
+    .build-grid { grid-template-columns: 1fr; }
+    .faq-item { padding: 1.25rem; }
+    .faq-item h3 { font-size: 1.05rem; }
+    .area-links { gap: 0.5rem; }
+    .area-links a { padding: 0.48rem 0.9rem; font-size: 0.85rem; }
+  }
+  @media (max-width: 480px) {
+    .service-content .btn,
+    .cta-banner .btn {
+      width: 100%;
+    }
+  }
+</style>

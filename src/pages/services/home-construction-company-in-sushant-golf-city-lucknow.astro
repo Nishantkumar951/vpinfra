@@ -1,0 +1,417 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const schemas = [
+  {
+    "@context": "https://schema.org",
+    "@type": "ConstructionBusiness",
+    "name": "V.P. Infra Properties (OPC) Private Limited",
+    "url": "https://vpinfra.co.in/",
+    "logo": "https://vpinfra.co.in/images/logo.jpg",
+    "telephone": "+91 8840069902",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "M 652, Sector M, Ashiyana Colony, Kanpur Road",
+      "addressLocality": "Lucknow",
+      "postalCode": "226012",
+      "addressRegion": "UP",
+      "addressCountry": "IN"
+    },
+    "areaServed": {
+      "@type": "Place",
+      "name": "Sushant Golf City, Lucknow, Uttar Pradesh"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Home Construction",
+    "name": "Home Construction Company in Sushant Golf City, Lucknow",
+    "url": "https://vpinfra.co.in/services/home-construction-company-in-sushant-golf-city-lucknow/",
+    "areaServed": {
+      "@type": "Place",
+      "name": "Sushant Golf City, Lucknow, Uttar Pradesh"
+    },
+    "provider": {
+      "@type": "ConstructionBusiness",
+      "name": "V.P. Infra Properties (OPC) Private Limited",
+      "url": "https://vpinfra.co.in/"
+    },
+    "description": "Trusted Home Construction Company in Sushant Golf City, Lucknow. VP Infra builds ISO 9001:2015 custom villas and turnkey homes with clear BOQ. Call 8840069902."
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How Is House Construction Cost Estimated in Sushant Golf City, Lucknow?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "House construction cost in Sushant Golf City is estimated through a free pocket site visit and a custom written BOQ. Our engineers evaluate soil test depth, township architectural guidelines, floor layout span, and your chosen material brand tiers for structural steel, concrete, facade cladding, UPVC glazing, and sanitary fittings so the full scope is documented before excavation."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do Sushant Golf City Plots Follow Township Design Guidelines Alongside LDA Norms?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Plots across Ansal pockets in Sushant Golf City must follow township architectural controls covering front setbacks, boundary wall height, exterior colour palettes, and water connection norms in addition to LDA sanction rules. VP Infra prepares drawings that satisfy both before submission."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can You Build Large Span Living Areas Without Awkward Centre Columns?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Our structural engineers design concealed and deep beam RCC grids in M25 grade concrete with Fe 500D steel so drawing rooms, double height foyers, and golf facing lounges stay open and clutter free while meeting Seismic Zone III safety standards."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How Does VP Infra Manage Material Security Inside Gated Pockets of Sushant Golf City?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Each pocket enforces strict gate entry timings and road cleanliness rules. We register our labour team at pocket security, schedule bulk material deliveries during permitted hours, keep sand and aggregate contained on plot, and clean adjacent roads daily."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://vpinfra.co.in/" },
+      { "@type": "ListItem", "position": 2, "name": "Home Construction Company in Lucknow", "item": "https://vpinfra.co.in/services/home-construction-company-in-lucknow/" },
+      { "@type": "ListItem", "position": 3, "name": "Home Construction Company in Sushant Golf City, Lucknow", "item": "https://vpinfra.co.in/services/home-construction-company-in-sushant-golf-city-lucknow/" }
+    ]
+  }
+];
+---
+
+<Layout
+  titleOverride="Home Construction Company in Sushant Golf City, Lucknow | VP Infra"
+  description="Trusted Home Construction Company in Sushant Golf City, Lucknow. VP Infra builds ISO 9001:2015 custom villas and turnkey homes with clear BOQ. Call 8840069902."
+>
+  {schemas.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
+
+  <!-- Page Header -->
+  <section class="page-header text-center" style="background-image: linear-gradient(rgba(10, 25, 47, 0.8), rgba(10, 25, 47, 0.8)), url('/images/home-locations/home-construction-sushant-golf-city-lucknow.webp');">
+    <div class="container">
+      <h1 class="fade-in-up">Home Construction Company in Sushant Golf City, Lucknow</h1>
+      <p class="fade-in-up mt-4">Custom villas, contemporary duplexes, and township compliant turnkey houses along Amar Shaheed Path and Sultanpur Road.</p>
+    </div>
+  </section>
+
+  <!-- Service Details -->
+  <section class="service-details">
+    <div class="container">
+      <div class="grid gap-8 service-grid">
+        <div class="service-content fade-in-up">
+          <h2 class="section-title" style="text-align: left; margin-bottom: 2rem;">Custom Township Villas and Modern Homes in Sushant Golf City</h2>
+          <p class="mb-4 snapshot">V.P. Infra Properties (OPC) Private Limited is an ISO 9001:2015 certified Home Construction Company in Sushant Golf City, Lucknow, building architectural villas and independent residences across Ansal pockets. We combine township rule compliance, clear Bill of Quantities contracts, and senior site engineering so NRI families and local buyers get predictable quality.</p>
+          <p class="mb-4">Sushant Golf City offers wide tree lined avenues, gated pockets, and green buffers that call for cleaner facades and finer detailing than routine city plots. Plot owners in Pocket A to Pocket H, Golf Homes, and adjoining blocks often struggle when small contractors ignore township setback notices or delay stone cladding and false ceiling work. As a dependable house construction company in Lucknow, we lock structural drawings, brand specifications, and milestone dates in writing before work begins.</p>
+          <p class="mb-4">Many buyers here live outside Lucknow during construction and need independent house builders in Lucknow they can trust without daily site visits. Our engineers share geo tagged stage photos, test concrete cubes, and coordinate directly with pocket security while matching the high finish expected from top residential construction contractors in Lucknow.</p>
+          <div class="mt-8">
+            <a href="/contact-us/" class="btn btn-primary">Book a Free Site Visit</a>
+          </div>
+        </div>
+        <div class="service-image fade-in-up" style="animation-delay: 0.2s;">
+          <img src="/images/home-locations/home-construction-sushant-golf-city-lucknow.webp" alt="Home Construction Company in Sushant Golf City, Lucknow designing a custom two storey villa" width="1280" height="853" loading="eager" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Types of Homes Section -->
+  <section class="alt-section">
+    <div class="container">
+      <h2 class="section-title">Types of Homes We Build in Sushant Golf City</h2>
+      <div class="grid gap-8 build-grid">
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Custom Luxury Villas</h3>
+            <p class="card-text">Spacious G+1 and G+2 villas on 2,000 to 4,000 sq ft plots with double height foyers, landscaped sit outs, and terrace lounges.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Contemporary Duplex Residences</h3>
+            <p class="card-text">Wide span living rooms, lift shafts, and private upper bedrooms tailored for multi generational families inside quiet pockets.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">NRI Turnkey Homes</h3>
+            <p class="card-text">End to end execution with transparent digital billing, video inspections, and complete fittings ready for immediate move in.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Solar Ready Green Residences</h3>
+            <p class="card-text">AAC block thermal walls, UPVC double glazed windows, rainwater harvesting pits, and pre wired rooftop solar provisions.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Soil & Approvals Section -->
+  <section class="soil-section">
+    <div class="container loc-text">
+      <h2 class="section-title">Soil, Map Approvals and Site Execution in Sushant Golf City</h2>
+      <p class="mb-4 snapshot">Integrated township plots near Sultanpur Road and the Gomti green belt sit on layered Gangetic alluvium where soil compaction varies between original ground and landscaped pockets. Proper geotechnical testing and isolated or combined RCC footings prevent hairline plaster cracks in wide span villas. This upfront planning keeps your house construction cost in Lucknow predictable from excavation to handover.</p>
+      <p class="mb-4">Building inside Sushant Golf City requires dual coordination. Alongside LDA OBPAS sanction, plots follow Ansal township design controls on front lawns, open boundary treatments, external elevation colors, and utility connections. We verify pocket specific guidelines before drafting your architectural plan so no site notice stalls your slab schedule. During construction, we follow township gate pass protocols, store materials strictly inside your plot, and complete three layer terrace waterproofing before monsoon arrival. With turnkey house construction in Lucknow managed under one contract, you get full material transparency from start to handover.</p>
+      <p class="mb-4">Compare our full city specifications on the <a href="/services/home-construction-company-in-lucknow/" class="inline-link">home construction company in Lucknow</a> overview, explore multi level villa engineering with our <a href="/services/duplex-construction-company-in-lucknow/" class="inline-link">duplex construction page</a>, or add <a href="/services/solar-installation/" class="inline-link">PM Surya Ghar rooftop solar</a> for high air conditioning loads. For checklist advice before signing any contract, read our <a href="/blog/home-construction-company-in-lucknow/" class="inline-link">home construction guide for Lucknow homeowners</a>.</p>
+
+      <div class="nearby">
+        <p>We also build custom homes in nearby corridors:</p>
+        <div class="area-links">
+          <a href="/services/home-construction-company-in-sultanpur-road-lucknow/">Home Construction in Sultanpur Road</a>
+          <a href="/services/home-construction-company-in-shaheed-path-lucknow/">Home Construction in Shaheed Path</a>
+          <a href="/services/home-construction-company-in-vrindavan-yojana-lucknow/">Home Construction in Vrindavan Yojana</a>
+          <a href="/services/home-construction-company-in-gomti-nagar-extension-lucknow/">Home Construction in Gomti Nagar Extension</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="alt-section">
+    <div class="container">
+      <h2 class="section-title">Frequently Asked Questions About Home Construction in Sushant Golf City</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>How Is House Construction Cost Estimated in Sushant Golf City, Lucknow?</h3>
+          <p>House construction cost in Sushant Golf City is estimated through a free pocket site visit and a custom written BOQ. Our engineers evaluate soil test depth, township architectural guidelines, floor layout span, and your chosen material brand tiers for structural steel, concrete, facade cladding, UPVC glazing, and sanitary fittings so the full scope is documented before excavation.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Do Sushant Golf City Plots Follow Township Design Guidelines Alongside LDA Norms?</h3>
+          <p>Yes. Plots across Ansal pockets in Sushant Golf City must follow township architectural controls covering front setbacks, boundary wall height, exterior colour palettes, and water connection norms in addition to LDA sanction rules. VP Infra prepares drawings that satisfy both before submission.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Can You Build Large Span Living Areas Without Awkward Centre Columns?</h3>
+          <p>Yes. Our structural engineers design concealed and deep beam RCC grids in M25 grade concrete with Fe 500D steel so drawing rooms, double height foyers, and golf facing lounges stay open and clutter free while meeting Seismic Zone III safety standards.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How Does VP Infra Manage Material Security Inside Gated Pockets of Sushant Golf City?</h3>
+          <p>Each pocket enforces strict gate entry timings and road cleanliness rules. We register our labour team at pocket security, schedule bulk material deliveries during permitted hours, keep sand and aggregate contained on plot, and clean adjacent roads daily.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Conclusion Section -->
+  <section class="conclusion-section">
+    <div class="container loc-text">
+      <h2 class="section-title">Why Choose Our Home Construction Company in Sushant Golf City, Lucknow</h2>
+      <p class="mb-4">Partnering with an experienced Home Construction Company in Sushant Golf City, Lucknow ensures your villa matches the township's architectural standards without budget drift. V.P. Infra Properties (OPC) Private Limited delivers ISO 9001:2015 site management, MSME registered accountability (UDYAM UP 50 0085926), and complete BOQ clarity from soil report to handover. Call +91 8840069902 to book a free pocket visit and custom villa estimate.</p>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Plan Your Sushant Golf City Home With VP Infra</h2>
+      <p>Tell us your pocket name, plot size, and architectural wishlist. Our team will inspect your site and share a written BOQ estimate.</p>
+      <a href="/contact-us/" class="btn btn-primary">Get a Quote</a>
+      <p class="phone">Call or WhatsApp 8840069902</p>
+    </div>
+  </section>
+
+  <!-- Other Areas -->
+  <section>
+    <div class="container text-center">
+      <h2 class="section-title" style="font-size: 1.8rem;">Other Areas We Serve in Lucknow</h2>
+      <div class="area-links">
+        <a href="/services/home-construction-company-in-gomti-nagar-lucknow/">Gomti Nagar</a>
+        <a href="/services/home-construction-company-in-gomti-nagar-extension-lucknow/">Gomti Nagar Extension</a>
+        <a href="/services/home-construction-company-in-hazratganj-lucknow/">Hazratganj</a>
+        <a href="/services/home-construction-company-in-aliganj-lucknow/">Aliganj</a>
+        <a href="/services/home-construction-company-in-indira-nagar-lucknow/">Indira Nagar</a>
+        <a href="/services/home-construction-company-in-mahanagar-lucknow/">Mahanagar</a>
+        <a href="/services/home-construction-company-in-jankipuram-lucknow/">Jankipuram</a>
+        <a href="/services/home-construction-company-in-ashiyana-lucknow/">Ashiyana</a>
+        <a href="/services/home-construction-company-in-alambagh-lucknow/">Alambagh</a>
+        <a href="/services/home-construction-company-in-rajajipuram-lucknow/">Rajajipuram</a>
+        <a href="/services/home-construction-company-in-chinhat-lucknow/">Chinhat</a>
+        <a href="/services/home-construction-company-in-faizabad-road-lucknow/">Faizabad Road</a>
+        <a href="/services/home-construction-company-in-sultanpur-road-lucknow/">Sultanpur Road</a>
+        <a href="/services/home-construction-company-in-shaheed-path-lucknow/">Shaheed Path</a>
+        <a href="/services/home-construction-company-in-kanpur-road-lucknow/">Kanpur Road</a>
+        <a href="/services/home-construction-company-in-vrindavan-yojana-lucknow/">Vrindavan Yojana</a>
+        <a href="/services/home-construction-company-in-krishna-nagar-lucknow/">Krishna Nagar</a>
+        <a href="/services/home-construction-company-in-amausi-lucknow/">Amausi</a>
+        <a href="/services/home-construction-company-in-sitapur-road-lucknow/">Sitapur Road</a>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .page-header {
+    background-size: cover;
+    background-position: center;
+    color: var(--text-light);
+    padding: 8rem 0 6rem;
+  }
+  .page-header h1 {
+    color: var(--text-light);
+    font-size: 3.5rem;
+  }
+  .service-grid {
+    grid-template-columns: 3fr 2fr;
+    align-items: center;
+  }
+  @media (max-width: 992px) {
+    .service-grid { grid-template-columns: 1fr; }
+    .page-header h1 { font-size: 2.4rem; }
+  }
+  .service-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: var(--shadow-lg);
+  }
+  .service-content p,
+  .loc-text p,
+  .loc-body,
+  .snapshot,
+  .card-text,
+  .faq-item p,
+  .conclusion-section p {
+    text-align: justify;
+    overflow-wrap: break-word;
+  }
+  .snapshot {
+    border-left: 4px solid var(--primary);
+    padding-left: 1rem;
+    color: var(--secondary);
+    font-weight: 500;
+  }
+  .inline-link {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .alt-section {
+    background: var(--bg-gray);
+  }
+  .loc-intro {
+    max-width: 880px;
+    margin: 0 auto 2.5rem;
+    color: var(--text-gray);
+  }
+  .loc-text {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .build-grid {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  }
+  .build-grid .card-content {
+    padding: 1.75rem;
+  }
+  .build-grid .card-title {
+    border-top: 3px solid var(--primary);
+    padding-top: 1rem;
+  }
+  .build-grid .card-text {
+    margin-bottom: 0;
+    color: var(--text-gray);
+  }
+  .faq-list {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    gap: 1.25rem;
+  }
+  .faq-item {
+    background: var(--bg-main);
+    border-radius: 8px;
+    box-shadow: var(--shadow-sm);
+    padding: 1.5rem 1.75rem;
+    border-left: 4px solid var(--primary);
+  }
+  .faq-item h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.6rem;
+  }
+  .faq-item p {
+    color: var(--text-gray);
+  }
+  .cta-banner {
+    background: var(--secondary);
+    color: var(--text-light);
+    text-align: center;
+    padding: 4rem 0;
+  }
+  .cta-banner h2 {
+    color: var(--text-light);
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+  }
+  .cta-banner p {
+    color: #cbd5e1;
+    max-width: 700px;
+    margin: 0 auto 1.75rem;
+  }
+  .cta-banner .phone {
+    margin-top: 1.25rem;
+    color: var(--accent);
+    font-weight: 600;
+  }
+  .area-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    justify-content: center;
+    margin-top: 1.5rem;
+  }
+  .area-links a {
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--bg-gray);
+    background: var(--bg-main);
+    border-radius: 999px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--secondary);
+    box-shadow: var(--shadow-sm);
+  }
+  .area-links a:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+  }
+  .nearby {
+    margin-top: 2rem;
+    text-align: center;
+    color: var(--text-gray);
+  }
+  .nearby p {
+    text-align: center;
+  }
+  .nearby .area-links {
+    margin-top: 0.75rem;
+  }
+
+  @media (max-width: 768px) {
+    .page-header { padding: 4.5rem 0 3.5rem; }
+    .page-header h1 { font-size: 1.95rem; line-height: 1.25; }
+    .cta-banner { padding: 3rem 0; }
+    .cta-banner h2 { font-size: 1.65rem; }
+  }
+  @media (max-width: 640px) {
+    .page-header h1 { font-size: 1.65rem; }
+    .build-grid { grid-template-columns: 1fr; }
+    .faq-item { padding: 1.25rem; }
+    .faq-item h3 { font-size: 1.05rem; }
+    .area-links { gap: 0.5rem; }
+    .area-links a { padding: 0.48rem 0.9rem; font-size: 0.85rem; }
+  }
+  @media (max-width: 480px) {
+    .service-content .btn,
+    .cta-banner .btn {
+      width: 100%;
+    }
+  }
+</style>

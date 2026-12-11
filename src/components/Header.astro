@@ -6,26 +6,97 @@ const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
     <a href="/" class="logo">
       <img src="/images/logo.jpg" alt="V.P. Infra Properties Logo" class="logo-img" />
     </a>
+
+    <button
+      type="button"
+      class="mobile-menu-toggle"
+      aria-label="Toggle navigation menu"
+      aria-expanded="false"
+      aria-controls="main-nav"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
     
-    <nav class="nav">
+    <nav class="nav" id="main-nav">
       <ul class="nav-list flex gap-8">
         <li><a href="/" class={currentPath === '/' ? 'active' : ''}>Home</a></li>
         <li><a href="/about-us/" class={currentPath === '/about-us' ? 'active' : ''}>About Us</a></li>
         <li class="dropdown">
-          <a href="#" class={currentPath.includes('/services/') ? 'active' : ''}>Services ▼</a>
+          <a href="#" class={`dropdown-trigger ${currentPath.includes('/services/') ? 'active' : ''}`} aria-expanded="false">Services ▼</a>
           <ul class="dropdown-menu">
-            <li><a href="/services/solar-installation/">Solar Installation</a></li>
+            <li><a href="/services/home-construction-company-in-lucknow/">Home Construction</a></li>
             <li><a href="/services/building-construction-company-in-lucknow/">Building Construction</a></li>
+            <li><a href="/services/solar-installation/">Solar Installation</a></li>
           </ul>
         </li>
         <li><a href="/blog/" class={currentPath === '/blog' ? 'active' : ''}>Blog</a></li>
         <li><a href="/contact-us/" class={currentPath === '/contact-us' ? 'active' : ''}>Contact Us</a></li>
+        <li class="mobile-quote-item">
+          <a href="/contact-us/" class="btn btn-primary mobile-quote-btn">Get a Quote</a>
+        </li>
       </ul>
     </nav>
 
-    <a href="/contact-us/" class="btn btn-primary">Get a Quote</a>
+    <a href="/contact-us/" class="btn btn-primary desktop-quote-btn">Get a Quote</a>
   </div>
 </header>
+
+<script is:inline>
+  (function () {
+    const header = document.querySelector('.header');
+    if (!header) return;
+    const toggleBtn = header.querySelector('.mobile-menu-toggle');
+    const nav = header.querySelector('.nav');
+    const dropdown = header.querySelector('.dropdown');
+    const dropdownTrigger = header.querySelector('.dropdown-trigger');
+
+    if (toggleBtn && nav) {
+      toggleBtn.addEventListener('click', function () {
+        const isOpen = nav.classList.toggle('open');
+        toggleBtn.classList.toggle('open', isOpen);
+        toggleBtn.setAttribute('aria-expanded', String(isOpen));
+      });
+    }
+
+    if (dropdown && dropdownTrigger) {
+      dropdownTrigger.addEventListener('click', function (e) {
+        e.preventDefault();
+        const isOpen = dropdown.classList.toggle('open');
+        dropdownTrigger.setAttribute('aria-expanded', String(isOpen));
+      });
+    }
+
+    document.addEventListener('click', function (e) {
+      if (!header.contains(e.target)) {
+        if (nav && toggleBtn) {
+          nav.classList.remove('open');
+          toggleBtn.classList.remove('open');
+          toggleBtn.setAttribute('aria-expanded', 'false');
+        }
+        if (dropdown && dropdownTrigger) {
+          dropdown.classList.remove('open');
+          dropdownTrigger.setAttribute('aria-expanded', 'false');
+        }
+      }
+    });
+
+    window.addEventListener('resize', function () {
+      if (window.innerWidth > 900) {
+        if (nav && toggleBtn) {
+          nav.classList.remove('open');
+          toggleBtn.classList.remove('open');
+          toggleBtn.setAttribute('aria-expanded', 'false');
+        }
+        if (dropdown && dropdownTrigger) {
+          dropdown.classList.remove('open');
+          dropdownTrigger.setAttribute('aria-expanded', 'false');
+        }
+      }
+    });
+  })();
+</script>
 
 <style>
   .header {
@@ -37,15 +108,44 @@ const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
   }
   .header-inner {
     padding: 1.25rem 0;
+    position: relative;
   }
   .logo {
     display: flex;
     align-items: center;
   }
   .logo-img {
-    height: 60px; /* Adjust height based on your design preference */
+    height: 60px;
     width: auto;
     object-fit: contain;
+  }
+  .mobile-menu-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 22px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+  }
+  .mobile-menu-toggle span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background-color: var(--secondary);
+    border-radius: 2px;
+    transition: var(--transition);
+  }
+  .mobile-menu-toggle.open span:nth-child(1) {
+    transform: translateY(9.5px) rotate(45deg);
+  }
+  .mobile-menu-toggle.open span:nth-child(2) {
+    opacity: 0;
+  }
+  .mobile-menu-toggle.open span:nth-child(3) {
+    transform: translateY(-9.5px) rotate(-45deg);
   }
   .nav-list {
     margin: 0;
@@ -90,7 +190,8 @@ const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
     border-radius: 4px;
     overflow: hidden;
   }
-  .dropdown:hover .dropdown-menu {
+  .dropdown:hover .dropdown-menu,
+  .dropdown.open .dropdown-menu {
     opacity: 1;
     visibility: visible;
     transform: translateY(0);
@@ -106,5 +207,82 @@ const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
   .dropdown-menu li a:hover {
     background-color: var(--bg-gray);
     color: var(--primary);
+  }
+  .mobile-quote-item {
+    display: none;
+  }
+
+  @media (max-width: 900px) {
+    .header-inner {
+      padding: 0.9rem 1.25rem;
+    }
+    .logo-img {
+      height: 48px;
+    }
+    .mobile-menu-toggle {
+      display: flex;
+    }
+    .desktop-quote-btn {
+      display: none;
+    }
+    .nav {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      background-color: var(--bg-main);
+      box-shadow: var(--shadow-lg);
+      border-top: 1px solid var(--bg-gray);
+      padding: 1rem 1.25rem 1.5rem;
+      z-index: 99;
+    }
+    .nav.open {
+      display: block;
+    }
+    .nav-list {
+      flex-direction: column;
+      gap: 0;
+    }
+    .nav-list > li > a {
+      display: block;
+      padding: 0.85rem 0.25rem;
+      border-bottom: 1px solid var(--bg-gray);
+    }
+    .nav-list a::after {
+      display: none;
+    }
+    .dropdown-menu {
+      position: static;
+      box-shadow: none;
+      min-width: 0;
+      opacity: 1;
+      visibility: visible;
+      transform: none;
+      display: none;
+      background-color: var(--bg-gray);
+      border-radius: 6px;
+      margin: 0.35rem 0 0.65rem;
+    }
+    .dropdown.open .dropdown-menu {
+      display: block;
+    }
+    .dropdown-menu li a {
+      padding: 0.75rem 1rem;
+      border-bottom: 1px solid #e2e8f0;
+      font-size: 0.95rem;
+    }
+    .dropdown-menu li:last-child a {
+      border-bottom: none;
+    }
+    .mobile-quote-item {
+      display: block;
+      margin-top: 1rem;
+    }
+    .mobile-quote-btn {
+      width: 100%;
+      color: var(--text-light) !important;
+      padding: 0.85rem 1.5rem !important;
+    }
   }
 </style>

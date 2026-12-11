@@ -1,0 +1,423 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const schemas = [
+  {
+    "@context": "https://schema.org",
+    "@type": "ConstructionBusiness",
+    "name": "V.P. Infra Properties (OPC) Private Limited",
+    "url": "https://vpinfra.co.in/",
+    "logo": "https://vpinfra.co.in/images/logo.jpg",
+    "telephone": "+91 8840069902",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "M 652, Sector M, Ashiyana Colony, Kanpur Road",
+      "addressLocality": "Lucknow",
+      "postalCode": "226012",
+      "addressRegion": "UP",
+      "addressCountry": "IN"
+    },
+    "areaServed": {
+      "@type": "Place",
+      "name": "Mahanagar, Lucknow, Uttar Pradesh"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Home Construction",
+    "name": "Home Construction Company in Mahanagar, Lucknow",
+    "url": "https://vpinfra.co.in/services/home-construction-company-in-mahanagar-lucknow/",
+    "areaServed": {
+      "@type": "Place",
+      "name": "Mahanagar, Lucknow, Uttar Pradesh"
+    },
+    "provider": {
+      "@type": "ConstructionBusiness",
+      "name": "V.P. Infra Properties (OPC) Private Limited",
+      "url": "https://vpinfra.co.in/"
+    },
+    "description": "Trusted Home Construction Company in Mahanagar, Lucknow. VP Infra builds ISO 9001:2015 custom houses and safe rebuilds with clear BOQ scope. Call 8840069902."
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How Do You Handle Old House Demolition and Rebuilds in Mahanagar?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Before dismantling an old house in Mahanagar sectors or near Gol Market, our engineers inspect shared boundary walls and neighbouring foundations. We use controlled manual dismantling along adjoining walls, install safety sheeting, and pour independent RCC footings so adjacent homes remain undisturbed."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How Is House Construction Cost Estimated in Mahanagar, Lucknow?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "House construction cost in Mahanagar depends on soil bearing capacity, old structure dismantling scope, built up floor area, and chosen cement, steel, and finishing brands. After a free site inspection, VP Infra shares an itemised written Bill of Quantities covering every material tier, exclusion, and stage payment milestone."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do You Manage LDA Map Sanction and Compounding Checks for Mahanagar Plots?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Our architects verify original lease or freehold papers, road width, and Sector A to C setback rules before filing your plan on the OBPAS portal. Building strictly to sanctioned drawings protects your family during bank loan verification and future resale."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How Do You Manage Material Delivery on Busy Mahanagar Lanes?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Many residential lanes around Gol Market, Classic Chauraha, and Rahim Nagar have parked cars and narrow turns. We schedule smaller tipper loads during early morning windows, store cement in covered dry sheds on site, and keep footpaths clear for neighbours."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://vpinfra.co.in/" },
+      { "@type": "ListItem", "position": 2, "name": "Home Construction Company in Lucknow", "item": "https://vpinfra.co.in/services/home-construction-company-in-lucknow/" },
+      { "@type": "ListItem", "position": 3, "name": "Home Construction Company in Mahanagar, Lucknow", "item": "https://vpinfra.co.in/services/home-construction-company-in-mahanagar-lucknow/" }
+    ]
+  }
+];
+---
+
+<Layout
+  titleOverride="Home Construction Company in Mahanagar, Lucknow | VP Infra"
+  description="Trusted Home Construction Company in Mahanagar, Lucknow. VP Infra builds ISO 9001:2015 custom houses and safe rebuilds with clear BOQ scope. Call 8840069902."
+>
+  {schemas.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
+
+  <!-- Page Header -->
+  <section class="page-header text-center" style="background-image: linear-gradient(rgba(10, 25, 47, 0.8), rgba(10, 25, 47, 0.8)), url('/images/home-locations/home-construction-mahanagar-lucknow.webp');">
+    <div class="container">
+      <h1 class="fade-in-up">Home Construction Company in Mahanagar, Lucknow</h1>
+      <p class="fade-in-up mt-4">Custom family houses and safe old home rebuilds around Gol Market and Mahanagar sectors with written BOQ scope.</p>
+    </div>
+  </section>
+
+  <!-- Service Details -->
+  <section class="service-details">
+    <div class="container">
+      <div class="grid gap-8 service-grid">
+        <div class="service-content fade-in-up">
+          <h2 class="section-title" style="text-align: left; margin-bottom: 2rem;">Custom Houses and Safe Rebuilds Around Gol Market and Mahanagar Sectors</h2>
+          <p class="mb-4 snapshot">V.P. Infra Properties (OPC) Private Limited is an ISO 9001:2015 certified Home Construction Company in Mahanagar, Lucknow, registered under MSME UDYAM UP 50 0085926. From tree lined Sector A, B, and C lanes near Gol Market to settled pockets toward Rahim Nagar and Kapurthala, we build new custom homes and structural rebuilds under one written Bill of Quantities.</p>
+          <p class="mb-4">Mahanagar is one of Lucknow's most established residential colonies, where most projects involve replacing ageing 1970s brick houses rather than building on empty outer plots. Rebuilding inside an occupied lane demands care. Neighbouring boundary walls sit inches away, mature trees stand near front gates, and municipal water lines run shallow. As a practical house construction company in Lucknow, we inspect adjacent structures before dismantling a single wall.</p>
+          <p class="mb-4">Families comparing residential construction contractors in Lucknow often worry about mid project cost jumps and unscheduled material swaps. Our civil engineers lock cement grades, TMT steel brands, tile budgets, and stage wise payment dates before excavation begins, and share weekly site photos directly with the homeowner.</p>
+          <div class="mt-8">
+            <a href="/contact-us/" class="btn btn-primary">Book a Free Site Visit</a>
+          </div>
+        </div>
+        <div class="service-image fade-in-up" style="animation-delay: 0.2s;">
+          <img src="/images/home-locations/home-construction-mahanagar-lucknow.webp" alt="Home Construction Company in Mahanagar, Lucknow building a G+1 house near Gol Market" width="1280" height="853" loading="eager" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Types of Homes Section -->
+  <section class="alt-section">
+    <div class="container">
+      <h2 class="section-title">Types of Homes We Build in Mahanagar</h2>
+      <div class="loc-intro">
+        <p class="snapshot">As experienced independent house builders in Lucknow, we design Mahanagar homes around multi generation privacy, lift shafts for senior citizens, and neat parking bays that keep busy colony streets unobstructed.</p>
+      </div>
+      <div class="grid gap-8 build-grid">
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Old House Demolition and Rebuilds</h3>
+            <p class="card-text">Controlled dismantling of old load bearing houses near Gol Market and Sector B, followed by independent seismic safe RCC columns that protect shared neighbour walls.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">G+1 and G+2 Family Houses</h3>
+            <p class="card-text">Spacious two storey and three storey homes with stilt or porch parking, internal courtyards, and bright ventilation shafts suited to settled Mahanagar plots.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Senior Friendly Ground Floor Homes</h3>
+            <p class="card-text">Zero step entries, wider bathroom doorways, anti skid tiles, and optional residential lift pits planned into the frame for parents living in Mahanagar.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Solar Ready Turnkey Residences</h3>
+            <p class="card-text">Turnkey finishing with concealed conduits, insulated AAC block walls, and roof parapet layouts prepared for rooftop solar panels under PM Surya Ghar Yojna.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Soil & Approvals Section -->
+  <section class="soil-section">
+    <div class="container loc-text">
+      <h2 class="section-title">Soil, Map Approvals and Site Execution in Mahanagar</h2>
+      <p class="mb-4 snapshot">Mahanagar sits on older Gangetic alluvial soil north of the Gomti river, where bearing capacity typically tests at 9 to 12 tonnes per sq m and older filled trenches from dismantled homes need careful compaction before foundation pouring. This upfront planning keeps your house construction cost in Lucknow predictable from excavation to handover.</p>
+      <p class="mb-4">During rebuilds in Mahanagar Sectors A, B, C, and lanes off Faizabad Road and Kursi Road, our engineers conduct a soil bearing check and excavate past old rubble pockets to reach firm undisturbed strata. We pair M25 grade concrete columns and Fe 500D reinforcement with three layer damp proofing at plinth level so monsoon moisture does not creep up ground floor walls. With turnkey house construction in Lucknow managed under one contract, you get full material transparency from start to handover.</p>
+      <p class="mb-4">Before starting work, our team handles OBPAS drawing checks and LDA map submissions while coordinating material deliveries in early morning slots so Gol Market and colony lanes stay clean. You can explore our citywide specifications on our <a href="/services/home-construction-company-in-lucknow/" class="inline-link">Home Construction Company in Lucknow</a> page, plan two unit layouts with our <a href="/services/duplex-construction-company-in-lucknow/" class="inline-link">duplex construction team</a>, or add clean rooftop power through our <a href="/services/solar-installation/" class="inline-link">UPNEDA empanelled solar installation</a> service.</p>
+      <div class="nearby">
+        <p>Explore nearby home construction areas we serve:</p>
+        <div class="area-links">
+          <a href="/services/home-construction-company-in-aliganj-lucknow/">Home Construction in Aliganj</a>
+          <a href="/services/home-construction-company-in-indira-nagar-lucknow/">Home Construction in Indira Nagar</a>
+          <a href="/services/home-construction-company-in-hazratganj-lucknow/">Home Construction in Hazratganj</a>
+          <a href="/services/home-construction-company-in-gomti-nagar-lucknow/">Home Construction in Gomti Nagar</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="alt-section">
+    <div class="container">
+      <h2 class="section-title">Frequently Asked Questions About Home Construction in Mahanagar</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>How Do You Handle Old House Demolition and Rebuilds in Mahanagar?</h3>
+          <p>Before dismantling an old house in Mahanagar sectors or near Gol Market, our engineers inspect shared boundary walls and neighbouring foundations. We use controlled manual dismantling along adjoining walls, install safety sheeting, and pour independent RCC footings so adjacent homes remain undisturbed.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How Is House Construction Cost Estimated in Mahanagar, Lucknow?</h3>
+          <p>House construction cost in Mahanagar depends on soil bearing capacity, old structure dismantling scope, built up floor area, and chosen cement, steel, and finishing brands. After a free site inspection, VP Infra shares an itemised written Bill of Quantities covering every material tier, exclusion, and stage payment milestone.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Do You Manage LDA Map Sanction and Compounding Checks for Mahanagar Plots?</h3>
+          <p>Yes. Our architects verify original lease or freehold papers, road width, and Sector A to C setback rules before filing your plan on the OBPAS portal. Building strictly to sanctioned drawings protects your family during bank loan verification and future resale.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How Do You Manage Material Delivery on Busy Mahanagar Lanes?</h3>
+          <p>Many residential lanes around Gol Market, Classic Chauraha, and Rahim Nagar have parked cars and narrow turns. We schedule smaller tipper loads during early morning windows, store cement in covered dry sheds on site, and keep footpaths clear for neighbours.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Conclusion Section -->
+  <section class="conclusion-section">
+    <div class="container loc-text">
+      <h2 class="section-title">Why Choose Our Home Construction Company in Mahanagar, Lucknow</h2>
+      <p class="mb-4">Rebuilding or constructing a family house in an established neighbourhood takes steady site engineering, respect for adjoining homes, and honest paperwork. As a dedicated Home Construction Company in Mahanagar, Lucknow, V.P. Infra Properties (OPC) Private Limited delivers ISO 9001:2015 supervision, signed Bill of Quantities transparency, and a 10 year structural warranty backed by our Lucknow engineering office. Book a site visit today and get a written estimate tailored to your Mahanagar plot.</p>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Plan Your Mahanagar Home With VP Infra</h2>
+      <p>Tell us your plot size, whether an old structure stands on site, and your floor plan goals. We will visit within 48 hours and send a written BOQ estimate.</p>
+      <a href="/contact-us/" class="btn btn-primary">Get a Quote</a>
+      <p class="phone">Call or WhatsApp 8840069902</p>
+    </div>
+  </section>
+
+  <!-- Other Areas -->
+  <section>
+    <div class="container text-center">
+      <h2 class="section-title" style="font-size:1.8rem">Other Areas We Serve in Lucknow</h2>
+      <div class="area-links">
+        <a href="/services/home-construction-company-in-gomti-nagar-lucknow/">Gomti Nagar</a>
+        <a href="/services/home-construction-company-in-gomti-nagar-extension-lucknow/">Gomti Nagar Extension</a>
+        <a href="/services/home-construction-company-in-hazratganj-lucknow/">Hazratganj</a>
+        <a href="/services/home-construction-company-in-aliganj-lucknow/">Aliganj</a>
+        <a href="/services/home-construction-company-in-indira-nagar-lucknow/">Indira Nagar</a>
+        <a href="/services/home-construction-company-in-jankipuram-lucknow/">Jankipuram</a>
+        <a href="/services/home-construction-company-in-ashiyana-lucknow/">Ashiyana</a>
+        <a href="/services/home-construction-company-in-alambagh-lucknow/">Alambagh</a>
+        <a href="/services/home-construction-company-in-rajajipuram-lucknow/">Rajajipuram</a>
+        <a href="/services/home-construction-company-in-chinhat-lucknow/">Chinhat</a>
+        <a href="/services/home-construction-company-in-faizabad-road-lucknow/">Faizabad Road</a>
+        <a href="/services/home-construction-company-in-sultanpur-road-lucknow/">Sultanpur Road</a>
+        <a href="/services/home-construction-company-in-shaheed-path-lucknow/">Shaheed Path</a>
+        <a href="/services/home-construction-company-in-kanpur-road-lucknow/">Kanpur Road</a>
+        <a href="/services/home-construction-company-in-vrindavan-yojana-lucknow/">Vrindavan Yojana</a>
+        <a href="/services/home-construction-company-in-sushant-golf-city-lucknow/">Sushant Golf City</a>
+        <a href="/services/home-construction-company-in-krishna-nagar-lucknow/">Krishna Nagar</a>
+        <a href="/services/home-construction-company-in-amausi-lucknow/">Amausi</a>
+        <a href="/services/home-construction-company-in-sitapur-road-lucknow/">Sitapur Road</a>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .page-header {
+    background-size: cover;
+    background-position: center;
+    color: var(--text-light);
+    padding: 8rem 0 6rem;
+  }
+  .page-header h1 {
+    color: var(--text-light);
+    font-size: 3.5rem;
+  }
+  .service-grid {
+    grid-template-columns: 3fr 2fr;
+    align-items: center;
+  }
+  @media (max-width: 992px) {
+    .service-grid { grid-template-columns: 1fr; }
+    .page-header h1 { font-size: 2.4rem; }
+  }
+  .service-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: var(--shadow-lg);
+  }
+  .service-content p,
+  .loc-text p,
+  .loc-body,
+  .snapshot,
+  .card-text,
+  .faq-item p,
+  .conclusion-section p {
+    text-align: justify;
+    overflow-wrap: break-word;
+  }
+  .snapshot {
+    border-left: 4px solid var(--primary);
+    padding-left: 1rem;
+    color: var(--secondary);
+    font-weight: 500;
+  }
+  .inline-link {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .alt-section {
+    background: var(--bg-gray);
+  }
+  .loc-intro {
+    max-width: 880px;
+    margin: 0 auto 2.5rem;
+    color: var(--text-gray);
+  }
+  .loc-body {
+    max-width: 900px;
+    margin: 1.5rem auto 0;
+    color: var(--text-gray);
+  }
+  .loc-text {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .build-grid {
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  }
+  .build-grid .card-content {
+    padding: 1.75rem;
+  }
+  .build-grid .card-title {
+    border-top: 3px solid var(--primary);
+    padding-top: 1rem;
+  }
+  .build-grid .card-text {
+    margin-bottom: 0;
+  }
+  .faq-list {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    gap: 1.25rem;
+  }
+  .faq-item {
+    background: var(--bg-main);
+    border-radius: 8px;
+    box-shadow: var(--shadow-sm);
+    padding: 1.5rem 1.75rem;
+    border-left: 4px solid var(--primary);
+  }
+  .faq-item h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.6rem;
+  }
+  .faq-item p {
+    color: var(--text-gray);
+  }
+  .cta-banner {
+    background: var(--secondary);
+    color: var(--text-light);
+    text-align: center;
+    padding: 4rem 0;
+  }
+  .cta-banner h2 {
+    color: var(--text-light);
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+  }
+  .cta-banner p {
+    color: #cbd5e1;
+    max-width: 700px;
+    margin: 0 auto 1.75rem;
+  }
+  .cta-banner .phone {
+    margin-top: 1.25rem;
+    color: var(--accent);
+    font-weight: 600;
+  }
+  .area-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    justify-content: center;
+    margin-top: 1.5rem;
+  }
+  .area-links a {
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--bg-gray);
+    background: var(--bg-main);
+    border-radius: 999px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--secondary);
+    box-shadow: var(--shadow-sm);
+  }
+  .area-links a:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+  }
+  .nearby {
+    margin-top: 2rem;
+    text-align: center;
+    color: var(--text-gray);
+  }
+  .nearby p {
+    text-align: center;
+  }
+  .nearby .area-links {
+    margin-top: 0.75rem;
+  }
+
+  @media (max-width: 768px) {
+    .page-header { padding: 4.5rem 0 3.5rem; }
+    .page-header h1 { font-size: 1.95rem; line-height: 1.25; }
+    .cta-banner { padding: 3rem 0; }
+    .cta-banner h2 { font-size: 1.65rem; }
+  }
+  @media (max-width: 640px) {
+    .page-header h1 { font-size: 1.65rem; }
+    .build-grid { grid-template-columns: 1fr; }
+    .faq-item { padding: 1.25rem; }
+    .faq-item h3 { font-size: 1.05rem; }
+    .area-links { gap: 0.5rem; }
+    .area-links a { padding: 0.48rem 0.9rem; font-size: 0.85rem; }
+  }
+  @media (max-width: 480px) {
+    .service-content .btn,
+    .cta-banner .btn {
+      width: 100%;
+    }
+  }
+</style>

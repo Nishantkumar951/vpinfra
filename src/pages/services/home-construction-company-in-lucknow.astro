@@ -1,0 +1,573 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const schemas = [
+  {
+    "@context": "https://schema.org",
+    "@type": "ConstructionBusiness",
+    "name": "V.P. Infra Properties (OPC) Private Limited",
+    "url": "https://vpinfra.co.in/",
+    "logo": "https://vpinfra.co.in/images/logo.jpg",
+    "telephone": "+91-8840069902",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "M 652, Sector M, Ashiyana Colony, Kanpur Road",
+      "addressLocality": "Lucknow",
+      "postalCode": "226012",
+      "addressRegion": "UP",
+      "addressCountry": "IN"
+    },
+    "areaServed": {
+      "@type": "Place",
+      "name": "Lucknow, Uttar Pradesh"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Home Construction",
+    "name": "Home Construction Company in Lucknow",
+    "url": "https://vpinfra.co.in/services/home-construction-company-in-lucknow/",
+    "areaServed": {
+      "@type": "Place",
+      "name": "Lucknow, Uttar Pradesh"
+    },
+    "provider": {
+      "@type": "ConstructionBusiness",
+      "name": "V.P. Infra Properties (OPC) Private Limited",
+      "url": "https://vpinfra.co.in/"
+    },
+    "description": "Hire a trusted Home Construction Company in Lucknow. VP Infra builds ISO 9001:2015 turnkey houses with branded materials and clear BOQ scope. Call 8840069902."
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How Is House Construction Cost in Lucknow Calculated for My Plot?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Final construction cost depends on your plot area, number of floors, soil bearing depth, plinth height, and chosen tile, plumbing, and woodwork specifications. VP Infra visits your Lucknow plot within 48 hours and prepares a written, line by line Bill of Quantities tailored to your exact drawing."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which Is the Best ISO Certified Home Construction Company in Lucknow?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "V.P. Infra Properties (OPC) Private Limited is an ISO 9001:2015 certified and MSME registered (UDYAM UP 50 0085926) Home Construction Company in Lucknow. With offices in Ashiyana Colony, VP Infra offers soil testing, LDA map support, written Bill of Quantities pricing, and weekly engineer photo updates."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How Long Does LDA Map Approval Take Through OBPAS in Lucknow?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Residential plots up to 100 sq m can get rapid clearance under OBPAS Fastpass, while plots up to 500 sq m qualify for licensed architect certified filing. Standard multi floor house sanctions typically take 45 to 75 days if sale deed, mutation, and structural documents are complete."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is Soil Testing Necessary Before House Construction in Lucknow?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Lucknow rests on Gangetic alluvial soil where bearing capacity varies between 8 and 12 tonnes per sq m and groundwater runs shallow near the Gomti river. A simple soil test prevents foundation settlement, wall cracks, and dampness, especially for G+1 and G+2 homes."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What Is Included in Turnkey House Construction in Lucknow?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Turnkey house construction covers foundation excavation, RCC framing, brickwork or AAC blocks, plastering, waterproofing, flooring tiles, concealed FR wiring, CPVC plumbing, flush doors, windows, and painting under one written agreement. Borewell, boundary walls, LDA fees, and loose furniture are quoted separately."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can You Build a Solar Ready Home Under PM Surya Ghar Yojna?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. VP Infra is UPNEDA empanelled for rooftop solar installations under PM Surya Ghar Muft Bijli Yojna. During house construction, our team plans parapet heights, roof load, and concealed electrical conduits so solar panels install cleanly without drilling finished slabs later."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://vpinfra.co.in/" },
+      { "@type": "ListItem", "position": 2, "name": "Home Construction Company in Lucknow", "item": "https://vpinfra.co.in/services/home-construction-company-in-lucknow/" }
+    ]
+  }
+];
+---
+
+<Layout 
+  titleOverride="Best Home Construction Company in Lucknow, UP | VP Infra"
+  description="Hire a trusted Home Construction Company in Lucknow. VP Infra builds ISO 9001:2015 turnkey houses with branded materials and clear BOQ scope. Call 8840069902."
+>
+  {schemas.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
+
+  <!-- Page Header -->
+  <section class="page-header text-center" style="background-image: linear-gradient(rgba(10, 25, 47, 0.8), rgba(10, 25, 47, 0.8)), url('/images/home-construction-company-lucknow.webp');">
+    <div class="container">
+      <h1 class="fade-in-up">Home Construction Company in Lucknow</h1>
+      <p class="fade-in-up mt-4">Turnkey family homes, duplexes, and custom villas built on your plot with clear pricing and ISO certified engineering.</p>
+    </div>
+  </section>
+
+  <!-- Service Details -->
+  <section class="service-details">
+    <div class="container">
+      <div class="grid gap-8 service-grid">
+        <div class="service-content fade-in-up">
+          <h2 class="section-title" style="text-align: left; margin-bottom: 2rem;">Turnkey Houses Built With Honest Budgets and Clear Timelines</h2>
+          <p class="mb-4 snapshot">V.P. Infra Properties (OPC) Private Limited is an ISO 9001:2015 certified Home Construction Company in Lucknow that designs and builds independent houses, duplexes, and custom villas from soil test to key handover. Every home includes a written Bill of Quantities, branded materials, and dedicated site supervision from our Ashiyana Colony engineering office.</p>
+          <p class="mb-4">Building a family house on your own plot should feel exciting, yet many Lucknow plot owners end up stressed by delayed masons, hidden extra charges, and cheap material swaps hidden behind fresh plaster. As a trusted house construction company in Lucknow, we remove those surprises before excavation starts. You see the cement brand, steel grade, tile allowance, and stage wise payment schedule on paper upfront.</p>
+          <p class="mb-4">Whether you are working with independent house builders in Lucknow for a single storey ground home, planning two independent floors with our <a href="/services/duplex-construction-company-in-lucknow/" class="inline-link">duplex construction team</a>, or exploring broader <a href="/services/residential-construction-services-in-lucknow/" class="inline-link">residential construction services</a>, one qualified engineer stays responsible for your site from day one.</p>
+          
+          <div class="mt-8">
+            <a href="/contact-us/" class="btn btn-primary">Book a Free Site Visit</a>
+          </div>
+        </div>
+        <div class="service-image fade-in-up" style="animation-delay: 0.2s;">
+          <img src="/images/home-construction-company-lucknow.webp" alt="Home Construction Company in Lucknow showing modern G+1 house and VP Infra engineer" width="1280" height="853" loading="eager" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Homes We Design and Build Section -->
+  <section class="alt-section homes-build-section">
+    <div class="container">
+      <h2 class="section-title">Homes We Design and Build Across Lucknow</h2>
+      <div class="loc-intro">
+        <p class="snapshot">As experienced independent house builders and residential construction contractors in Lucknow, V.P. Infra Properties engineers custom family homes across every plot size and colony rule. Whether you are starting on a vacant LDA plot or replacing an older structure, every home is built for daylight, ventilation, and lasting strength.</p>
+      </div>
+      <div class="grid gap-8 homes-showcase-grid">
+        <div class="home-type-card fade-in-up">
+          <div class="home-type-icon" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-6h6v6"/></svg>
+          </div>
+          <div class="home-type-body">
+            <h3>Independent Family Homes</h3>
+            <p>Ground floor, G+1, and G+2 Vastu friendly layouts designed around natural daylight, cross ventilation, covered car parking, and comfortable family movement.</p>
+          </div>
+        </div>
+
+        <div class="home-type-card fade-in-up">
+          <div class="home-type-icon" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V8l7-5 7 5v13"/><path d="M12 21V11"/><path d="M8 12h1"/><path d="M15 12h1"/></svg>
+          </div>
+          <div class="home-type-body">
+            <h3>Duplex and Multi Generation Villas</h3>
+            <p>Two self contained residential units on one plot with independent entrances, separate electric meters, and acoustic party walls built with our <a href="/services/duplex-construction-company-in-lucknow/" class="inline-link">duplex construction team</a>.</p>
+          </div>
+        </div>
+
+        <div class="home-type-card fade-in-up">
+          <div class="home-type-icon" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg>
+          </div>
+          <div class="home-type-body">
+            <h3>Old House Demolition and Rebuilds</h3>
+            <p>Controlled dismantling of ageing structures in settled colonies with party wall shoring for adjoining neighbours, fresh soil testing, and Seismic Zone III RCC frames.</p>
+          </div>
+        </div>
+
+        <div class="home-type-card fade-in-up">
+          <div class="home-type-icon" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="M4.93 4.93l1.41 1.41"/><path d="M17.66 17.66l1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="M6.34 17.66l-1.41 1.41"/><path d="M19.07 4.93l-1.41 1.41"/></svg>
+          </div>
+          <div class="home-type-body">
+            <h3>Solar Ready Turnkey Finishing</h3>
+            <p>Complete vitrified tiling, woodwork, CPVC plumbing, FR wiring, and pre laid roof conduits ready for <a href="/services/solar-installation/" class="inline-link">PM Surya Ghar solar installation</a> without breaking slabs later.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6-Stage Process Section -->
+  <section class="process-section">
+    <div class="container">
+      <h2 class="section-title">How Our Turnkey House Construction in Lucknow Works Step by Step</h2>
+      <div class="loc-intro">
+        <p class="snapshot">VP Infra executes turnkey house construction in Lucknow across six documented milestones so homeowners never lose track of quality or spending. From geotechnical soil testing on Gangetic alluvium to final plumbing pressure checks, every stage requires an engineer sign off before moving ahead.</p>
+      </div>
+      <div class="grid gap-8 build-grid">
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">1. Plot Inspection and Soil Test</h3>
+            <p class="card-text">We check road level, neighbouring walls, and drainage within 48 hours and test Gangetic alluvial soil bearing capacity (8 to 12 tonnes/sq m).</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">2. 2D Plans and LDA or UPAVP Sanction</h3>
+            <p class="card-text">Our architects design Vastu friendly layouts and handle OBPAS Fastpass (up to 100 sq m) or standard LDA and UPAVP map approvals.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">3. Signed BOQ and Fixed Schedule</h3>
+            <p class="card-text">We lock material specifications, brand names, and month wise targets in writing so supply swings don't derail your plan.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">4. Seismic Zone III RCC Frame</h3>
+            <p class="card-text">Foundations, M25 columns, and Fe 500D steel cages follow IS 1893 and IS 13920 norms, paired with AAC blocks for cooler rooms.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">5. Three Layer Waterproofing</h3>
+            <p class="card-text">Plinth damp proofing, bathroom elastomeric membranes, and terrace thermal waterproofing protect walls before plaster and paint begin.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">6. Finishing, Snag Audit and Handover</h3>
+            <p class="card-text">After pressure testing plumbing and electrical circuits, we hand over keys with a 10 year structural and 3 year waterproofing assurance.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Locations We Cover -->
+  <section class="locations-section" id="locations">
+  <div class="container">
+  <h2 class="section-title">Locations We Cover for Home Construction in Lucknow</h2>
+  <p class="loc-intro">From Gomti Nagar to Sitapur Road, V.P. Infra Properties builds independent houses, duplexes, and custom villas across Lucknow. Select your area to see local plot rules, soil behaviour, and neighbourhood house budgets.</p>
+  <div class="loc-grid">
+  <a href="/services/home-construction-company-in-gomti-nagar-lucknow/" class="loc-card fade-in-up" title="Home Construction Company in Gomti Nagar, Lucknow"><span class="loc-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 30V12h12v18M26 30V20h10v10"/><path d="M4 38c4-4 8 4 12 0s8 4 12 0 8 4 12 0 4 0 4 0"/></svg></span><span class="loc-name">Gomti Nagar</span><span class="loc-sub">Home Construction in Gomti Nagar</span></a>
+  <a href="/services/home-construction-company-in-gomti-nagar-extension-lucknow/" class="loc-card fade-in-up" title="Home Construction Company in Gomti Nagar Extension, Lucknow"><span class="loc-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 40V18h14v22M20 40V8h14v32M4 40h40"/><path d="M38 22v-8M34 18l4-4 4 4"/></svg></span><span class="loc-name">Gomti Nagar Extension</span><span class="loc-sub">Home Construction in Gomti Nagar Extension</span></a>
+  <a href="/services/home-construction-company-in-hazratganj-lucknow/" class="loc-card fade-in-up" title="Home Construction Company in Hazratganj, Lucknow"><span class="loc-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 40V20l18-10 18 10v20M17 40V29a7 7 0 0114 0v11M4 40h40"/><path d="M24 10V6"/></svg></span><span class="loc-name">Hazratganj</span><span class="loc-sub">Home Construction in Hazratganj</span></a>
+  <a href="/services/home-construction-company-in-aliganj-lucknow/" class="loc-card fade-in-up" title="Home Construction Company in Aliganj, Lucknow"><span class="loc-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 40h32M12 40V28h24v12M15 28a9 9 0 0118 0"/><path d="M24 19v-6"/><circle cx="24" cy="11" r="2"/></svg></span><span class="loc-name">Aliganj</span><span class="loc-sub">Home Construction in Aliganj</span></a>
+  <a href="/services/home-construction-company-in-indira-nagar-lucknow/" class="loc-card fade-in-up" title="Home Construction Company in Indira Nagar, Lucknow"><span class="loc-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 40V10h20v30M28 40V22h12v18M4 40h40M14 18h2M20 18h2M14 26h2M20 26h2M14 34h2M20 34h2M33 29h2M33 35h2"/></svg></span><span class="loc-name">Indira Nagar</span><span class="loc-sub">Home Construction in Indira Nagar</span></a>
+  <a href="/services/home-construction-company-in-mahanagar-lucknow/" class="loc-card fade-in-up" title="Home Construction Company in Mahanagar, Lucknow"><span class="loc-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 40V24h8v16M13 40V12h11v28M24 40V20h8v20M32 40V28h9v12M4 40h40M17 18h3M17 26h3M17 34h3"/></svg></span><span class="loc-name">Mahanagar</span><span class="loc-sub">Home Construction in Mahanagar</span></a>
+  <a href="/services/home-construction-company-in-jankipuram-lucknow/" class="loc-card fade-in-up" title="Home Construction Company in Jankipuram, Lucknow"><span class="loc-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 22L24 7l19 15M9 19v21h30V19M20 40V29h8v11M30 25h5M13 25h5"/></svg></span><span class="loc-name">Jankipuram</span><span class="loc-sub">Home Construction in Jankipuram</span></a>
+  <a href="/services/home-construction-company-in-ashiyana-lucknow/" class="loc-card fade-in-up" title="Home Construction Company in Ashiyana, Lucknow"><span class="loc-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M24 5a12 12 0 00-12 12c0 9 12 26 12 26s12-17 12-26A12 12 0 0024 5z"/><path d="M18 19l6-5 6 5v6H18z"/></svg></span><span class="loc-name">Ashiyana</span><span class="loc-sub">Home Construction in Ashiyana</span></a>
+  <a href="/services/home-construction-company-in-alambagh-lucknow/" class="loc-card fade-in-up" title="Home Construction Company in Alambagh, Lucknow"><span class="loc-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 10h30a2 2 0 012 2v22H7V12a2 2 0 012-2zM7 24h34M7 34h34M14 40v-6M34 40v-6M13 17h8M27 17h8"/><circle cx="14" cy="29" r="1.5"/><circle cx="34" cy="29" r="1.5"/></svg></span><span class="loc-name">Alambagh</span><span class="loc-sub">Home Construction in Alambagh</span></a>
+  <a href="/services/home-construction-company-in-rajajipuram-lucknow/" class="loc-card fade-in-up" title="Home Construction Company in Rajajipuram, Lucknow"><span class="loc-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 40V12l10-6 10 6v28M14 20h20M14 28h20M14 36h20M4 40h40M22 40v-4h4v4"/></svg></span><span class="loc-name">Rajajipuram</span><span class="loc-sub">Home Construction in Rajajipuram</span></a>
+  <a href="/services/home-construction-company-in-chinhat-lucknow/" class="loc-card fade-in-up" title="Home Construction Company in Chinhat, Lucknow"><span class="loc-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 10h38v32H5zM5 18h38M5 26h38M5 34h38M18 10v8M32 18v8M18 26v8M32 34v8"/></svg></span><span class="loc-name">Chinhat</span><span class="loc-sub">Home Construction in Chinhat</span></a>
+  <a href="/services/home-construction-company-in-faizabad-road-lucknow/" class="loc-card fade-in-up" title="Home Construction Company in Faizabad Road, Lucknow"><span class="loc-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19 6L7 42M29 6l12 36M24 10v6M24 22v7M24 35v7"/></svg></span><span class="loc-name">Faizabad Road</span><span class="loc-sub">Home Construction in Faizabad Road</span></a>
+  <a href="/services/home-construction-company-in-sultanpur-road-lucknow/" class="loc-card fade-in-up" title="Home Construction Company in Sultanpur Road, Lucknow"><span class="loc-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 16h30l-2.5 24h-25zM17 22v-6a7 7 0 0114 0v6"/></svg></span><span class="loc-name">Sultanpur Road</span><span class="loc-sub">Home Construction in Sultanpur Road</span></a>
+  <a href="/services/home-construction-company-in-shaheed-path-lucknow/" class="loc-card fade-in-up" title="Home Construction Company in Shaheed Path, Lucknow"><span class="loc-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 18h40M4 24h40M5 38c3-14 14-14 17 0M26 38c3-14 14-14 17 0M3 38h42M10 24v6M24 24v8M38 24v6"/></svg></span><span class="loc-name">Shaheed Path</span><span class="loc-sub">Home Construction in Shaheed Path</span></a>
+  <a href="/services/home-construction-company-in-kanpur-road-lucknow/" class="loc-card fade-in-up" title="Home Construction Company in Kanpur Road, Lucknow"><span class="loc-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 32V12h24v20M28 20h9l7 9v3H28M4 32h40"/><circle cx="14" cy="36" r="4"/><circle cx="35" cy="36" r="4"/></svg></span><span class="loc-name">Kanpur Road</span><span class="loc-sub">Home Construction in Kanpur Road</span></a>
+  <a href="/services/home-construction-company-in-vrindavan-yojana-lucknow/" class="loc-card fade-in-up" title="Home Construction Company in Vrindavan Yojana, Lucknow"><span class="loc-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M24 40V26l9-7 9 7v14M4 40h40M14 26v14M30 40v-8h6v8"/><circle cx="14" cy="17" r="8"/></svg></span><span class="loc-name">Vrindavan Yojana</span><span class="loc-sub">Home Construction in Vrindavan Yojana</span></a>
+  <a href="/services/home-construction-company-in-sushant-golf-city-lucknow/" class="loc-card fade-in-up" title="Home Construction Company in Sushant Golf City, Lucknow"><span class="loc-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M17 6v34M17 6l17 7-17 7M8 40h22"/><circle cx="38" cy="38" r="3"/></svg></span><span class="loc-name">Sushant Golf City</span><span class="loc-sub">Home Construction in Sushant Golf City</span></a>
+  <a href="/services/home-construction-company-in-krishna-nagar-lucknow/" class="loc-card fade-in-up" title="Home Construction Company in Krishna Nagar, Lucknow"><span class="loc-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 6h24a4 4 0 014 4v22a4 4 0 01-4 4H12a4 4 0 01-4-4V10a4 4 0 014-4zM8 22h32M15 36l-4 6M33 36l4 6M18 11h12"/><circle cx="16" cy="29" r="1.6"/><circle cx="32" cy="29" r="1.6"/></svg></span><span class="loc-name">Krishna Nagar</span><span class="loc-sub">Home Construction in Krishna Nagar</span></a>
+  <a href="/services/home-construction-company-in-amausi-lucknow/" class="loc-card fade-in-up" title="Home Construction Company in Amausi, Lucknow"><span class="loc-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M24 4c2 0 3 2 3 4v12l17 11v4l-17-5v9l5 4v3l-8-2-8 2v-3l5-4v-9L4 35v-4l17-11V8c0-2 1-4 3-4z"/></svg></span><span class="loc-name">Amausi</span><span class="loc-sub">Home Construction in Amausi</span></a>
+  <a href="/services/home-construction-company-in-sitapur-road-lucknow/" class="loc-card fade-in-up" title="Home Construction Company in Sitapur Road, Lucknow"><span class="loc-icon"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="44" height="44" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 22L24 8l19 14M9 20v20h30V20M30 14V8h5v10M19 40V29h10v11M4 40h40"/></svg></span><span class="loc-name">Sitapur Road</span><span class="loc-sub">Home Construction in Sitapur Road</span></a>
+  </div>
+  </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="faq-section">
+    <div class="container">
+      <h2 class="section-title">Frequently Asked Questions About Home Construction in Lucknow</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>How Is House Construction Cost in Lucknow Calculated for My Plot?</h3>
+          <p>Final construction cost depends on your plot area, number of floors, soil bearing depth, plinth height, and chosen tile, plumbing, and woodwork specifications. VP Infra visits your Lucknow plot within 48 hours and prepares a written, line by line Bill of Quantities tailored to your exact drawing.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Which Is the Best ISO Certified Home Construction Company in Lucknow?</h3>
+          <p>V.P. Infra Properties (OPC) Private Limited is an ISO 9001:2015 certified and MSME registered (UDYAM UP 50 0085926) Home Construction Company in Lucknow. With offices in Ashiyana Colony, VP Infra offers soil testing, LDA map support, written Bill of Quantities pricing, and weekly engineer photo updates.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How Long Does LDA Map Approval Take Through OBPAS in Lucknow?</h3>
+          <p>Residential plots up to 100 sq m can get rapid clearance under OBPAS Fastpass, while plots up to 500 sq m qualify for licensed architect certified filing. Standard multi floor house sanctions typically take 45 to 75 days if sale deed, mutation, and structural documents are complete.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Is Soil Testing Necessary Before House Construction in Lucknow?</h3>
+          <p>Yes. Lucknow rests on Gangetic alluvial soil where bearing capacity varies between 8 and 12 tonnes per sq m and groundwater runs shallow near the Gomti river. A simple soil test prevents foundation settlement, wall cracks, and dampness, especially for G+1 and G+2 homes.</p>
+        </div>
+        <div class="faq-item">
+          <h3>What Is Included in Turnkey House Construction in Lucknow?</h3>
+          <p>Turnkey house construction covers foundation excavation, RCC framing, brickwork or AAC blocks, plastering, waterproofing, flooring tiles, concealed FR wiring, CPVC plumbing, flush doors, windows, and painting under one written agreement. Borewell, boundary walls, LDA fees, and loose furniture are quoted separately.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Can You Build a Solar Ready Home Under PM Surya Ghar Yojna?</h3>
+          <p>Yes. VP Infra is UPNEDA empanelled for rooftop solar installations under PM Surya Ghar Muft Bijli Yojna. During house construction, our team plans parapet heights, roof load, and concealed electrical conduits so solar panels install cleanly without drilling finished slabs later.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Conclusion Section -->
+  <section class="alt-section conclusion-section">
+    <div class="container loc-text">
+      <h2 class="section-title">Build Your Family House With a Reliable Home Construction Company in Lucknow</h2>
+      <p class="mb-4">Your home is likely the single biggest asset you will build for your family, so choosing a transparent Home Construction Company in Lucknow matters more than chasing the cheapest verbal quote. V.P. Infra Properties (OPC) Private Limited brings ISO 9001:2015 discipline, Gangetic soil engineering, and clear written contracts together under one local roof in Ashiyana Colony. Read our <a href="/blog/home-construction-company-in-lucknow/" class="inline-link">home construction guide for Lucknow homeowners</a>, explore our <a href="/services/turnkey-building-contractors-in-lucknow/" class="inline-link">turnkey building contractor process</a>, or book a 48 hour plot assessment today.</p>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Plan Your Lucknow Home With VP Infra</h2>
+      <p>Tell us your plot size, area, and floor requirement. We will visit your site and send a written Bill of Quantities estimate.</p>
+      <a href="/contact-us/" class="btn btn-primary">Get a Quote</a>
+      <p class="phone">Call or WhatsApp 8840069902</p>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .page-header {
+    background-size: cover;
+    background-position: center;
+    color: var(--text-light);
+    padding: 8rem 0 6rem;
+  }
+  .page-header h1 {
+    color: var(--text-light);
+    font-size: 3.5rem;
+  }
+  .service-grid {
+    grid-template-columns: 3fr 2fr;
+    align-items: center;
+  }
+  @media (max-width: 992px) {
+    .service-grid { grid-template-columns: 1fr; }
+    .page-header h1 { font-size: 2.4rem; }
+  }
+  .service-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: var(--shadow-lg);
+  }
+  .service-content p,
+  .loc-text p,
+  .card-text,
+  .home-type-body p,
+  .conclusion-section p,
+  .faq-item p {
+    text-align: justify;
+    overflow-wrap: break-word;
+  }
+  .snapshot {
+    border-left: 4px solid var(--primary);
+    padding-left: 1rem;
+    color: var(--secondary);
+    font-weight: 500;
+    text-align: justify;
+  }
+  .inline-link {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .homes-showcase-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  @media (max-width: 520px) {
+    .home-type-card {
+      flex-direction: column;
+      padding: 1.35rem;
+      gap: 0.9rem;
+    }
+  }
+  .home-type-card {
+    background: var(--bg-main);
+    border-radius: 10px;
+    padding: 1.75rem;
+    box-shadow: var(--shadow-md);
+    border-left: 4px solid var(--primary);
+    display: flex;
+    gap: 1.25rem;
+    align-items: flex-start;
+    transition: var(--transition);
+  }
+  .home-type-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover);
+  }
+  .home-type-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: rgba(255, 123, 0, 0.12);
+    color: var(--primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .home-type-body h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.5rem;
+    color: var(--secondary);
+  }
+  .home-type-body p {
+    color: var(--text-gray);
+    font-size: 0.95rem;
+    margin: 0;
+  }
+  .alt-section {
+    background: var(--bg-gray);
+  }
+  .process-section .card {
+    background: var(--bg-gray);
+  }
+  .loc-intro {
+    max-width: 880px;
+    margin: 0 auto 2.5rem;
+    color: var(--text-gray);
+  }
+  .loc-body {
+    max-width: 900px;
+    margin: 1.5rem auto 0;
+    color: var(--text-gray);
+  }
+  .loc-text {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .build-grid {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  }
+  .build-grid .card-content {
+    padding: 1.75rem;
+  }
+  .build-grid .card-title {
+    border-top: 3px solid var(--primary);
+    padding-top: 1rem;
+  }
+  .build-grid .card-text {
+    margin-bottom: 0;
+  }
+  .locations-section {
+    background: var(--bg-gray);
+  }
+  .locations-section .loc-intro {
+    max-width: 800px;
+    margin: 0 auto 3rem;
+    text-align: center;
+    color: var(--text-gray);
+  }
+  .loc-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+  }
+  @media (max-width: 992px) { .loc-grid { grid-template-columns: repeat(3, 1fr); } }
+  @media (max-width: 700px) { .loc-grid { grid-template-columns: repeat(2, 1fr); gap: 1rem; } }
+  @media (max-width: 420px) { .loc-grid { grid-template-columns: 1fr; } }
+  .loc-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background: var(--bg-main);
+    border-radius: 8px;
+    padding: 1.75rem 1rem;
+    box-shadow: var(--shadow-md);
+    border-bottom: 3px solid transparent;
+    transition: var(--transition);
+  }
+  .loc-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-hover);
+    border-bottom-color: var(--primary);
+  }
+  .loc-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 76px;
+    height: 76px;
+    border-radius: 50%;
+    background: rgba(255, 123, 0, 0.1);
+    color: var(--primary);
+    margin-bottom: 1rem;
+    transition: var(--transition);
+  }
+  .loc-card:hover .loc-icon {
+    background: var(--primary);
+    color: var(--text-light);
+  }
+  .loc-name {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 1.15rem;
+    color: var(--secondary);
+    line-height: 1.25;
+  }
+  .loc-sub {
+    margin-top: 0.4rem;
+    font-size: 0.85rem;
+    color: var(--text-gray);
+  }
+  .faq-section {
+    background: var(--bg-main);
+  }
+  .faq-list {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    gap: 1.25rem;
+  }
+  .faq-item {
+    background: var(--bg-gray);
+    border-radius: 8px;
+    box-shadow: var(--shadow-sm);
+    padding: 1.5rem 1.75rem;
+    border-left: 4px solid var(--primary);
+  }
+  .faq-item h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.6rem;
+  }
+  .faq-item p {
+    color: var(--text-gray);
+  }
+  .cta-banner {
+    background: var(--secondary);
+    color: var(--text-light);
+    text-align: center;
+    padding: 4rem 0;
+  }
+  .cta-banner h2 {
+    color: var(--text-light);
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+  }
+  .cta-banner p {
+    color: #cbd5e1;
+    max-width: 700px;
+    margin: 0 auto 1.75rem;
+  }
+  .cta-banner .phone {
+    margin-top: 1.25rem;
+    color: var(--accent);
+    font-weight: 600;
+  }
+  @media (max-width: 768px) {
+    .homes-showcase-grid { grid-template-columns: 1fr; }
+    .page-header { padding: 4.5rem 0 3.5rem; }
+    .page-header h1 { font-size: 1.95rem; line-height: 1.25; }
+    .cta-banner { padding: 3rem 0; }
+    .cta-banner h2 { font-size: 1.65rem; }
+  }
+  @media (max-width: 640px) {
+    .page-header h1 { font-size: 1.65rem; }
+    .build-grid { grid-template-columns: 1fr; }
+    .faq-item { padding: 1.25rem; }
+    .faq-item h3 { font-size: 1.05rem; }
+  }
+  @media (max-width: 480px) {
+    .service-content .btn,
+    .cta-banner .btn {
+      width: 100%;
+    }
+  }
+</style>

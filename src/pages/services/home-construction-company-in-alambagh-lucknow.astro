@@ -1,0 +1,423 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const schemas = [
+  {
+    "@context": "https://schema.org",
+    "@type": "ConstructionBusiness",
+    "name": "V.P. Infra Properties (OPC) Private Limited",
+    "url": "https://vpinfra.co.in/",
+    "logo": "https://vpinfra.co.in/images/logo.jpg",
+    "telephone": "+91 8840069902",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "M 652, Sector M, Ashiyana Colony, Kanpur Road",
+      "addressLocality": "Lucknow",
+      "postalCode": "226012",
+      "addressRegion": "UP",
+      "addressCountry": "IN"
+    },
+    "areaServed": {
+      "@type": "Place",
+      "name": "Alambagh, Lucknow, Uttar Pradesh"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Home Construction",
+    "name": "Home Construction Company in Alambagh, Lucknow",
+    "url": "https://vpinfra.co.in/services/home-construction-company-in-alambagh-lucknow/",
+    "areaServed": {
+      "@type": "Place",
+      "name": "Alambagh, Lucknow, Uttar Pradesh"
+    },
+    "provider": {
+      "@type": "ConstructionBusiness",
+      "name": "V.P. Infra Properties (OPC) Private Limited",
+      "url": "https://vpinfra.co.in/"
+    },
+    "description": "Local Home Construction Company in Alambagh, Lucknow. VP Infra builds ISO 9001:2015 turnkey houses and G+1 family homes with clear BOQ scope. Call 8840069902."
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How Is House Construction Cost Estimated in Alambagh, Lucknow?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "House construction cost in Alambagh depends on soil density, whether an existing house needs dismantling, built up floor area, and chosen material brand tiers. Following a free site visit from our nearby Ashiyana office, VP Infra provides an itemised written Bill of Quantities specifying every brand, exclusion, and payment milestone."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How Do You Manage Construction in Narrow Alambagh Residential Lanes?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Colonies around Singar Nagar, Chander Nagar, and Phoenix Mall have busy traffic and tight turning corners. We schedule compact tractor or mini tipper deliveries during early morning hours, stack bricks neatly inside plot boundaries, and coordinate with neighbours to keep lanes unobstructed."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can You Rebuild an Old House Near Singar Nagar or Alambagh Market?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Our team inspects adjoining walls, safely dismantles old load bearing brickwork, protects shared neighbour structures with bracing, and builds a fresh earthquake resistant RCC frame with deep waterproofed plinth beams."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How Close Is Your Office to Alambagh Sites?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Our registered office in Sector M, Ashiyana Colony and our Khazana Complex branch are just 10 to 15 minutes from Phoenix Mall and Singar Nagar Metro Station, ensuring daily engineer supervision and quick site support."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://vpinfra.co.in/" },
+      { "@type": "ListItem", "position": 2, "name": "Home Construction Company in Lucknow", "item": "https://vpinfra.co.in/services/home-construction-company-in-lucknow/" },
+      { "@type": "ListItem", "position": 3, "name": "Home Construction Company in Alambagh, Lucknow", "item": "https://vpinfra.co.in/services/home-construction-company-in-alambagh-lucknow/" }
+    ]
+  }
+];
+---
+
+<Layout
+  titleOverride="Home Construction Company in Alambagh, Lucknow | VP Infra"
+  description="Local Home Construction Company in Alambagh, Lucknow. VP Infra builds ISO 9001:2015 turnkey houses and G+1 family homes with clear BOQ scope. Call 8840069902."
+>
+  {schemas.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
+
+  <!-- Page Header -->
+  <section class="page-header text-center" style="background-image: linear-gradient(rgba(10, 25, 47, 0.8), rgba(10, 25, 47, 0.8)), url('/images/home-locations/home-construction-alambagh-lucknow.webp');">
+    <div class="container">
+      <h1 class="fade-in-up">Home Construction Company in Alambagh, Lucknow</h1>
+      <p class="fade-in-up mt-4">Turnkey family houses, G+1 homes, and structural rebuilds near Phoenix Mall, Singar Nagar, and Chander Nagar.</p>
+    </div>
+  </section>
+
+  <!-- Service Details -->
+  <section class="service-details">
+    <div class="container">
+      <div class="grid gap-8 service-grid">
+        <div class="service-content fade-in-up">
+          <h2 class="section-title" style="text-align: left; margin-bottom: 2rem;">Reliable Family Homes Near Phoenix Mall and Singar Nagar</h2>
+          <p class="mb-4 snapshot">V.P. Infra Properties (OPC) Private Limited is an ISO 9001:2015 certified Home Construction Company in Alambagh, Lucknow, operating under MSME UDYAM UP 50 0085926 just 10 minutes down Kanpur Road from Phoenix Mall and Singar Nagar. We construct G+1 family houses, compact urban homes, and safe old home rebuilds backed by written Bill of Quantities scope.</p>
+          <p class="mb-4">Alambagh combines bustling commercial corridors with tightly settled family lanes across Chander Nagar, Geeta Palli, and Adarsh Nagar. Building here requires smart material scheduling, clean site housekeeping, and layouts that pull natural daylight into mid row plots bounded on three sides. As a nearby house construction company in Lucknow, our Ashiyana engineers reach your Alambagh plot quickly whenever a slab pour or inspection is scheduled.</p>
+          <p class="mb-4">Homeowners comparing residential construction contractors in Lucknow want written clarity on cement brands, steel diameter, and handover timelines. We put every material grade and stage payment milestone in a signed contract before excavation starts.</p>
+          <div class="mt-8">
+            <a href="/contact-us/" class="btn btn-primary">Book a Free Site Visit</a>
+          </div>
+        </div>
+        <div class="service-image fade-in-up" style="animation-delay: 0.2s;">
+          <img src="/images/home-locations/home-construction-alambagh-lucknow.webp" alt="Home Construction Company in Alambagh, Lucknow building a G+1 family house near Singar Nagar" width="1280" height="853" loading="eager" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Types of Homes Section -->
+  <section class="alt-section">
+    <div class="container">
+      <h2 class="section-title">Types of Homes We Build in Alambagh</h2>
+      <div class="loc-intro">
+        <p class="snapshot">As practical independent house builders in Lucknow, we plan Alambagh houses for compact street fronts, quiet bedrooms away from road noise, and smart vertical storage.</p>
+      </div>
+      <div class="grid gap-8 build-grid">
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">G+1 Family Houses</h3>
+            <p class="card-text">Two storey homes with ground floor parking, bright central OTS light shafts, and separate bedrooms for parents and children across Chander Nagar and Singar Nagar.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Old House Rebuilds</h3>
+            <p class="card-text">Safe dismantling of ageing single storey homes near Alambagh Market and rebuilding with M25 RCC framing while protecting adjoining boundary walls.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Home Plus Ground Parking Layouts</h3>
+            <p class="card-text">Stilt or semi stilt parking plans with upper living floors so cars and two wheelers stay safely inside your plot off busy Alambagh lanes.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Solar Ready Turnkey Finishing</h3>
+            <p class="card-text">Complete turnkey interiors, heat reflective terrace waterproofing, and pre laid roof conduits ready for solar panels under PM Surya Ghar Yojna.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Soil & Approvals Section -->
+  <section class="soil-section">
+    <div class="container loc-text">
+      <h2 class="section-title">Soil, Map Approvals and Site Execution in Alambagh</h2>
+      <p class="mb-4 snapshot">Alambagh sits on consolidated Gangetic alluvium where soil bearing typically measures 8 to 11 tonnes per sq m, while older residential lanes require strict attention to drainage slope and underground utility lines before excavation. This upfront planning keeps your house construction cost in Lucknow predictable from excavation to handover.</p>
+      <p class="mb-4">During excavation in Singar Nagar, Chander Nagar, and lanes off Kanpur Road, our engineers locate existing water and sewer connections first and test soil density below filled ground. We design Seismic Zone III RCC frames using M25 concrete and Fe 500D steel, paired with three layer waterproofing at plinth, bathroom, and roof levels to keep dampness out of shared boundary walls. With turnkey house construction in Lucknow managed under one contract, you get full material transparency from start to handover.</p>
+      <p class="mb-4">For plot approvals, we handle OBPAS Fastpass drawings for smaller plots up to 100 sq m as well as standard municipal and LDA submissions, while timing morning deliveries cleanly around Metro and market traffic. See full specifications on our <a href="/services/home-construction-company-in-lucknow/" class="inline-link">Home Construction Company in Lucknow</a> hub, or add clean rooftop power through our <a href="/services/solar-installation/" class="inline-link">UPNEDA solar installation</a> service.</p>
+      <div class="nearby">
+        <p>Explore nearby home construction areas we serve:</p>
+        <div class="area-links">
+          <a href="/services/home-construction-company-in-ashiyana-lucknow/">Home Construction in Ashiyana</a>
+          <a href="/services/home-construction-company-in-krishna-nagar-lucknow/">Home Construction in Krishna Nagar</a>
+          <a href="/services/home-construction-company-in-kanpur-road-lucknow/">Home Construction in Kanpur Road</a>
+          <a href="/services/home-construction-company-in-rajajipuram-lucknow/">Home Construction in Rajajipuram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="alt-section">
+    <div class="container">
+      <h2 class="section-title">Frequently Asked Questions About Home Construction in Alambagh</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>How Is House Construction Cost Estimated in Alambagh, Lucknow?</h3>
+          <p>House construction cost in Alambagh depends on soil density, whether an existing house needs dismantling, built up floor area, and chosen material brand tiers. Following a free site visit from our nearby Ashiyana office, VP Infra provides an itemised written Bill of Quantities specifying every brand, exclusion, and payment milestone.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How Do You Manage Construction in Narrow Alambagh Residential Lanes?</h3>
+          <p>Colonies around Singar Nagar, Chander Nagar, and Phoenix Mall have busy traffic and tight turning corners. We schedule compact tractor or mini tipper deliveries during early morning hours, stack bricks neatly inside plot boundaries, and coordinate with neighbours to keep lanes unobstructed.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Can You Rebuild an Old House Near Singar Nagar or Alambagh Market?</h3>
+          <p>Yes. Our team inspects adjoining walls, safely dismantles old load bearing brickwork, protects shared neighbour structures with bracing, and builds a fresh earthquake resistant RCC frame with deep waterproofed plinth beams.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How Close Is Your Office to Alambagh Sites?</h3>
+          <p>Our registered office in Sector M, Ashiyana Colony and our Khazana Complex branch are just 10 to 15 minutes from Phoenix Mall and Singar Nagar Metro Station, ensuring daily engineer supervision and quick site support.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Conclusion Section -->
+  <section class="conclusion-section">
+    <div class="container loc-text">
+      <h2 class="section-title">Why Choose Our Home Construction Company in Alambagh, Lucknow</h2>
+      <p class="mb-4">Building a family home in busy Alambagh calls for nearby engineering control, clean material logistics, and a contract with zero hidden surprises. As an accountable Home Construction Company in Alambagh, Lucknow, V.P. Infra Properties (OPC) Private Limited pairs ISO 9001:2015 supervision from our nearby Ashiyana office with written BOQ scope and a 10 year structural guarantee. Book your site inspection today for an itemised estimate.</p>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Plan Your Alambagh Home With VP Infra</h2>
+      <p>Share your plot size near Singar Nagar, Chander Nagar, or Kanpur Road. Our nearby engineer will inspect the site and send a written BOQ estimate.</p>
+      <a href="/contact-us/" class="btn btn-primary">Get a Quote</a>
+      <p class="phone">Call or WhatsApp 8840069902</p>
+    </div>
+  </section>
+
+  <!-- Other Areas -->
+  <section>
+    <div class="container text-center">
+      <h2 class="section-title" style="font-size:1.8rem">Other Areas We Serve in Lucknow</h2>
+      <div class="area-links">
+        <a href="/services/home-construction-company-in-gomti-nagar-lucknow/">Gomti Nagar</a>
+        <a href="/services/home-construction-company-in-gomti-nagar-extension-lucknow/">Gomti Nagar Extension</a>
+        <a href="/services/home-construction-company-in-hazratganj-lucknow/">Hazratganj</a>
+        <a href="/services/home-construction-company-in-aliganj-lucknow/">Aliganj</a>
+        <a href="/services/home-construction-company-in-indira-nagar-lucknow/">Indira Nagar</a>
+        <a href="/services/home-construction-company-in-mahanagar-lucknow/">Mahanagar</a>
+        <a href="/services/home-construction-company-in-jankipuram-lucknow/">Jankipuram</a>
+        <a href="/services/home-construction-company-in-ashiyana-lucknow/">Ashiyana</a>
+        <a href="/services/home-construction-company-in-rajajipuram-lucknow/">Rajajipuram</a>
+        <a href="/services/home-construction-company-in-chinhat-lucknow/">Chinhat</a>
+        <a href="/services/home-construction-company-in-faizabad-road-lucknow/">Faizabad Road</a>
+        <a href="/services/home-construction-company-in-sultanpur-road-lucknow/">Sultanpur Road</a>
+        <a href="/services/home-construction-company-in-shaheed-path-lucknow/">Shaheed Path</a>
+        <a href="/services/home-construction-company-in-kanpur-road-lucknow/">Kanpur Road</a>
+        <a href="/services/home-construction-company-in-vrindavan-yojana-lucknow/">Vrindavan Yojana</a>
+        <a href="/services/home-construction-company-in-sushant-golf-city-lucknow/">Sushant Golf City</a>
+        <a href="/services/home-construction-company-in-krishna-nagar-lucknow/">Krishna Nagar</a>
+        <a href="/services/home-construction-company-in-amausi-lucknow/">Amausi</a>
+        <a href="/services/home-construction-company-in-sitapur-road-lucknow/">Sitapur Road</a>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .page-header {
+    background-size: cover;
+    background-position: center;
+    color: var(--text-light);
+    padding: 8rem 0 6rem;
+  }
+  .page-header h1 {
+    color: var(--text-light);
+    font-size: 3.5rem;
+  }
+  .service-grid {
+    grid-template-columns: 3fr 2fr;
+    align-items: center;
+  }
+  @media (max-width: 992px) {
+    .service-grid { grid-template-columns: 1fr; }
+    .page-header h1 { font-size: 2.4rem; }
+  }
+  .service-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: var(--shadow-lg);
+  }
+  .service-content p,
+  .loc-text p,
+  .loc-body,
+  .snapshot,
+  .card-text,
+  .faq-item p,
+  .conclusion-section p {
+    text-align: justify;
+    overflow-wrap: break-word;
+  }
+  .snapshot {
+    border-left: 4px solid var(--primary);
+    padding-left: 1rem;
+    color: var(--secondary);
+    font-weight: 500;
+  }
+  .inline-link {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .alt-section {
+    background: var(--bg-gray);
+  }
+  .loc-intro {
+    max-width: 880px;
+    margin: 0 auto 2.5rem;
+    color: var(--text-gray);
+  }
+  .loc-body {
+    max-width: 900px;
+    margin: 1.5rem auto 0;
+    color: var(--text-gray);
+  }
+  .loc-text {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .build-grid {
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  }
+  .build-grid .card-content {
+    padding: 1.75rem;
+  }
+  .build-grid .card-title {
+    border-top: 3px solid var(--primary);
+    padding-top: 1rem;
+  }
+  .build-grid .card-text {
+    margin-bottom: 0;
+  }
+  .faq-list {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    gap: 1.25rem;
+  }
+  .faq-item {
+    background: var(--bg-main);
+    border-radius: 8px;
+    box-shadow: var(--shadow-sm);
+    padding: 1.5rem 1.75rem;
+    border-left: 4px solid var(--primary);
+  }
+  .faq-item h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.6rem;
+  }
+  .faq-item p {
+    color: var(--text-gray);
+  }
+  .cta-banner {
+    background: var(--secondary);
+    color: var(--text-light);
+    text-align: center;
+    padding: 4rem 0;
+  }
+  .cta-banner h2 {
+    color: var(--text-light);
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+  }
+  .cta-banner p {
+    color: #cbd5e1;
+    max-width: 700px;
+    margin: 0 auto 1.75rem;
+  }
+  .cta-banner .phone {
+    margin-top: 1.25rem;
+    color: var(--accent);
+    font-weight: 600;
+  }
+  .area-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    justify-content: center;
+    margin-top: 1.5rem;
+  }
+  .area-links a {
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--bg-gray);
+    background: var(--bg-main);
+    border-radius: 999px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--secondary);
+    box-shadow: var(--shadow-sm);
+  }
+  .area-links a:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+  }
+  .nearby {
+    margin-top: 2rem;
+    text-align: center;
+    color: var(--text-gray);
+  }
+  .nearby p {
+    text-align: center;
+  }
+  .nearby .area-links {
+    margin-top: 0.75rem;
+  }
+
+  @media (max-width: 768px) {
+    .page-header { padding: 4.5rem 0 3.5rem; }
+    .page-header h1 { font-size: 1.95rem; line-height: 1.25; }
+    .cta-banner { padding: 3rem 0; }
+    .cta-banner h2 { font-size: 1.65rem; }
+  }
+  @media (max-width: 640px) {
+    .page-header h1 { font-size: 1.65rem; }
+    .build-grid { grid-template-columns: 1fr; }
+    .faq-item { padding: 1.25rem; }
+    .faq-item h3 { font-size: 1.05rem; }
+    .area-links { gap: 0.5rem; }
+    .area-links a { padding: 0.48rem 0.9rem; font-size: 0.85rem; }
+  }
+  @media (max-width: 480px) {
+    .service-content .btn,
+    .cta-banner .btn {
+      width: 100%;
+    }
+  }
+</style>

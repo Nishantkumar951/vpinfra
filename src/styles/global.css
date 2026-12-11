@@ -44,6 +44,14 @@ html {
   line-height: 1.6;
 }
 
+body {
+  overflow-x: clip;
+}
+
+img {
+  max-width: 100%;
+}
+
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-heading);
   font-weight: 700;
@@ -55,6 +63,10 @@ a {
   text-decoration: none;
   color: inherit;
   transition: var(--transition);
+}
+
+.inline-link, .related-links a, .know-card-body a {
+  text-decoration: none !important;
 }
 
 ul {
@@ -193,4 +205,33 @@ section {
 .card-text {
   color: var(--text-gray);
   margin-bottom: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 1.25rem;
+  }
+  section {
+    padding: 3.25rem 0;
+  }
+  .section-title {
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 1rem;
+  }
+  section {
+    padding: 2.75rem 0;
+  }
+  .section-title {
+    font-size: 1.55rem;
+    margin-bottom: 1.75rem;
+  }
+  .btn {
+    padding: 0.75rem 1.35rem;
+  }
 }

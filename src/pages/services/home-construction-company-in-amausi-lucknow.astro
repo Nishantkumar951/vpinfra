@@ -1,0 +1,417 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const schemas = [
+  {
+    "@context": "https://schema.org",
+    "@type": "ConstructionBusiness",
+    "name": "V.P. Infra Properties (OPC) Private Limited",
+    "url": "https://vpinfra.co.in/",
+    "logo": "https://vpinfra.co.in/images/logo.jpg",
+    "telephone": "+91 8840069902",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "M 652, Sector M, Ashiyana Colony, Kanpur Road",
+      "addressLocality": "Lucknow",
+      "postalCode": "226012",
+      "addressRegion": "UP",
+      "addressCountry": "IN"
+    },
+    "areaServed": {
+      "@type": "Place",
+      "name": "Amausi, Lucknow, Uttar Pradesh"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Home Construction",
+    "name": "Home Construction Company in Amausi, Lucknow",
+    "url": "https://vpinfra.co.in/services/home-construction-company-in-amausi-lucknow/",
+    "areaServed": {
+      "@type": "Place",
+      "name": "Amausi, Lucknow, Uttar Pradesh"
+    },
+    "provider": {
+      "@type": "ConstructionBusiness",
+      "name": "V.P. Infra Properties (OPC) Private Limited",
+      "url": "https://vpinfra.co.in/"
+    },
+    "description": "Local Home Construction Company in Amausi, Lucknow. VP Infra builds ISO 9001:2015 turnkey homes with AAI height compliance and clear BOQ plan. Call 8840069902."
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do Plots Near Amausi Airport Need AAI Height Clearance Before House Construction?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Residential plots around Amausi, Nadarganj, and Chaudhary Charan Singh International Airport fall under Airports Authority of India flight funnel zones. Depending on your plot coordinates on the AAI Colour Coded Zoning Map, either NOCAS online clearance or height restriction checks apply before LDA map sanction."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How Can I Reduce Aircraft and Highway Noise Inside an Amausi Home?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "VP Infra uses AAC blocks for better sound insulation along with multi chamber UPVC double glazed windows and sealed door frames. Combining acoustic glass with solid RCC roof slabs noticeably lowers exterior flight and Kanpur Road traffic noise inside bedrooms."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How Is House Construction Cost Estimated in Amausi, Lucknow?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "House construction cost in Amausi is estimated after a free site visit where our engineers check road level, plinth filling depth, soil test bearing capacity, and AAI NOCAS height limits. Based on your floor layout, acoustic window preferences, and chosen material brand tiers, VP Infra issues a custom itemised written BOQ with complete clarity before work begins."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why Do Plots Near Amausi and Nadarganj Need Higher Plinths and Drainage Planning?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Low pockets near Transport Nagar, Nadarganj, and highway feeder roads often sit below newly raised road levels during heavy monsoons. Raising the plinth height, installing backflow check valves on drainage lines, and applying plinth damp proofing protect ground floor rooms from seepage."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://vpinfra.co.in/" },
+      { "@type": "ListItem", "position": 2, "name": "Home Construction Company in Lucknow", "item": "https://vpinfra.co.in/services/home-construction-company-in-lucknow/" },
+      { "@type": "ListItem", "position": 3, "name": "Home Construction Company in Amausi, Lucknow", "item": "https://vpinfra.co.in/services/home-construction-company-in-amausi-lucknow/" }
+    ]
+  }
+];
+---
+
+<Layout
+  titleOverride="Home Construction Company in Amausi, Lucknow | VP Infra"
+  description="Local Home Construction Company in Amausi, Lucknow. VP Infra builds ISO 9001:2015 turnkey homes with AAI height compliance and clear BOQ plan. Call 8840069902."
+>
+  {schemas.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
+
+  <!-- Page Header -->
+  <section class="page-header text-center" style="background-image: linear-gradient(rgba(10, 25, 47, 0.8), rgba(10, 25, 47, 0.8)), url('/images/home-locations/home-construction-amausi-lucknow.webp');">
+    <div class="container">
+      <h1 class="fade-in-up">Home Construction Company in Amausi, Lucknow</h1>
+      <p class="fade-in-up mt-4">AAI height compliant family houses, quiet acoustic homes, and turnkey residences near Kanpur Road and Lucknow Airport.</p>
+    </div>
+  </section>
+
+  <!-- Service Details -->
+  <section class="service-details">
+    <div class="container">
+      <div class="grid gap-8 service-grid">
+        <div class="service-content fade-in-up">
+          <h2 class="section-title" style="text-align: left; margin-bottom: 2rem;">Airport Compliant Family Homes Built Around Amausi</h2>
+          <p class="mb-4 snapshot">V.P. Infra Properties (OPC) Private Limited is an ISO 9001:2015 certified Home Construction Company in Amausi, Lucknow, serving families across Amausi, Nadarganj, Sarojini Nagar, and Transport Nagar belts. We check AAI NOCAS height caps early, design quiet rooms with acoustic glazing, and work under written Bill of Quantities pricing.</p>
+          <p class="mb-4">Building near Chaudhary Charan Singh International Airport and the Kanpur Road highway brings unique local rules that general builders often overlook until map rejection happens. Plots in Amausi must respect Airports Authority of India top elevation limits, including rooftop water tanks and stair mumties, while guarding against monsoon runoff from elevated highway lanes. As a local house construction company in Lucknow based close by in Ashiyana Colony, we factor both height restrictions and plinth elevation into your first drawing.</p>
+          <p class="mb-4">Airport staff, business families in Nadarganj, and commuters using the Lucknow Metro and Shaheed Path corridor rely on us as independent house builders in Lucknow for calm, well insulated homes. When you work with experienced residential construction contractors in Lucknow, you get fixed steel and cement brands, tidy site supervision, and zero surprise deductions at handover.</p>
+          <div class="mt-8">
+            <a href="/contact-us/" class="btn btn-primary">Book a Free Site Visit</a>
+          </div>
+        </div>
+        <div class="service-image fade-in-up" style="animation-delay: 0.2s;">
+          <img src="/images/home-locations/home-construction-amausi-lucknow.webp" alt="Home Construction Company in Amausi, Lucknow building an AAI compliant family residence" width="1280" height="853" loading="eager" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Types of Homes Section -->
+  <section class="alt-section">
+    <div class="container">
+      <h2 class="section-title">Types of Homes We Build in Amausi</h2>
+      <div class="grid gap-8 build-grid">
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">AAI Height Compliant Homes</h3>
+            <p class="card-text">Ground and G+1 houses with optimised ceiling heights, concealed roof tanks, and low profile mumties designed within AAI NOCAS limits.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Quiet Acoustic Residences</h3>
+            <p class="card-text">AAC block masonry paired with double glazed UPVC windows to keep airport approach and highway traffic sounds outside.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Family Plus Staff Rental Homes</h3>
+            <p class="card-text">Practical two floor layouts with separate upper entrances built for steady rental demand from airport and Transport Nagar staff.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Raised Plinth Monsoon Safe Houses</h3>
+            <p class="card-text">High plinth beams, damp proof courses, and non return drain valves tailored for low lying lanes off Kanpur Road.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Soil & Approvals Section -->
+  <section class="soil-section">
+    <div class="container loc-text">
+      <h2 class="section-title">Soil, Map Approvals and Site Execution in Amausi</h2>
+      <p class="mb-4 snapshot">Land across Amausi, Sarojini Nagar, and Nadarganj rests on silty alluvial clay where pockets near old ponds or highway embankments can hold seasonal moisture. Testing soil depth and checking existing water table levels ensures your foundation sits on firm natural strata. This upfront planning keeps your house construction cost in Lucknow predictable from excavation to handover.</p>
+      <p class="mb-4">Map approvals near the airport require checking your exact plot coordinates against the AAI Colour Coded Zoning Map and submitting a NOCAS height application wherever top elevation rules apply. We account for the height of rooftop solar frames, parapet walls, and overhead water tanks inside the allowable ceiling so your finished home stays fully compliant. On site, our engineers compact plinth soil in layers, apply three stage waterproofing in wet areas, and test plumbing lines before tiles go down. With turnkey house construction in Lucknow managed under one contract, you get full material transparency from start to handover.</p>
+      <p class="mb-4">Compare full specifications on our <a href="/services/home-construction-company-in-lucknow/" class="inline-link">home construction company in Lucknow</a> page, plan two level living with our <a href="/services/duplex-construction-company-in-lucknow/" class="inline-link">duplex construction specialists</a>, or check low profile <a href="/services/solar-installation/" class="inline-link">solar rooftop systems</a> designed for airport zone roofs. For contract transparency tips, read our <a href="/blog/home-construction-company-in-lucknow/" class="inline-link">Lucknow home construction guide</a>.</p>
+
+      <div class="nearby">
+        <p>We also build across neighbouring Kanpur Road areas:</p>
+        <div class="area-links">
+          <a href="/services/home-construction-company-in-kanpur-road-lucknow/">Home Construction in Kanpur Road</a>
+          <a href="/services/home-construction-company-in-krishna-nagar-lucknow/">Home Construction in Krishna Nagar</a>
+          <a href="/services/home-construction-company-in-ashiyana-lucknow/">Home Construction in Ashiyana</a>
+          <a href="/services/home-construction-company-in-alambagh-lucknow/">Home Construction in Alambagh</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="alt-section">
+    <div class="container">
+      <h2 class="section-title">Frequently Asked Questions About Home Construction in Amausi</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>Do Plots Near Amausi Airport Need AAI Height Clearance Before House Construction?</h3>
+          <p>Yes. Residential plots around Amausi, Nadarganj, and Chaudhary Charan Singh International Airport fall under Airports Authority of India flight funnel zones. Depending on your plot coordinates on the AAI Colour Coded Zoning Map, either NOCAS online clearance or height restriction checks apply before LDA map sanction.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How Can I Reduce Aircraft and Highway Noise Inside an Amausi Home?</h3>
+          <p>VP Infra uses AAC blocks for better sound insulation along with multi chamber UPVC double glazed windows and sealed door frames. Combining acoustic glass with solid RCC roof slabs noticeably lowers exterior flight and Kanpur Road traffic noise inside bedrooms.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How Is House Construction Cost Estimated in Amausi, Lucknow?</h3>
+          <p>House construction cost in Amausi is estimated after a free site visit where our engineers check road level, plinth filling depth, soil test bearing capacity, and AAI NOCAS height limits. Based on your floor layout, acoustic window preferences, and chosen material brand tiers, VP Infra issues a custom itemised written BOQ with complete clarity before work begins.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Why Do Plots Near Amausi and Nadarganj Need Higher Plinths and Drainage Planning?</h3>
+          <p>Low pockets near Transport Nagar, Nadarganj, and highway feeder roads often sit below newly raised road levels during heavy monsoons. Raising the plinth height, installing backflow check valves on drainage lines, and applying plinth damp proofing protect ground floor rooms from seepage.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Conclusion Section -->
+  <section class="conclusion-section">
+    <div class="container loc-text">
+      <h2 class="section-title">Why Choose Our Home Construction Company in Amausi, Lucknow</h2>
+      <p class="mb-4">Selecting an experienced Home Construction Company in Amausi, Lucknow saves you from AAI height surprises, drainage trouble, and hidden material compromises. V.P. Infra Properties (OPC) Private Limited brings ISO 9001:2015 execution, MSME registration (UDYAM UP 50 0085926), acoustic design options, and written Bill of Quantities pricing from our nearby Ashiyana Colony office. Call +91 8840069902 to book your plot level inspection and detailed quote today.</p>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Plan Your Amausi Home With VP Infra</h2>
+      <p>Share your plot location, dimensions, and floor count. We will check road level and height norms and send a clear BOQ estimate.</p>
+      <a href="/contact-us/" class="btn btn-primary">Get a Quote</a>
+      <p class="phone">Call or WhatsApp 8840069902</p>
+    </div>
+  </section>
+
+  <!-- Other Areas -->
+  <section>
+    <div class="container text-center">
+      <h2 class="section-title" style="font-size: 1.8rem;">Other Areas We Serve in Lucknow</h2>
+      <div class="area-links">
+        <a href="/services/home-construction-company-in-gomti-nagar-lucknow/">Gomti Nagar</a>
+        <a href="/services/home-construction-company-in-gomti-nagar-extension-lucknow/">Gomti Nagar Extension</a>
+        <a href="/services/home-construction-company-in-hazratganj-lucknow/">Hazratganj</a>
+        <a href="/services/home-construction-company-in-aliganj-lucknow/">Aliganj</a>
+        <a href="/services/home-construction-company-in-indira-nagar-lucknow/">Indira Nagar</a>
+        <a href="/services/home-construction-company-in-mahanagar-lucknow/">Mahanagar</a>
+        <a href="/services/home-construction-company-in-jankipuram-lucknow/">Jankipuram</a>
+        <a href="/services/home-construction-company-in-ashiyana-lucknow/">Ashiyana</a>
+        <a href="/services/home-construction-company-in-alambagh-lucknow/">Alambagh</a>
+        <a href="/services/home-construction-company-in-rajajipuram-lucknow/">Rajajipuram</a>
+        <a href="/services/home-construction-company-in-chinhat-lucknow/">Chinhat</a>
+        <a href="/services/home-construction-company-in-faizabad-road-lucknow/">Faizabad Road</a>
+        <a href="/services/home-construction-company-in-sultanpur-road-lucknow/">Sultanpur Road</a>
+        <a href="/services/home-construction-company-in-shaheed-path-lucknow/">Shaheed Path</a>
+        <a href="/services/home-construction-company-in-kanpur-road-lucknow/">Kanpur Road</a>
+        <a href="/services/home-construction-company-in-vrindavan-yojana-lucknow/">Vrindavan Yojana</a>
+        <a href="/services/home-construction-company-in-sushant-golf-city-lucknow/">Sushant Golf City</a>
+        <a href="/services/home-construction-company-in-krishna-nagar-lucknow/">Krishna Nagar</a>
+        <a href="/services/home-construction-company-in-sitapur-road-lucknow/">Sitapur Road</a>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .page-header {
+    background-size: cover;
+    background-position: center;
+    color: var(--text-light);
+    padding: 8rem 0 6rem;
+  }
+  .page-header h1 {
+    color: var(--text-light);
+    font-size: 3.5rem;
+  }
+  .service-grid {
+    grid-template-columns: 3fr 2fr;
+    align-items: center;
+  }
+  @media (max-width: 992px) {
+    .service-grid { grid-template-columns: 1fr; }
+    .page-header h1 { font-size: 2.4rem; }
+  }
+  .service-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: var(--shadow-lg);
+  }
+  .service-content p,
+  .loc-text p,
+  .loc-body,
+  .snapshot,
+  .card-text,
+  .faq-item p,
+  .conclusion-section p {
+    text-align: justify;
+    overflow-wrap: break-word;
+  }
+  .snapshot {
+    border-left: 4px solid var(--primary);
+    padding-left: 1rem;
+    color: var(--secondary);
+    font-weight: 500;
+  }
+  .inline-link {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .alt-section {
+    background: var(--bg-gray);
+  }
+  .loc-intro {
+    max-width: 880px;
+    margin: 0 auto 2.5rem;
+    color: var(--text-gray);
+  }
+  .loc-text {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .build-grid {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  }
+  .build-grid .card-content {
+    padding: 1.75rem;
+  }
+  .build-grid .card-title {
+    border-top: 3px solid var(--primary);
+    padding-top: 1rem;
+  }
+  .build-grid .card-text {
+    margin-bottom: 0;
+    color: var(--text-gray);
+  }
+  .faq-list {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    gap: 1.25rem;
+  }
+  .faq-item {
+    background: var(--bg-main);
+    border-radius: 8px;
+    box-shadow: var(--shadow-sm);
+    padding: 1.5rem 1.75rem;
+    border-left: 4px solid var(--primary);
+  }
+  .faq-item h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.6rem;
+  }
+  .faq-item p {
+    color: var(--text-gray);
+  }
+  .cta-banner {
+    background: var(--secondary);
+    color: var(--text-light);
+    text-align: center;
+    padding: 4rem 0;
+  }
+  .cta-banner h2 {
+    color: var(--text-light);
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+  }
+  .cta-banner p {
+    color: #cbd5e1;
+    max-width: 700px;
+    margin: 0 auto 1.75rem;
+  }
+  .cta-banner .phone {
+    margin-top: 1.25rem;
+    color: var(--accent);
+    font-weight: 600;
+  }
+  .area-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    justify-content: center;
+    margin-top: 1.5rem;
+  }
+  .area-links a {
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--bg-gray);
+    background: var(--bg-main);
+    border-radius: 999px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--secondary);
+    box-shadow: var(--shadow-sm);
+  }
+  .area-links a:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+  }
+  .nearby {
+    margin-top: 2rem;
+    text-align: center;
+    color: var(--text-gray);
+  }
+  .nearby p {
+    text-align: center;
+  }
+  .nearby .area-links {
+    margin-top: 0.75rem;
+  }
+
+  @media (max-width: 768px) {
+    .page-header { padding: 4.5rem 0 3.5rem; }
+    .page-header h1 { font-size: 1.95rem; line-height: 1.25; }
+    .cta-banner { padding: 3rem 0; }
+    .cta-banner h2 { font-size: 1.65rem; }
+  }
+  @media (max-width: 640px) {
+    .page-header h1 { font-size: 1.65rem; }
+    .build-grid { grid-template-columns: 1fr; }
+    .faq-item { padding: 1.25rem; }
+    .faq-item h3 { font-size: 1.05rem; }
+    .area-links { gap: 0.5rem; }
+    .area-links a { padding: 0.48rem 0.9rem; font-size: 0.85rem; }
+  }
+  @media (max-width: 480px) {
+    .service-content .btn,
+    .cta-banner .btn {
+      width: 100%;
+    }
+  }
+</style>

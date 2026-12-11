@@ -1,0 +1,423 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const schemas = [
+  {
+    "@context": "https://schema.org",
+    "@type": "ConstructionBusiness",
+    "name": "V.P. Infra Properties (OPC) Private Limited",
+    "url": "https://vpinfra.co.in/",
+    "logo": "https://vpinfra.co.in/images/logo.jpg",
+    "telephone": "+91 8840069902",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "M 652, Sector M, Ashiyana Colony, Kanpur Road",
+      "addressLocality": "Lucknow",
+      "postalCode": "226012",
+      "addressRegion": "UP",
+      "addressCountry": "IN"
+    },
+    "areaServed": {
+      "@type": "Place",
+      "name": "Ashiyana, Lucknow, Uttar Pradesh"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Home Construction",
+    "name": "Home Construction Company in Ashiyana, Lucknow",
+    "url": "https://vpinfra.co.in/services/home-construction-company-in-ashiyana-lucknow/",
+    "areaServed": {
+      "@type": "Place",
+      "name": "Ashiyana, Lucknow, Uttar Pradesh"
+    },
+    "provider": {
+      "@type": "ConstructionBusiness",
+      "name": "V.P. Infra Properties (OPC) Private Limited",
+      "url": "https://vpinfra.co.in/"
+    },
+    "description": "Local Home Construction Company in Ashiyana, Lucknow. VP Infra builds ISO 9001:2015 turnkey homes on LDA plots with a clear written BOQ plan. Call 8840069902."
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Where Is VP Infra Located in Ashiyana Colony, Lucknow?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Our registered office is at M 652, Sector M, Ashiyana Colony, Kanpur Road, and our local branch office is at FF 72, Khazana Complex, Ashiyana. Plot owners can walk in to review material samples, floor plans, and written Bill of Quantities estimates."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How Is House Construction Cost Estimated in Ashiyana, Lucknow?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "House construction cost in Ashiyana depends on soil test depth, LDA setback layout, built up floor area, and your chosen material brand tier. After a free site inspection or plan review at our Sector M or Khazana Complex office, VP Infra delivers an itemised written BOQ with stage payment milestones and clear exclusions."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do You Handle LDA Setback Rules and OBPAS Approvals in Ashiyana?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Ashiyana is an LDA planned colony with sector wise ground coverage, setback, and height rules. Our architects prepare compliant drawings for OBPAS filing so your home matches the sanctioned map cleanly."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can You Review My Existing House Plan Before Construction Starts?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Bring your draft drawing to our Sector M or Khazana Complex office. Our civil engineer will check column sizes, staircase headroom, ventilation shafts, and LDA setbacks before you finalize any contractor."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://vpinfra.co.in/" },
+      { "@type": "ListItem", "position": 2, "name": "Home Construction Company in Lucknow", "item": "https://vpinfra.co.in/services/home-construction-company-in-lucknow/" },
+      { "@type": "ListItem", "position": 3, "name": "Home Construction Company in Ashiyana, Lucknow", "item": "https://vpinfra.co.in/services/home-construction-company-in-ashiyana-lucknow/" }
+    ]
+  }
+];
+---
+
+<Layout
+  titleOverride="Home Construction Company in Ashiyana, Lucknow | VP Infra"
+  description="Local Home Construction Company in Ashiyana, Lucknow. VP Infra builds ISO 9001:2015 turnkey homes on LDA plots with a clear written BOQ plan. Call 8840069902."
+>
+  {schemas.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
+
+  <!-- Page Header -->
+  <section class="page-header text-center" style="background-image: linear-gradient(rgba(10, 25, 47, 0.8), rgba(10, 25, 47, 0.8)), url('/images/home-locations/home-construction-ashiyana-lucknow.webp');">
+    <div class="container">
+      <h1 class="fade-in-up">Home Construction Company in Ashiyana, Lucknow</h1>
+      <p class="fade-in-up mt-4">Neighbourhood turnkey houses, G+1 family homes, and custom villas built by an Ashiyana headquartered engineering team.</p>
+    </div>
+  </section>
+
+  <!-- Service Details -->
+  <section class="service-details">
+    <div class="container">
+      <div class="grid gap-8 service-grid">
+        <div class="service-content fade-in-up">
+          <h2 class="section-title" style="text-align: left; margin-bottom: 2rem;">Your Local Builder Headquartered in Sector M and Khazana Complex</h2>
+          <p class="mb-4 snapshot">V.P. Infra Properties (OPC) Private Limited is an ISO 9001:2015 certified Home Construction Company in Ashiyana, Lucknow, with our registered office at M 652, Sector M, Ashiyana Colony and a local branch at FF 72, Khazana Complex. Registered under UDYAM UP 50 0085926, we build turnkey homes across Sectors H, I, K, L, M, and N with daily neighbourhood supervision.</p>
+          <p class="mb-4">Many builders promise local support from across town, whereas our engineers work inside Ashiyana itself. Whether your plot sits near Smriti Upvan, Power House Chauraha, or Ratan Khand, our supervisor can walk your site within minutes to check steel binding, curing water, and brick alignment. As an established house construction company in Lucknow, we bring every BOQ detail onto paper before work begins.</p>
+          <p class="mb-4">Families evaluating residential construction contractors in Lucknow often visit our Khazana Complex office to compare cement grades, plumbing fittings, and live ongoing sites in the colony. Every step from excavation to final painting stays transparent and trackable.</p>
+          <div class="mt-8">
+            <a href="/contact-us/" class="btn btn-primary">Book a Free Site Visit</a>
+          </div>
+        </div>
+        <div class="service-image fade-in-up" style="animation-delay: 0.2s;">
+          <img src="/images/home-locations/home-construction-ashiyana-lucknow.webp" alt="Home Construction Company in Ashiyana, Lucknow completing a modern G+1 house" width="1280" height="853" loading="eager" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Types of Homes Section -->
+  <section class="alt-section">
+    <div class="container">
+      <h2 class="section-title">Types of Homes We Build in Ashiyana</h2>
+      <div class="loc-intro">
+        <p class="snapshot">As trusted independent house builders in Lucknow, we design Ashiyana homes around uniform LDA plot dimensions, proper front setbacks, and practical multi generation layouts.</p>
+      </div>
+      <div class="grid gap-8 build-grid">
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Custom G+1 Family Homes</h3>
+            <p class="card-text">Spacious ground and first floor residences on standard Sector I, K, L, and M plots with car porches, airy lobbies, and Vastu compliant kitchens.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Safe Floor Additions and Extensions</h3>
+            <p class="card-text">Structurally checked first or second floor additions over existing Ashiyana homes after verifying column load capacity and foundation depth.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Duplex and Rental Floor Units</h3>
+            <p class="card-text">Separate ground and upper residential units on single plots near Khazana Complex and Kanpur Road, complete with independent meters and stairs.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Solar Ready Turnkey Finishing</h3>
+            <p class="card-text">Complete interiors with waterproofed terraces, insulated walls, and roof conduits prepared for rooftop solar panels under PM Surya Ghar Yojna.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Soil & Approvals Section -->
+  <section class="soil-section">
+    <div class="container loc-text">
+      <h2 class="section-title">Soil, Map Approvals and Site Execution in Ashiyana</h2>
+      <p class="mb-4 snapshot">Ashiyana sits along the Kanpur Road corridor on alluvial soil with bearing values around 8 to 11 tonnes per sq m and strict LDA sector controls governing setbacks, front open space, and permissible height. This upfront planning keeps your house construction cost in Lucknow predictable from excavation to handover.</p>
+      <p class="mb-4">Because Ashiyana is an established LDA colony, bank valuers and authority inspectors regularly verify that built rooms match sanctioned OBPAS drawings. We design your floor plan inside permissible ground coverage from day one, preventing costly notices or compounding penalties later. Proximity to Kanpur Road material yards also keeps sand, aggregate, and brick deliveries punctual throughout every stage. With turnkey house construction in Lucknow managed under one contract, you get full material transparency from start to handover.</p>
+      <p class="mb-4">Our structural engineers specify M25 RCC framing, Fe 500D steel cages, and three layer damp proofing to keep ground floor rooms dry across monsoons. You can read more on our <a href="/services/home-construction-company-in-lucknow/" class="inline-link">Home Construction Company in Lucknow</a> hub, compare builder clauses in our <a href="/blog/home-construction-company-in-lucknow/" class="inline-link">Lucknow home construction guide</a>, or add clean rooftop power through our <a href="/services/solar-installation/" class="inline-link">solar installation service</a>.</p>
+      <div class="nearby">
+        <p>Explore nearby home construction areas we serve:</p>
+        <div class="area-links">
+          <a href="/services/home-construction-company-in-kanpur-road-lucknow/">Home Construction in Kanpur Road</a>
+          <a href="/services/home-construction-company-in-alambagh-lucknow/">Home Construction in Alambagh</a>
+          <a href="/services/home-construction-company-in-krishna-nagar-lucknow/">Home Construction in Krishna Nagar</a>
+          <a href="/services/home-construction-company-in-vrindavan-yojana-lucknow/">Home Construction in Vrindavan Yojana</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="alt-section">
+    <div class="container">
+      <h2 class="section-title">Frequently Asked Questions About Home Construction in Ashiyana</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>Where Is VP Infra Located in Ashiyana Colony, Lucknow?</h3>
+          <p>Our registered office is at M 652, Sector M, Ashiyana Colony, Kanpur Road, and our local branch office is at FF 72, Khazana Complex, Ashiyana. Plot owners can walk in to review material samples, floor plans, and written Bill of Quantities estimates.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How Is House Construction Cost Estimated in Ashiyana, Lucknow?</h3>
+          <p>House construction cost in Ashiyana depends on soil test depth, LDA setback layout, built up floor area, and your chosen material brand tier. After a free site inspection or plan review at our Sector M or Khazana Complex office, VP Infra delivers an itemised written BOQ with stage payment milestones and clear exclusions.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Do You Handle LDA Setback Rules and OBPAS Approvals in Ashiyana?</h3>
+          <p>Yes. Ashiyana is an LDA planned colony with sector wise ground coverage, setback, and height rules. Our architects prepare compliant drawings for OBPAS filing so your home matches the sanctioned map cleanly.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Can You Review My Existing House Plan Before Construction Starts?</h3>
+          <p>Yes. Bring your draft drawing to our Sector M or Khazana Complex office. Our civil engineer will check column sizes, staircase headroom, ventilation shafts, and LDA setbacks before you finalize any contractor.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Conclusion Section -->
+  <section class="conclusion-section">
+    <div class="container loc-text">
+      <h2 class="section-title">Why Choose Our Home Construction Company in Ashiyana, Lucknow</h2>
+      <p class="mb-4">Building in Ashiyana works best when your contractor knows the colony lanes personally and stands behind every bag of cement used on site. As a trusted Home Construction Company in Ashiyana, Lucknow, V.P. Infra Properties (OPC) Private Limited offers ISO 9001:2015 processes, transparent Bill of Quantities contracts, and a 10 year structural assurance right from our Sector M and Khazana Complex offices. Visit us or call 8840069902 to book a free plot inspection.</p>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Plan Your Ashiyana Home With VP Infra</h2>
+      <p>Visit our Sector M or Khazana Complex office with your plot papers, or schedule a site walk with our Ashiyana civil engineer today.</p>
+      <a href="/contact-us/" class="btn btn-primary">Get a Quote</a>
+      <p class="phone">Call or WhatsApp 8840069902</p>
+    </div>
+  </section>
+
+  <!-- Other Areas -->
+  <section>
+    <div class="container text-center">
+      <h2 class="section-title" style="font-size:1.8rem">Other Areas We Serve in Lucknow</h2>
+      <div class="area-links">
+        <a href="/services/home-construction-company-in-gomti-nagar-lucknow/">Gomti Nagar</a>
+        <a href="/services/home-construction-company-in-gomti-nagar-extension-lucknow/">Gomti Nagar Extension</a>
+        <a href="/services/home-construction-company-in-hazratganj-lucknow/">Hazratganj</a>
+        <a href="/services/home-construction-company-in-aliganj-lucknow/">Aliganj</a>
+        <a href="/services/home-construction-company-in-indira-nagar-lucknow/">Indira Nagar</a>
+        <a href="/services/home-construction-company-in-mahanagar-lucknow/">Mahanagar</a>
+        <a href="/services/home-construction-company-in-jankipuram-lucknow/">Jankipuram</a>
+        <a href="/services/home-construction-company-in-alambagh-lucknow/">Alambagh</a>
+        <a href="/services/home-construction-company-in-rajajipuram-lucknow/">Rajajipuram</a>
+        <a href="/services/home-construction-company-in-chinhat-lucknow/">Chinhat</a>
+        <a href="/services/home-construction-company-in-faizabad-road-lucknow/">Faizabad Road</a>
+        <a href="/services/home-construction-company-in-sultanpur-road-lucknow/">Sultanpur Road</a>
+        <a href="/services/home-construction-company-in-shaheed-path-lucknow/">Shaheed Path</a>
+        <a href="/services/home-construction-company-in-kanpur-road-lucknow/">Kanpur Road</a>
+        <a href="/services/home-construction-company-in-vrindavan-yojana-lucknow/">Vrindavan Yojana</a>
+        <a href="/services/home-construction-company-in-sushant-golf-city-lucknow/">Sushant Golf City</a>
+        <a href="/services/home-construction-company-in-krishna-nagar-lucknow/">Krishna Nagar</a>
+        <a href="/services/home-construction-company-in-amausi-lucknow/">Amausi</a>
+        <a href="/services/home-construction-company-in-sitapur-road-lucknow/">Sitapur Road</a>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .page-header {
+    background-size: cover;
+    background-position: center;
+    color: var(--text-light);
+    padding: 8rem 0 6rem;
+  }
+  .page-header h1 {
+    color: var(--text-light);
+    font-size: 3.5rem;
+  }
+  .service-grid {
+    grid-template-columns: 3fr 2fr;
+    align-items: center;
+  }
+  @media (max-width: 992px) {
+    .service-grid { grid-template-columns: 1fr; }
+    .page-header h1 { font-size: 2.4rem; }
+  }
+  .service-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: var(--shadow-lg);
+  }
+  .service-content p,
+  .loc-text p,
+  .loc-body,
+  .snapshot,
+  .card-text,
+  .faq-item p,
+  .conclusion-section p {
+    text-align: justify;
+    overflow-wrap: break-word;
+  }
+  .snapshot {
+    border-left: 4px solid var(--primary);
+    padding-left: 1rem;
+    color: var(--secondary);
+    font-weight: 500;
+  }
+  .inline-link {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .alt-section {
+    background: var(--bg-gray);
+  }
+  .loc-intro {
+    max-width: 880px;
+    margin: 0 auto 2.5rem;
+    color: var(--text-gray);
+  }
+  .loc-body {
+    max-width: 900px;
+    margin: 1.5rem auto 0;
+    color: var(--text-gray);
+  }
+  .loc-text {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .build-grid {
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  }
+  .build-grid .card-content {
+    padding: 1.75rem;
+  }
+  .build-grid .card-title {
+    border-top: 3px solid var(--primary);
+    padding-top: 1rem;
+  }
+  .build-grid .card-text {
+    margin-bottom: 0;
+  }
+  .faq-list {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    gap: 1.25rem;
+  }
+  .faq-item {
+    background: var(--bg-main);
+    border-radius: 8px;
+    box-shadow: var(--shadow-sm);
+    padding: 1.5rem 1.75rem;
+    border-left: 4px solid var(--primary);
+  }
+  .faq-item h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.6rem;
+  }
+  .faq-item p {
+    color: var(--text-gray);
+  }
+  .cta-banner {
+    background: var(--secondary);
+    color: var(--text-light);
+    text-align: center;
+    padding: 4rem 0;
+  }
+  .cta-banner h2 {
+    color: var(--text-light);
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+  }
+  .cta-banner p {
+    color: #cbd5e1;
+    max-width: 700px;
+    margin: 0 auto 1.75rem;
+  }
+  .cta-banner .phone {
+    margin-top: 1.25rem;
+    color: var(--accent);
+    font-weight: 600;
+  }
+  .area-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    justify-content: center;
+    margin-top: 1.5rem;
+  }
+  .area-links a {
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--bg-gray);
+    background: var(--bg-main);
+    border-radius: 999px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--secondary);
+    box-shadow: var(--shadow-sm);
+  }
+  .area-links a:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+  }
+  .nearby {
+    margin-top: 2rem;
+    text-align: center;
+    color: var(--text-gray);
+  }
+  .nearby p {
+    text-align: center;
+  }
+  .nearby .area-links {
+    margin-top: 0.75rem;
+  }
+
+  @media (max-width: 768px) {
+    .page-header { padding: 4.5rem 0 3.5rem; }
+    .page-header h1 { font-size: 1.95rem; line-height: 1.25; }
+    .cta-banner { padding: 3rem 0; }
+    .cta-banner h2 { font-size: 1.65rem; }
+  }
+  @media (max-width: 640px) {
+    .page-header h1 { font-size: 1.65rem; }
+    .build-grid { grid-template-columns: 1fr; }
+    .faq-item { padding: 1.25rem; }
+    .faq-item h3 { font-size: 1.05rem; }
+    .area-links { gap: 0.5rem; }
+    .area-links a { padding: 0.48rem 0.9rem; font-size: 0.85rem; }
+  }
+  @media (max-width: 480px) {
+    .service-content .btn,
+    .cta-banner .btn {
+      width: 100%;
+    }
+  }
+</style>

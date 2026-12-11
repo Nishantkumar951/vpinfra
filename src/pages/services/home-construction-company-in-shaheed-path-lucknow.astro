@@ -1,0 +1,423 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const schemas = [
+  {
+    "@context": "https://schema.org",
+    "@type": "ConstructionBusiness",
+    "name": "V.P. Infra Properties (OPC) Private Limited",
+    "url": "https://vpinfra.co.in/",
+    "logo": "https://vpinfra.co.in/images/logo.jpg",
+    "telephone": "+91 8840069902",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "M 652, Sector M, Ashiyana Colony, Kanpur Road",
+      "addressLocality": "Lucknow",
+      "postalCode": "226012",
+      "addressRegion": "UP",
+      "addressCountry": "IN"
+    },
+    "areaServed": {
+      "@type": "Place",
+      "name": "Shaheed Path, Lucknow, Uttar Pradesh"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Home Construction",
+    "name": "Home Construction Company in Shaheed Path, Lucknow",
+    "url": "https://vpinfra.co.in/services/home-construction-company-in-shaheed-path-lucknow/",
+    "areaServed": {
+      "@type": "Place",
+      "name": "Shaheed Path, Lucknow, Uttar Pradesh"
+    },
+    "provider": {
+      "@type": "ConstructionBusiness",
+      "name": "V.P. Infra Properties (OPC) Private Limited",
+      "url": "https://vpinfra.co.in/"
+    },
+    "description": "Trusted Home Construction Company in Shaheed Path, Lucknow. VP Infra builds ISO 9001:2015 turnkey villas and duplexes with clear written BOQ. Call 8840069902."
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How Is House Construction Cost Estimated in Shaheed Path, Lucknow?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We begin with a free site visit along Shaheed Path to verify plot levels, soil bearing capacity, and LDA or UPAVP setback rules. Based on your floor layout and chosen material brand tier, we prepare an itemised written Bill of Quantities (BOQ) detailing civil specs, acoustic finishes, and milestone payments."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How Do You Reduce Road Noise in Homes Built Near Shaheed Path?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "For plots close to the Shaheed Path expressway, we recommend AAC block walls, double glazed UPVC acoustic windows, and recessed balcony planning so living rooms and bedrooms stay quiet indoors."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do You Manage Soil Testing and Map Sanctions Around Shaheed Path?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Before digging starts, we test Gangetic alluvial soil bearing capacity and prepare LDA or UPAVP compliant architectural drawings for smooth OBPAS sanction."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can We Track Daily Site Progress Without Visiting Shaheed Path Every Day?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Our site engineer shares weekly stage photographs, concrete cube and steel delivery records, and milestone updates on WhatsApp so you never have to leave work to monitor masons."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://vpinfra.co.in/" },
+      { "@type": "ListItem", "position": 2, "name": "Home Construction Company in Lucknow", "item": "https://vpinfra.co.in/services/home-construction-company-in-lucknow/" },
+      { "@type": "ListItem", "position": 3, "name": "Home Construction Company in Shaheed Path, Lucknow", "item": "https://vpinfra.co.in/services/home-construction-company-in-shaheed-path-lucknow/" }
+    ]
+  }
+];
+---
+
+<Layout
+  titleOverride="Home Construction Company in Shaheed Path, Lucknow | VP Infra"
+  description="Trusted Home Construction Company in Shaheed Path, Lucknow. VP Infra builds ISO 9001:2015 turnkey villas and duplexes with clear written BOQ. Call 8840069902."
+>
+  {schemas.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
+
+  <!-- Page Header -->
+  <section class="page-header text-center" style="background-image: linear-gradient(rgba(10, 25, 47, 0.8), rgba(10, 25, 47, 0.8)), url('/images/home-locations/home-construction-shaheed-path-lucknow.webp');">
+    <div class="container">
+      <h1 class="fade-in-up">Home Construction Company in Shaheed Path, Lucknow</h1>
+      <p class="fade-in-up mt-4">Outer ring custom villas, stilt duplexes, and family houses built with ISO certified quality and a clear written BOQ.</p>
+    </div>
+  </section>
+
+  <!-- Service Details -->
+  <section class="service-details">
+    <div class="container">
+      <div class="grid gap-8 service-grid">
+        <div class="service-content fade-in-up">
+          <h2 class="section-title" style="text-align: left; margin-bottom: 2rem;">Outer Ring Villas and Duplexes Built With Fixed Schedules</h2>
+          <p class="mb-4 snapshot">V.P. Infra Properties (OPC) Private Limited is an ISO 9001:2015 certified Home Construction Company in Shaheed Path, Lucknow, building outer ring villas, duplexes, and independent residences across colonies linking Kanpur Road, Vrindavan Yojana, and Gomti Nagar Extension. Registered under MSME Udyam (UDYAM UP 50 0085926), we deliver single contract accountability from soil test to key handover.</p>
+          <p class="mb-4">Plots situated along the Shaheed Path outer ring give families fast access to Amausi airport, Lulu Mall, Medanta, and IT City without sitting in central city traffic. Because land values along this expressway corridor are substantial, plot owners expect modern architectural elevations, quiet indoor rooms, and durable structural engineering rather than guesswork contractor builds.</p>
+          <p class="mb-4">Working with an accountable house construction company in Lucknow protects you from hidden material swaps and missed completion dates. Whether you are evaluating independent house builders in Lucknow for a custom outer ring residence or need reliable turnkey house construction in Lucknow, our team locks every brand and payment stage upfront.</p>
+          <div class="mt-8">
+            <a href="/contact-us/" class="btn btn-primary">Book a Free Site Visit</a>
+          </div>
+        </div>
+        <div class="service-image fade-in-up" style="animation-delay: 0.2s;">
+          <img src="/images/home-locations/home-construction-shaheed-path-lucknow.webp" alt="Home Construction Company in Shaheed Path, Lucknow showing modern outer ring villa" width="1280" height="853" loading="eager" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Types of Homes -->
+  <section class="alt-section">
+    <div class="container">
+      <h2 class="section-title">Types of Homes We Build in Shaheed Path</h2>
+      <div class="loc-intro">
+        <p class="snapshot">Residential pockets along Shaheed Path feature wider sector roads suited for modern villa architecture, covered vehicle parking, and multi level family living. We build four popular home styles in this corridor. Working with experienced residential construction contractors in Lucknow ensures every slab and finishing detail passes strict quality checks.</p>
+      </div>
+      <div class="grid gap-8 build-grid">
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Outer Ring Custom Villas</h3>
+            <p class="card-text">Tailored two storey villas with acoustic UPVC windows, front lawn courts, and contemporary stone or wood look facades.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Stilt Plus Two Duplexes</h3>
+            <p class="card-text">Covered ground level parking for multiple cars beneath spacious, sunlit residential floors for growing families.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Independent Family Homes</h3>
+            <p class="card-text">Vastu planned ground floor and G+1 layouts designed around cross ventilation, utility balconies, and low upkeep.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Solar Ready Urban Homes</h3>
+            <p class="card-text">Roof slabs, parapet heights, and concealed DC conduits prepared cleanly for future rooftop solar systems.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Soil & Approvals Section -->
+  <section>
+    <div class="container loc-text">
+      <h2 class="section-title">Soil, Map Approvals and Site Execution in Shaheed Path</h2>
+      <p class="mb-4 snapshot">Building near the Shaheed Path ring road calls for three site priorities: soil bearing checks on alluvial clay, noise reducing wall and window assemblies, and strict adherence to LDA or UPAVP height and setback rules. This upfront planning keeps your house construction cost in Lucknow predictable from excavation to handover.</p>
+      <p class="mb-4">Our engineering team tests plot soil depth and road drainage levels within 48 hours of inspection before finalizing foundation design. Every structure uses M25 grade concrete and Fe 500D steel cages designed for seismic Zone III (IS 1893 and IS 13920), paired with AAC block walls that dampen outer ring traffic noise and cut summer heat. Three layer waterproofing across plinths, bathrooms, and terraces keeps interiors dry across seasons.</p>
+      <p class="mb-4">We handle architectural layouts and OBPAS map filing while keeping your weekly photo progress transparent from our nearby Ashiyana office. Explore our citywide <a href="/services/home-construction-company-in-lucknow/" class="inline-link">home construction company overview</a>, review <a href="/services/duplex-construction-company-in-lucknow/" class="inline-link">duplex construction packages</a>, or add <a href="/services/solar-installation/" class="inline-link">PM Surya Ghar rooftop solar</a> cleanly at finishing stage.</p>
+      <div class="nearby">
+        <p>We also build homes in neighbouring areas:</p>
+        <div class="area-links">
+          <a href="/services/home-construction-company-in-sushant-golf-city-lucknow/">Sushant Golf City</a>
+          <a href="/services/home-construction-company-in-vrindavan-yojana-lucknow/">Vrindavan Yojana</a>
+          <a href="/services/home-construction-company-in-gomti-nagar-extension-lucknow/">Gomti Nagar Extension</a>
+          <a href="/services/home-construction-company-in-sultanpur-road-lucknow/">Sultanpur Road</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="alt-section">
+    <div class="container">
+      <h2 class="section-title">Frequently Asked Questions About Home Construction in Shaheed Path</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>How Is House Construction Cost Estimated in Shaheed Path, Lucknow?</h3>
+          <p>We begin with a free site visit along Shaheed Path to verify plot levels, soil bearing capacity, and LDA or UPAVP setback rules. Based on your floor layout and chosen material brand tier, we prepare an itemised written Bill of Quantities (BOQ) detailing civil specs, acoustic finishes, and milestone payments.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How Do You Reduce Road Noise in Homes Built Near Shaheed Path?</h3>
+          <p>For plots close to the Shaheed Path expressway, we recommend AAC block walls, double glazed UPVC acoustic windows, and recessed balcony planning so living rooms and bedrooms stay quiet indoors.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Do You Manage Soil Testing and Map Sanctions Around Shaheed Path?</h3>
+          <p>Yes. Before digging starts, we test Gangetic alluvial soil bearing capacity and prepare LDA or UPAVP compliant architectural drawings for smooth OBPAS sanction.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Can We Track Daily Site Progress Without Visiting Shaheed Path Every Day?</h3>
+          <p>Yes. Our site engineer shares weekly stage photographs, concrete cube and steel delivery records, and milestone updates on WhatsApp so you never have to leave work to monitor masons.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Conclusion Section -->
+  <section class="conclusion-section">
+    <div class="container loc-text">
+      <h2 class="section-title">Why Choose Our Home Construction Company in Shaheed Path, Lucknow</h2>
+      <p class="mb-4">Building along Lucknow's premier expressway ring deserves a transparent Home Construction Company in Shaheed Path, Lucknow that delivers strength, acoustic comfort, and punctual completion. V.P. Infra Properties backs every house with ISO 9001:2015 processes, a written Bill of Quantities, a 10 year structural warranty, and a 3 year waterproofing guarantee. Call +91 8840069902 today to schedule your free plot visit and itemised BOQ estimate.</p>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Plan Your Shaheed Path Home With VP Infra</h2>
+      <p>Tell us your plot size and preferred layout near Shaheed Path. Our engineer will inspect your site and share an itemised Bill of Quantities quote.</p>
+      <a href="/contact-us/" class="btn btn-primary">Get a Quote</a>
+      <p class="phone">Call or WhatsApp 8840069902</p>
+    </div>
+  </section>
+
+  <!-- Other Areas -->
+  <section>
+    <div class="container text-center">
+      <h2 class="section-title" style="font-size: 1.8rem;">Other Areas We Serve in Lucknow</h2>
+      <div class="area-links">
+        <a href="/services/home-construction-company-in-gomti-nagar-lucknow/">Gomti Nagar</a>
+        <a href="/services/home-construction-company-in-gomti-nagar-extension-lucknow/">Gomti Nagar Extension</a>
+        <a href="/services/home-construction-company-in-hazratganj-lucknow/">Hazratganj</a>
+        <a href="/services/home-construction-company-in-aliganj-lucknow/">Aliganj</a>
+        <a href="/services/home-construction-company-in-indira-nagar-lucknow/">Indira Nagar</a>
+        <a href="/services/home-construction-company-in-mahanagar-lucknow/">Mahanagar</a>
+        <a href="/services/home-construction-company-in-jankipuram-lucknow/">Jankipuram</a>
+        <a href="/services/home-construction-company-in-ashiyana-lucknow/">Ashiyana</a>
+        <a href="/services/home-construction-company-in-alambagh-lucknow/">Alambagh</a>
+        <a href="/services/home-construction-company-in-rajajipuram-lucknow/">Rajajipuram</a>
+        <a href="/services/home-construction-company-in-chinhat-lucknow/">Chinhat</a>
+        <a href="/services/home-construction-company-in-faizabad-road-lucknow/">Faizabad Road</a>
+        <a href="/services/home-construction-company-in-sultanpur-road-lucknow/">Sultanpur Road</a>
+        <a href="/services/home-construction-company-in-kanpur-road-lucknow/">Kanpur Road</a>
+        <a href="/services/home-construction-company-in-vrindavan-yojana-lucknow/">Vrindavan Yojana</a>
+        <a href="/services/home-construction-company-in-sushant-golf-city-lucknow/">Sushant Golf City</a>
+        <a href="/services/home-construction-company-in-krishna-nagar-lucknow/">Krishna Nagar</a>
+        <a href="/services/home-construction-company-in-amausi-lucknow/">Amausi</a>
+        <a href="/services/home-construction-company-in-sitapur-road-lucknow/">Sitapur Road</a>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .page-header {
+    background-size: cover;
+    background-position: center;
+    color: var(--text-light);
+    padding: 8rem 0 6rem;
+  }
+  .page-header h1 {
+    color: var(--text-light);
+    font-size: 3.5rem;
+  }
+  .service-grid {
+    grid-template-columns: 3fr 2fr;
+    align-items: center;
+  }
+  @media (max-width: 992px) {
+    .service-grid { grid-template-columns: 1fr; }
+    .page-header h1 { font-size: 2.4rem; }
+  }
+  .service-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: var(--shadow-lg);
+  }
+  .service-content p,
+  .loc-text p,
+  .loc-body,
+  .snapshot,
+  .card-text,
+  .faq-item p,
+  .conclusion-section p {
+    text-align: justify;
+    overflow-wrap: break-word;
+  }
+  .snapshot {
+    border-left: 4px solid var(--primary);
+    padding-left: 1rem;
+    color: var(--secondary);
+    font-weight: 500;
+  }
+  .inline-link {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .alt-section {
+    background: var(--bg-gray);
+  }
+  .loc-intro {
+    max-width: 880px;
+    margin: 0 auto 2.5rem;
+    color: var(--text-gray);
+  }
+  .loc-body {
+    max-width: 900px;
+    margin: 1.5rem auto 0;
+    color: var(--text-gray);
+  }
+  .loc-text {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .build-grid {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  }
+  .build-grid .card-content {
+    padding: 1.75rem;
+  }
+  .build-grid .card-title {
+    border-top: 3px solid var(--primary);
+    padding-top: 1rem;
+  }
+  .build-grid .card-text {
+    margin-bottom: 0;
+  }
+  .faq-list {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    gap: 1.25rem;
+  }
+  .faq-item {
+    background: var(--bg-main);
+    border-radius: 8px;
+    box-shadow: var(--shadow-sm);
+    padding: 1.5rem 1.75rem;
+    border-left: 4px solid var(--primary);
+  }
+  .faq-item h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.6rem;
+  }
+  .faq-item p {
+    color: var(--text-gray);
+  }
+  .cta-banner {
+    background: var(--secondary);
+    color: var(--text-light);
+    text-align: center;
+    padding: 4rem 0;
+  }
+  .cta-banner h2 {
+    color: var(--text-light);
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+  }
+  .cta-banner p {
+    color: #cbd5e1;
+    max-width: 700px;
+    margin: 0 auto 1.75rem;
+  }
+  .cta-banner .phone {
+    margin-top: 1.25rem;
+    color: var(--accent);
+    font-weight: 600;
+  }
+  .area-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    justify-content: center;
+    margin-top: 1.5rem;
+  }
+  .area-links a {
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--bg-gray);
+    background: var(--bg-main);
+    border-radius: 999px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--secondary);
+    box-shadow: var(--shadow-sm);
+  }
+  .area-links a:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+  }
+  .nearby {
+    margin-top: 2rem;
+    text-align: center;
+    color: var(--text-gray);
+  }
+  .nearby p {
+    text-align: center;
+  }
+  .nearby .area-links {
+    margin-top: 0.75rem;
+  }
+
+  @media (max-width: 768px) {
+    .page-header { padding: 4.5rem 0 3.5rem; }
+    .page-header h1 { font-size: 1.95rem; line-height: 1.25; }
+    .cta-banner { padding: 3rem 0; }
+    .cta-banner h2 { font-size: 1.65rem; }
+  }
+  @media (max-width: 640px) {
+    .page-header h1 { font-size: 1.65rem; }
+    .build-grid { grid-template-columns: 1fr; }
+    .faq-item { padding: 1.25rem; }
+    .faq-item h3 { font-size: 1.05rem; }
+    .area-links { gap: 0.5rem; }
+    .area-links a { padding: 0.48rem 0.9rem; font-size: 0.85rem; }
+  }
+  @media (max-width: 480px) {
+    .service-content .btn,
+    .cta-banner .btn {
+      width: 100%;
+    }
+  }
+</style>

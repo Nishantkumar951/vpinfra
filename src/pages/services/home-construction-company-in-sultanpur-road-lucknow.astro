@@ -1,0 +1,423 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const schemas = [
+  {
+    "@context": "https://schema.org",
+    "@type": "ConstructionBusiness",
+    "name": "V.P. Infra Properties (OPC) Private Limited",
+    "url": "https://vpinfra.co.in/",
+    "logo": "https://vpinfra.co.in/images/logo.jpg",
+    "telephone": "+91 8840069902",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "M 652, Sector M, Ashiyana Colony, Kanpur Road",
+      "addressLocality": "Lucknow",
+      "postalCode": "226012",
+      "addressRegion": "UP",
+      "addressCountry": "IN"
+    },
+    "areaServed": {
+      "@type": "Place",
+      "name": "Sultanpur Road, Lucknow, Uttar Pradesh"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Home Construction",
+    "name": "Home Construction Company in Sultanpur Road, Lucknow",
+    "url": "https://vpinfra.co.in/services/home-construction-company-in-sultanpur-road-lucknow/",
+    "areaServed": {
+      "@type": "Place",
+      "name": "Sultanpur Road, Lucknow, Uttar Pradesh"
+    },
+    "provider": {
+      "@type": "ConstructionBusiness",
+      "name": "V.P. Infra Properties (OPC) Private Limited",
+      "url": "https://vpinfra.co.in/"
+    },
+    "description": "Trusted Home Construction Company in Sultanpur Road, Lucknow. VP Infra builds ISO 9001:2015 turnkey villas and houses with clear written BOQ. Call 8840069902."
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How Is House Construction Cost Estimated in Sultanpur Road, Lucknow?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We arrange a free plot visit along Sultanpur Road to inspect soil strata, road height, and township building rules. After you finalise your floor plan and material brand tier, our engineers share an itemised written Bill of Quantities (BOQ) specifying civil structure, finishing brands, and stage wise milestones."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do You Handle LDA and Township Approvals in the IT City Corridor?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Our architects prepare setback compliant drawings for OBPAS filing and align elevation plans with township maintenance guidelines around IT City, Ekana, and Ahmamau."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why Use AAC Blocks for Homes Near Ekana and Sultanpur Road?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Open corridors along Sultanpur Road face direct summer sun. Autoclaved Aerated Concrete blocks insulate indoor rooms better than standard clay bricks, reduce dead load on RCC columns, and lower cooling power bills."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can You Build Turnkey Homes for Outstation Plot Owners on Sultanpur Road?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Many IT professionals and NRI families own plots near IT City and Ekana. We provide weekly site photographs, video walkthroughs, material test bills, and milestone linked invoices so you track every stage remotely."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://vpinfra.co.in/" },
+      { "@type": "ListItem", "position": 2, "name": "Home Construction Company in Lucknow", "item": "https://vpinfra.co.in/services/home-construction-company-in-lucknow/" },
+      { "@type": "ListItem", "position": 3, "name": "Home Construction Company in Sultanpur Road, Lucknow", "item": "https://vpinfra.co.in/services/home-construction-company-in-sultanpur-road-lucknow/" }
+    ]
+  }
+];
+---
+
+<Layout
+  titleOverride="Home Construction Company in Sultanpur Road, Lucknow | VP Infra"
+  description="Trusted Home Construction Company in Sultanpur Road, Lucknow. VP Infra builds ISO 9001:2015 turnkey villas and houses with clear written BOQ. Call 8840069902."
+>
+  {schemas.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
+
+  <!-- Page Header -->
+  <section class="page-header text-center" style="background-image: linear-gradient(rgba(10, 25, 47, 0.8), rgba(10, 25, 47, 0.8)), url('/images/home-locations/home-construction-sultanpur-road-lucknow.webp');">
+    <div class="container">
+      <h1 class="fade-in-up">Home Construction Company in Sultanpur Road, Lucknow</h1>
+      <p class="fade-in-up mt-4">Custom villas, modern duplexes, and family residences built along the IT City and Ekana corridor.</p>
+    </div>
+  </section>
+
+  <!-- Service Details -->
+  <section class="service-details">
+    <div class="container">
+      <div class="grid gap-8 service-grid">
+        <div class="service-content fade-in-up">
+          <h2 class="section-title" style="text-align: left; margin-bottom: 2rem;">Custom Villas and Houses Built for the IT City and Ekana Belt</h2>
+          <p class="mb-4 snapshot">V.P. Infra Properties (OPC) Private Limited is an ISO 9001:2015 certified Home Construction Company in Sultanpur Road, Lucknow, building planned houses and villas near IT City, Ekana Stadium, Ahmamau, and Arjunganj. Registered under MSME Udyam (UDYAM UP 50 0085926), we combine geotechnical engineering with written Bill of Quantities scope for complete peace of mind.</p>
+          <p class="mb-4">The IT City and Ekana corridor along Sultanpur Road has quickly become Lucknow's modern residential growth zone, with wider sector roads and larger plotted layouts. Many plot owners here are tech professionals, doctors, and outstation families who want contemporary architecture without managing twenty separate material vendors.</p>
+          <p class="mb-4">As a process driven house construction company in Lucknow, we deliver end to end turnkey house construction in Lucknow with weekly photo updates and transparent material bills. Whether you are evaluating independent house builders in Lucknow for a future ready villa or comparing residential construction contractors in Lucknow on structural quality, our Ashiyana engineering team manages every detail cleanly.</p>
+          <div class="mt-8">
+            <a href="/contact-us/" class="btn btn-primary">Book a Free Site Visit</a>
+          </div>
+        </div>
+        <div class="service-image fade-in-up" style="animation-delay: 0.2s;">
+          <img src="/images/home-locations/home-construction-sultanpur-road-lucknow.webp" alt="Home Construction Company in Sultanpur Road, Lucknow showing custom villa near IT City" width="1280" height="853" loading="eager" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Types of Homes -->
+  <section class="alt-section">
+    <div class="container">
+      <h2 class="section-title">Types of Homes We Build in Sultanpur Road</h2>
+      <div class="loc-intro">
+        <p class="snapshot">Townships and sectors around IT City and Ekana feature generous plot widths that invite open terraces, home offices, and landscaped front setbacks. We build four primary residential formats across Sultanpur Road.</p>
+      </div>
+      <div class="grid gap-8 build-grid">
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Contemporary Villa Homes</h3>
+            <p class="card-text">Spacious ground plus one villas on 1,800 to 2,400 sq ft plots with front lawns, double car porches, and modern facades.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Executive Duplex Houses</h3>
+            <p class="card-text">Thoughtful layouts featuring dedicated work from home study rooms, modular kitchen utility zones, and shaded sit outs.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Ground Plus Two Residences</h3>
+            <p class="card-text">Stilt or ground parking with comfortable upper apartments planned for multi generation family comfort.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Solar Ready Eco Homes</h3>
+            <p class="card-text">Cooler AAC block masonry, terrace heat reflection coats, and concealed conduits ready for rooftop solar panels.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Soil & Approvals Section -->
+  <section>
+    <div class="container loc-text">
+      <h2 class="section-title">Soil, Map Approvals and Site Execution in Sultanpur Road</h2>
+      <p class="mb-4 snapshot">Open plots along the IT City and Ekana belt often feature freshly filled township earth or deeper groundwater tables near the Gomti basin. Testing soil bearing capacity and checking township setback rules before excavation prevents structural cracks and approval delays. This upfront planning keeps your house construction cost in Lucknow predictable from excavation to handover.</p>
+      <p class="mb-4">Before footing excavation begins, our engineers verify plot levels against finished sector roads and conduct Gangetic alluvial soil checks so isolated or raft foundations carry multi floor loads safely. Every RCC frame follows seismic Zone III standards (IS 1893 and IS 13920) using M25 concrete and Fe 500D steel bars, paired with three layer waterproofing on plinth beams, bathrooms, and terraces.</p>
+      <p class="mb-4">We assist with OBPAS map submissions under LDA rules and coordinate smoothly with private township estate teams for water connections and construction passes. You can explore our complete <a href="/services/home-construction-company-in-lucknow/" class="inline-link">Lucknow home construction services</a>, plan dual level living with our <a href="/services/duplex-construction-company-in-lucknow/" class="inline-link">duplex construction specialists</a>, or include <a href="/services/solar-installation/" class="inline-link">PM Surya Ghar rooftop solar</a> during slab and electrical planning.</p>
+      <div class="nearby">
+        <p>We also build homes in neighbouring areas:</p>
+        <div class="area-links">
+          <a href="/services/home-construction-company-in-sushant-golf-city-lucknow/">Sushant Golf City</a>
+          <a href="/services/home-construction-company-in-gomti-nagar-extension-lucknow/">Gomti Nagar Extension</a>
+          <a href="/services/home-construction-company-in-shaheed-path-lucknow/">Shaheed Path</a>
+          <a href="/services/home-construction-company-in-vrindavan-yojana-lucknow/">Vrindavan Yojana</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="alt-section">
+    <div class="container">
+      <h2 class="section-title">Frequently Asked Questions About Home Construction in Sultanpur Road</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>How Is House Construction Cost Estimated in Sultanpur Road, Lucknow?</h3>
+          <p>We arrange a free plot visit along Sultanpur Road to inspect soil strata, road height, and township building rules. After you finalise your floor plan and material brand tier, our engineers share an itemised written Bill of Quantities (BOQ) specifying civil structure, finishing brands, and stage wise milestones.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Do You Handle LDA and Township Approvals in the IT City Corridor?</h3>
+          <p>Yes. Our architects prepare setback compliant drawings for OBPAS filing and align elevation plans with township maintenance guidelines around IT City, Ekana, and Ahmamau.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Why Use AAC Blocks for Homes Near Ekana and Sultanpur Road?</h3>
+          <p>Open corridors along Sultanpur Road face direct summer sun. Autoclaved Aerated Concrete blocks insulate indoor rooms better than standard clay bricks, reduce dead load on RCC columns, and lower cooling power bills.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Can You Build Turnkey Homes for Outstation Plot Owners on Sultanpur Road?</h3>
+          <p>Yes. Many IT professionals and NRI families own plots near IT City and Ekana. We provide weekly site photographs, video walkthroughs, material test bills, and milestone linked invoices so you track every stage remotely.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Conclusion Section -->
+  <section class="conclusion-section">
+    <div class="container loc-text">
+      <h2 class="section-title">Why Choose Our Home Construction Company in Sultanpur Road, Lucknow</h2>
+      <p class="mb-4">Building along the fast growing IT City and Ekana belt calls for an organised Home Construction Company in Sultanpur Road, Lucknow that backs every promise with written specifications and site supervision. V.P. Infra Properties delivers ISO 9001:2015 quality control, a 10 year structural warranty, and 3 year waterproofing assurance under one clear contract. Call +91 8840069902 today to arrange a free plot assessment and receive your tailored Bill of Quantities.</p>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Plan Your Sultanpur Road Home With VP Infra</h2>
+      <p>Share your plot details near IT City, Ekana, or Ahmamau. Our engineer will inspect your site and prepare an itemised Bill of Quantities estimate.</p>
+      <a href="/contact-us/" class="btn btn-primary">Get a Quote</a>
+      <p class="phone">Call or WhatsApp 8840069902</p>
+    </div>
+  </section>
+
+  <!-- Other Areas -->
+  <section>
+    <div class="container text-center">
+      <h2 class="section-title" style="font-size: 1.8rem;">Other Areas We Serve in Lucknow</h2>
+      <div class="area-links">
+        <a href="/services/home-construction-company-in-gomti-nagar-lucknow/">Gomti Nagar</a>
+        <a href="/services/home-construction-company-in-gomti-nagar-extension-lucknow/">Gomti Nagar Extension</a>
+        <a href="/services/home-construction-company-in-hazratganj-lucknow/">Hazratganj</a>
+        <a href="/services/home-construction-company-in-aliganj-lucknow/">Aliganj</a>
+        <a href="/services/home-construction-company-in-indira-nagar-lucknow/">Indira Nagar</a>
+        <a href="/services/home-construction-company-in-mahanagar-lucknow/">Mahanagar</a>
+        <a href="/services/home-construction-company-in-jankipuram-lucknow/">Jankipuram</a>
+        <a href="/services/home-construction-company-in-ashiyana-lucknow/">Ashiyana</a>
+        <a href="/services/home-construction-company-in-alambagh-lucknow/">Alambagh</a>
+        <a href="/services/home-construction-company-in-rajajipuram-lucknow/">Rajajipuram</a>
+        <a href="/services/home-construction-company-in-chinhat-lucknow/">Chinhat</a>
+        <a href="/services/home-construction-company-in-faizabad-road-lucknow/">Faizabad Road</a>
+        <a href="/services/home-construction-company-in-shaheed-path-lucknow/">Shaheed Path</a>
+        <a href="/services/home-construction-company-in-kanpur-road-lucknow/">Kanpur Road</a>
+        <a href="/services/home-construction-company-in-vrindavan-yojana-lucknow/">Vrindavan Yojana</a>
+        <a href="/services/home-construction-company-in-sushant-golf-city-lucknow/">Sushant Golf City</a>
+        <a href="/services/home-construction-company-in-krishna-nagar-lucknow/">Krishna Nagar</a>
+        <a href="/services/home-construction-company-in-amausi-lucknow/">Amausi</a>
+        <a href="/services/home-construction-company-in-sitapur-road-lucknow/">Sitapur Road</a>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .page-header {
+    background-size: cover;
+    background-position: center;
+    color: var(--text-light);
+    padding: 8rem 0 6rem;
+  }
+  .page-header h1 {
+    color: var(--text-light);
+    font-size: 3.5rem;
+  }
+  .service-grid {
+    grid-template-columns: 3fr 2fr;
+    align-items: center;
+  }
+  @media (max-width: 992px) {
+    .service-grid { grid-template-columns: 1fr; }
+    .page-header h1 { font-size: 2.4rem; }
+  }
+  .service-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: var(--shadow-lg);
+  }
+  .service-content p,
+  .loc-text p,
+  .loc-body,
+  .snapshot,
+  .card-text,
+  .faq-item p,
+  .conclusion-section p {
+    text-align: justify;
+    overflow-wrap: break-word;
+  }
+  .snapshot {
+    border-left: 4px solid var(--primary);
+    padding-left: 1rem;
+    color: var(--secondary);
+    font-weight: 500;
+  }
+  .inline-link {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .alt-section {
+    background: var(--bg-gray);
+  }
+  .loc-intro {
+    max-width: 880px;
+    margin: 0 auto 2.5rem;
+    color: var(--text-gray);
+  }
+  .loc-body {
+    max-width: 900px;
+    margin: 1.5rem auto 0;
+    color: var(--text-gray);
+  }
+  .loc-text {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .build-grid {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  }
+  .build-grid .card-content {
+    padding: 1.75rem;
+  }
+  .build-grid .card-title {
+    border-top: 3px solid var(--primary);
+    padding-top: 1rem;
+  }
+  .build-grid .card-text {
+    margin-bottom: 0;
+  }
+  .faq-list {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    gap: 1.25rem;
+  }
+  .faq-item {
+    background: var(--bg-main);
+    border-radius: 8px;
+    box-shadow: var(--shadow-sm);
+    padding: 1.5rem 1.75rem;
+    border-left: 4px solid var(--primary);
+  }
+  .faq-item h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.6rem;
+  }
+  .faq-item p {
+    color: var(--text-gray);
+  }
+  .cta-banner {
+    background: var(--secondary);
+    color: var(--text-light);
+    text-align: center;
+    padding: 4rem 0;
+  }
+  .cta-banner h2 {
+    color: var(--text-light);
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+  }
+  .cta-banner p {
+    color: #cbd5e1;
+    max-width: 700px;
+    margin: 0 auto 1.75rem;
+  }
+  .cta-banner .phone {
+    margin-top: 1.25rem;
+    color: var(--accent);
+    font-weight: 600;
+  }
+  .area-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    justify-content: center;
+    margin-top: 1.5rem;
+  }
+  .area-links a {
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--bg-gray);
+    background: var(--bg-main);
+    border-radius: 999px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--secondary);
+    box-shadow: var(--shadow-sm);
+  }
+  .area-links a:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+  }
+  .nearby {
+    margin-top: 2rem;
+    text-align: center;
+    color: var(--text-gray);
+  }
+  .nearby p {
+    text-align: center;
+  }
+  .nearby .area-links {
+    margin-top: 0.75rem;
+  }
+
+  @media (max-width: 768px) {
+    .page-header { padding: 4.5rem 0 3.5rem; }
+    .page-header h1 { font-size: 1.95rem; line-height: 1.25; }
+    .cta-banner { padding: 3rem 0; }
+    .cta-banner h2 { font-size: 1.65rem; }
+  }
+  @media (max-width: 640px) {
+    .page-header h1 { font-size: 1.65rem; }
+    .build-grid { grid-template-columns: 1fr; }
+    .faq-item { padding: 1.25rem; }
+    .faq-item h3 { font-size: 1.05rem; }
+    .area-links { gap: 0.5rem; }
+    .area-links a { padding: 0.48rem 0.9rem; font-size: 0.85rem; }
+  }
+  @media (max-width: 480px) {
+    .service-content .btn,
+    .cta-banner .btn {
+      width: 100%;
+    }
+  }
+</style>

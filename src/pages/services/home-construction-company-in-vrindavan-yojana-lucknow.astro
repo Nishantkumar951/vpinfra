@@ -1,0 +1,417 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const schemas = [
+  {
+    "@context": "https://schema.org",
+    "@type": "ConstructionBusiness",
+    "name": "V.P. Infra Properties (OPC) Private Limited",
+    "url": "https://vpinfra.co.in/",
+    "logo": "https://vpinfra.co.in/images/logo.jpg",
+    "telephone": "+91 8840069902",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "M 652, Sector M, Ashiyana Colony, Kanpur Road",
+      "addressLocality": "Lucknow",
+      "postalCode": "226012",
+      "addressRegion": "UP",
+      "addressCountry": "IN"
+    },
+    "areaServed": {
+      "@type": "Place",
+      "name": "Vrindavan Yojana, Lucknow, Uttar Pradesh"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Home Construction",
+    "name": "Home Construction Company in Vrindavan Yojana, Lucknow",
+    "url": "https://vpinfra.co.in/services/home-construction-company-in-vrindavan-yojana-lucknow/",
+    "areaServed": {
+      "@type": "Place",
+      "name": "Vrindavan Yojana, Lucknow, Uttar Pradesh"
+    },
+    "provider": {
+      "@type": "ConstructionBusiness",
+      "name": "V.P. Infra Properties (OPC) Private Limited",
+      "url": "https://vpinfra.co.in/"
+    },
+    "description": "Trusted Home Construction Company in Vrindavan Yojana, Lucknow. VP Infra builds ISO 9001:2015 turnkey houses on UPAVP plots with clear BOQ. Call 8840069902."
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How Is House Construction Cost Estimated in Vrindavan Yojana, Lucknow?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "House construction cost in Vrindavan Yojana is estimated after a free plot visit where our engineers check sector road level, soil test depth, and UPAVP setback rules. Based on your floor layout and chosen material brand tiers across cement, steel, tiles, wiring, and sanitaryware, VP Infra prepares a custom itemised written BOQ so every quantity and specification is locked before work starts."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Who Approves House Building Maps in Vrindavan Yojana Sectors?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Most allotted residential plots across Sectors 1 to 20 in Vrindavan Yojana fall under UPAVP (Uttar Pradesh Awas Evam Vikas Parishad) jurisdiction rather than LDA. Your drawings must follow UPAVP setback, ground coverage, and height norms along with valid allotment and possession papers before sanction is granted."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why Is Plinth Height Important for Plots in Developing Vrindavan Yojana Sectors?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Several newer sectors off Raebareli Road and Shaheed Path still see road resurfacing and drain upgrades over time. Setting your plinth at least 2.5 to 3 feet above the finished sector road level prevents rainwater from entering parking areas and protects lower walls from dampness."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can VP Infra Build Rental Floors Along With a Family Home in Vrindavan Yojana?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Because Vrindavan Yojana sits close to SGPGI, Shaheed Path, and Amar Shaheed Path offices, many owners live on the ground floor and rent out the first or second floor. VP Infra designs external staircases, separate electricity meters, and independent plumbing lines within UPAVP height limits."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://vpinfra.co.in/" },
+      { "@type": "ListItem", "position": 2, "name": "Home Construction Company in Lucknow", "item": "https://vpinfra.co.in/services/home-construction-company-in-lucknow/" },
+      { "@type": "ListItem", "position": 3, "name": "Home Construction Company in Vrindavan Yojana, Lucknow", "item": "https://vpinfra.co.in/services/home-construction-company-in-vrindavan-yojana-lucknow/" }
+    ]
+  }
+];
+---
+
+<Layout
+  titleOverride="Home Construction Company in Vrindavan Yojana, Lucknow | VP Infra"
+  description="Trusted Home Construction Company in Vrindavan Yojana, Lucknow. VP Infra builds ISO 9001:2015 turnkey houses on UPAVP plots with clear BOQ. Call 8840069902."
+>
+  {schemas.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
+
+  <!-- Page Header -->
+  <section class="page-header text-center" style="background-image: linear-gradient(rgba(10, 25, 47, 0.8), rgba(10, 25, 47, 0.8)), url('/images/home-locations/home-construction-vrindavan-yojana-lucknow.webp');">
+    <div class="container">
+      <h1 class="fade-in-up">Home Construction Company in Vrindavan Yojana, Lucknow</h1>
+      <p class="fade-in-up mt-4">Turnkey family houses and rental duplexes built on UPAVP sector plots with clear written BOQ specifications and ISO 9001:2015 engineering.</p>
+    </div>
+  </section>
+
+  <!-- Service Details -->
+  <section class="service-details">
+    <div class="container">
+      <div class="grid gap-8 service-grid">
+        <div class="service-content fade-in-up">
+          <h2 class="section-title" style="text-align: left; margin-bottom: 2rem;">Planned Family Homes Across Vrindavan Yojana Sectors</h2>
+          <p class="mb-4 snapshot">V.P. Infra Properties (OPC) Private Limited is an ISO 9001:2015 certified Home Construction Company in Vrindavan Yojana, Lucknow, serving plot owners across Sectors 1 to 20 off Raebareli Road and Shaheed Path. From UPAVP map preparation to final key handover, we build strong residential structures with written Bill of Quantities pricing and stage wise quality checks.</p>
+          <p class="mb-4">Vrindavan Yojana is one of the fastest growing residential schemes in South Lucknow, favoured by doctors at SGPGI, government officers, and young families moving closer to Shaheed Path. Plots here are neatly laid out in fixed dimensions, yet many owners run into trouble with local contractors who underquote plinth work or skip proper curing in open, windy sector blocks. As an experienced house construction company in Lucknow, we inspect your sector road level, utility access, and soil depth before preparing a written BOQ quote.</p>
+          <p class="mb-4">Our engineering office in nearby Ashiyana Colony is less than fifteen minutes away, so our site supervisors visit active Vrindavan Yojana sites daily. Whether you want reliable independent house builders in Lucknow for a quiet single storey retirement residence or need experienced residential construction contractors in Lucknow for a multi floor family home with rental income, you receive fixed material brands and weekly photo reports.</p>
+          <div class="mt-8">
+            <a href="/contact-us/" class="btn btn-primary">Book a Free Site Visit</a>
+          </div>
+        </div>
+        <div class="service-image fade-in-up" style="animation-delay: 0.2s;">
+          <img src="/images/home-locations/home-construction-vrindavan-yojana-lucknow.webp" alt="Home Construction Company in Vrindavan Yojana, Lucknow building an independent G+1 house on a UPAVP plot" width="1280" height="853" loading="eager" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Types of Homes Section -->
+  <section class="alt-section">
+    <div class="container">
+      <h2 class="section-title">Types of Homes We Build in Vrindavan Yojana</h2>
+      <div class="grid gap-8 build-grid">
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Independent UPAVP Sector Homes</h3>
+            <p class="card-text">Ground and G+1 family houses on 1,000 to 2,400 sq ft plots, planned with front setbacks, car parking, and bright central lobbies.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Owner Plus Rental Floor Houses</h3>
+            <p class="card-text">Smart layouts with external staircases, separate meter boards, and private entrances designed for SGPGI and Shaheed Path tenants.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Two Generation Duplex Villas</h3>
+            <p class="card-text">Connected internal staircases, wide kitchens, and elder friendly ground bedrooms so parents and children share one plot comfortably.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Solar Ready Turnkey Residences</h3>
+            <p class="card-text">Pre laid roof electrical conduits, strong parapets, and AAC block walls built for cooler summers and rooftop solar panels.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Soil & Approvals Section -->
+  <section class="soil-section">
+    <div class="container loc-text">
+      <h2 class="section-title">Soil, Map Approvals and Site Execution in Vrindavan Yojana</h2>
+      <p class="mb-4 snapshot">Vrindavan Yojana plots lie over alluvial soil typical of South Lucknow, where some sectors sit near seasonal storm drains and recently filled land. Checking soil bearing capacity and fixing a raised plinth level before foundation excavation prevents uneven settlement and rising wall dampness later. This upfront planning keeps your house construction cost in Lucknow predictable from excavation to handover.</p>
+      <p class="mb-4">Unlike colonies governed directly by the Lucknow Development Authority, most sectors in Vrindavan Yojana require map sanction through UPAVP rules. Before starting design, our architects check your allotment letter, possession certificate, and plot category so front setbacks, rear open yards, and permissible floor height pass smoothly on the first submission. On site, we isolate material storage inside temporary barricades, run curing schedules strictly for 14 days on slabs, and supply water proofed sunken bathrooms before tiling begins. With turnkey house construction in Lucknow managed under one contract, you get full material transparency from start to handover.</p>
+      <p class="mb-4">If you are comparing citywide benchmarks on our <a href="/services/home-construction-company-in-lucknow/" class="inline-link">home construction company in Lucknow</a> page, planning two independent floors with our <a href="/services/duplex-construction-company-in-lucknow/" class="inline-link">duplex construction specialists</a>, or checking <a href="/services/solar-installation/" class="inline-link">UPNEDA rooftop solar installation</a> for lower electricity bills, our team coordinates every drawing under one roof. You can also review contract red flags in our <a href="/blog/home-construction-company-in-lucknow/" class="inline-link">Lucknow homeowner construction guide</a> before signing any builder.</p>
+
+      <div class="nearby">
+        <p>We also serve neighbouring South and East Lucknow corridors:</p>
+        <div class="area-links">
+          <a href="/services/home-construction-company-in-shaheed-path-lucknow/">Home Construction in Shaheed Path</a>
+          <a href="/services/home-construction-company-in-sushant-golf-city-lucknow/">Home Construction in Sushant Golf City</a>
+          <a href="/services/home-construction-company-in-ashiyana-lucknow/">Home Construction in Ashiyana</a>
+          <a href="/services/home-construction-company-in-kanpur-road-lucknow/">Home Construction in Kanpur Road</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="alt-section">
+    <div class="container">
+      <h2 class="section-title">Frequently Asked Questions About Home Construction in Vrindavan Yojana</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>How Is House Construction Cost Estimated in Vrindavan Yojana, Lucknow?</h3>
+          <p>House construction cost in Vrindavan Yojana is estimated after a free plot visit where our engineers check sector road level, soil test depth, and UPAVP setback rules. Based on your floor layout and chosen material brand tiers across cement, steel, tiles, wiring, and sanitaryware, VP Infra prepares a custom itemised written BOQ so every quantity and specification is locked before work starts.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Who Approves House Building Maps in Vrindavan Yojana Sectors?</h3>
+          <p>Most allotted residential plots across Sectors 1 to 20 in Vrindavan Yojana fall under UPAVP (Uttar Pradesh Awas Evam Vikas Parishad) jurisdiction rather than LDA. Your drawings must follow UPAVP setback, ground coverage, and height norms along with valid allotment and possession papers before sanction is granted.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Why Is Plinth Height Important for Plots in Developing Vrindavan Yojana Sectors?</h3>
+          <p>Several newer sectors off Raebareli Road and Shaheed Path still see road resurfacing and drain upgrades over time. Setting your plinth at least 2.5 to 3 feet above the finished sector road level prevents rainwater from entering parking areas and protects lower walls from dampness.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Can VP Infra Build Rental Floors Along With a Family Home in Vrindavan Yojana?</h3>
+          <p>Yes. Because Vrindavan Yojana sits close to SGPGI, Shaheed Path, and Amar Shaheed Path offices, many owners live on the ground floor and rent out the first or second floor. VP Infra designs external staircases, separate electricity meters, and independent plumbing lines within UPAVP height limits.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Conclusion Section -->
+  <section class="conclusion-section">
+    <div class="container loc-text">
+      <h2 class="section-title">Why Choose Our Home Construction Company in Vrindavan Yojana, Lucknow</h2>
+      <p class="mb-4">Choosing a transparent Home Construction Company in Vrindavan Yojana, Lucknow protects both your family savings and the long term strength of your UPAVP plot investment. V.P. Infra Properties (OPC) Private Limited brings ISO 9001:2015 processes, MSME registration (UDYAM UP 50 0085926), clear BOQ pricing, and nearby site supervision from Ashiyana Colony straight to your sector. Call +91 8840069902 today to schedule a free plot level check and written turnkey estimate.</p>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Plan Your Vrindavan Yojana Home With VP Infra</h2>
+      <p>Share your sector number, plot dimensions, and floor plan idea. We will visit your site and prepare an itemised Bill of Quantities quote.</p>
+      <a href="/contact-us/" class="btn btn-primary">Get a Quote</a>
+      <p class="phone">Call or WhatsApp 8840069902</p>
+    </div>
+  </section>
+
+  <!-- Other Areas -->
+  <section>
+    <div class="container text-center">
+      <h2 class="section-title" style="font-size: 1.8rem;">Other Areas We Serve in Lucknow</h2>
+      <div class="area-links">
+        <a href="/services/home-construction-company-in-gomti-nagar-lucknow/">Gomti Nagar</a>
+        <a href="/services/home-construction-company-in-gomti-nagar-extension-lucknow/">Gomti Nagar Extension</a>
+        <a href="/services/home-construction-company-in-hazratganj-lucknow/">Hazratganj</a>
+        <a href="/services/home-construction-company-in-aliganj-lucknow/">Aliganj</a>
+        <a href="/services/home-construction-company-in-indira-nagar-lucknow/">Indira Nagar</a>
+        <a href="/services/home-construction-company-in-mahanagar-lucknow/">Mahanagar</a>
+        <a href="/services/home-construction-company-in-jankipuram-lucknow/">Jankipuram</a>
+        <a href="/services/home-construction-company-in-ashiyana-lucknow/">Ashiyana</a>
+        <a href="/services/home-construction-company-in-alambagh-lucknow/">Alambagh</a>
+        <a href="/services/home-construction-company-in-rajajipuram-lucknow/">Rajajipuram</a>
+        <a href="/services/home-construction-company-in-chinhat-lucknow/">Chinhat</a>
+        <a href="/services/home-construction-company-in-faizabad-road-lucknow/">Faizabad Road</a>
+        <a href="/services/home-construction-company-in-sultanpur-road-lucknow/">Sultanpur Road</a>
+        <a href="/services/home-construction-company-in-shaheed-path-lucknow/">Shaheed Path</a>
+        <a href="/services/home-construction-company-in-kanpur-road-lucknow/">Kanpur Road</a>
+        <a href="/services/home-construction-company-in-sushant-golf-city-lucknow/">Sushant Golf City</a>
+        <a href="/services/home-construction-company-in-krishna-nagar-lucknow/">Krishna Nagar</a>
+        <a href="/services/home-construction-company-in-amausi-lucknow/">Amausi</a>
+        <a href="/services/home-construction-company-in-sitapur-road-lucknow/">Sitapur Road</a>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .page-header {
+    background-size: cover;
+    background-position: center;
+    color: var(--text-light);
+    padding: 8rem 0 6rem;
+  }
+  .page-header h1 {
+    color: var(--text-light);
+    font-size: 3.5rem;
+  }
+  .service-grid {
+    grid-template-columns: 3fr 2fr;
+    align-items: center;
+  }
+  @media (max-width: 992px) {
+    .service-grid { grid-template-columns: 1fr; }
+    .page-header h1 { font-size: 2.4rem; }
+  }
+  .service-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: var(--shadow-lg);
+  }
+  .service-content p,
+  .loc-text p,
+  .loc-body,
+  .snapshot,
+  .card-text,
+  .faq-item p,
+  .conclusion-section p {
+    text-align: justify;
+    overflow-wrap: break-word;
+  }
+  .snapshot {
+    border-left: 4px solid var(--primary);
+    padding-left: 1rem;
+    color: var(--secondary);
+    font-weight: 500;
+  }
+  .inline-link {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .alt-section {
+    background: var(--bg-gray);
+  }
+  .loc-intro {
+    max-width: 880px;
+    margin: 0 auto 2.5rem;
+    color: var(--text-gray);
+  }
+  .loc-text {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .build-grid {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  }
+  .build-grid .card-content {
+    padding: 1.75rem;
+  }
+  .build-grid .card-title {
+    border-top: 3px solid var(--primary);
+    padding-top: 1rem;
+  }
+  .build-grid .card-text {
+    margin-bottom: 0;
+    color: var(--text-gray);
+  }
+  .faq-list {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    gap: 1.25rem;
+  }
+  .faq-item {
+    background: var(--bg-main);
+    border-radius: 8px;
+    box-shadow: var(--shadow-sm);
+    padding: 1.5rem 1.75rem;
+    border-left: 4px solid var(--primary);
+  }
+  .faq-item h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.6rem;
+  }
+  .faq-item p {
+    color: var(--text-gray);
+  }
+  .cta-banner {
+    background: var(--secondary);
+    color: var(--text-light);
+    text-align: center;
+    padding: 4rem 0;
+  }
+  .cta-banner h2 {
+    color: var(--text-light);
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+  }
+  .cta-banner p {
+    color: #cbd5e1;
+    max-width: 700px;
+    margin: 0 auto 1.75rem;
+  }
+  .cta-banner .phone {
+    margin-top: 1.25rem;
+    color: var(--accent);
+    font-weight: 600;
+  }
+  .area-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    justify-content: center;
+    margin-top: 1.5rem;
+  }
+  .area-links a {
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--bg-gray);
+    background: var(--bg-main);
+    border-radius: 999px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--secondary);
+    box-shadow: var(--shadow-sm);
+  }
+  .area-links a:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+  }
+  .nearby {
+    margin-top: 2rem;
+    text-align: center;
+    color: var(--text-gray);
+  }
+  .nearby p {
+    text-align: center;
+  }
+  .nearby .area-links {
+    margin-top: 0.75rem;
+  }
+
+  @media (max-width: 768px) {
+    .page-header { padding: 4.5rem 0 3.5rem; }
+    .page-header h1 { font-size: 1.95rem; line-height: 1.25; }
+    .cta-banner { padding: 3rem 0; }
+    .cta-banner h2 { font-size: 1.65rem; }
+  }
+  @media (max-width: 640px) {
+    .page-header h1 { font-size: 1.65rem; }
+    .build-grid { grid-template-columns: 1fr; }
+    .faq-item { padding: 1.25rem; }
+    .faq-item h3 { font-size: 1.05rem; }
+    .area-links { gap: 0.5rem; }
+    .area-links a { padding: 0.48rem 0.9rem; font-size: 0.85rem; }
+  }
+  @media (max-width: 480px) {
+    .service-content .btn,
+    .cta-banner .btn {
+      width: 100%;
+    }
+  }
+</style>

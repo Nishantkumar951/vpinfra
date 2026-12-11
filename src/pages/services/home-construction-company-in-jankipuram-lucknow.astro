@@ -1,0 +1,423 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const schemas = [
+  {
+    "@context": "https://schema.org",
+    "@type": "ConstructionBusiness",
+    "name": "V.P. Infra Properties (OPC) Private Limited",
+    "url": "https://vpinfra.co.in/",
+    "logo": "https://vpinfra.co.in/images/logo.jpg",
+    "telephone": "+91 8840069902",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "M 652, Sector M, Ashiyana Colony, Kanpur Road",
+      "addressLocality": "Lucknow",
+      "postalCode": "226012",
+      "addressRegion": "UP",
+      "addressCountry": "IN"
+    },
+    "areaServed": {
+      "@type": "Place",
+      "name": "Jankipuram, Lucknow, Uttar Pradesh"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Home Construction",
+    "name": "Home Construction Company in Jankipuram, Lucknow",
+    "url": "https://vpinfra.co.in/services/home-construction-company-in-jankipuram-lucknow/",
+    "areaServed": {
+      "@type": "Place",
+      "name": "Jankipuram, Lucknow, Uttar Pradesh"
+    },
+    "provider": {
+      "@type": "ConstructionBusiness",
+      "name": "V.P. Infra Properties (OPC) Private Limited",
+      "url": "https://vpinfra.co.in/"
+    },
+    "description": "Trusted Home Construction Company in Jankipuram, Lucknow. VP Infra builds ISO 9001:2015 turnkey houses and duplex homes with clear BOQ scope. Call 8840069902."
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How Is House Construction Cost Estimated in Jankipuram, Lucknow?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "House construction cost in Jankipuram and Jankipuram Extension depends on soil test depth, plinth height above road level, total built up area, and your selected material brand tier. Following a free site visit, VP Infra prepares a custom written Bill of Quantities detailing structural specs, finishes, exclusions, and milestone schedules."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do You Build on Both LDA Sectors and Private Plots Near Kursi Road?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. We construct homes across LDA planned Jankipuram Sectors A to J, Jankipuram Extension, and approved residential colonies along Kursi Road. Our engineers verify road width, setback limits, and drainage levels before drafting your floor plan."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why Is Plinth Height Important in Jankipuram Extension Plots?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Several developing blocks in Jankipuram Extension sit below future road grades, which can cause rainwater runoff during heavy monsoons. We level the site against adjacent roads, raise the plinth 3 to 4 feet above crown level, and install damp proofing before brickwork begins."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can NRIs or Working Families Monitor Jankipuram Site Progress Remotely?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. A dedicated site engineer sends weekly WhatsApp photo and video logs, concrete cube test receipts, and milestone bills matched to your written Bill of Quantities so you never need daily site visits."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://vpinfra.co.in/" },
+      { "@type": "ListItem", "position": 2, "name": "Home Construction Company in Lucknow", "item": "https://vpinfra.co.in/services/home-construction-company-in-lucknow/" },
+      { "@type": "ListItem", "position": 3, "name": "Home Construction Company in Jankipuram, Lucknow", "item": "https://vpinfra.co.in/services/home-construction-company-in-jankipuram-lucknow/" }
+    ]
+  }
+];
+---
+
+<Layout
+  titleOverride="Home Construction Company in Jankipuram, Lucknow | VP Infra"
+  description="Trusted Home Construction Company in Jankipuram, Lucknow. VP Infra builds ISO 9001:2015 turnkey houses and duplex homes with clear BOQ scope. Call 8840069902."
+>
+  {schemas.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
+
+  <!-- Page Header -->
+  <section class="page-header text-center" style="background-image: linear-gradient(rgba(10, 25, 47, 0.8), rgba(10, 25, 47, 0.8)), url('/images/home-locations/home-construction-jankipuram-lucknow.webp');">
+    <div class="container">
+      <h1 class="fade-in-up">Home Construction Company in Jankipuram, Lucknow</h1>
+      <p class="fade-in-up mt-4">Turnkey family houses and duplex homes across Jankipuram Sectors, Kursi Road, and Jankipuram Extension with written BOQ scope.</p>
+    </div>
+  </section>
+
+  <!-- Service Details -->
+  <section class="service-details">
+    <div class="container">
+      <div class="grid gap-8 service-grid">
+        <div class="service-content fade-in-up">
+          <h2 class="section-title" style="text-align: left; margin-bottom: 2rem;">Turnkey Family Homes and Duplex Houses Along Kursi Road</h2>
+          <p class="mb-4 snapshot">V.P. Infra Properties (OPC) Private Limited is an ISO 9001:2015 certified Home Construction Company in Jankipuram, Lucknow, operating with MSME registration UDYAM UP 50 0085926. From LDA Sectors A to J near Biotech Park and AKTU to growing residential blocks in Jankipuram Extension and along Kursi Road, we build independent houses and duplex homes under clear written BOQ contracts.</p>
+          <p class="mb-4">Jankipuram attracts young families, educators, and retired officers who bought plots for peaceful living away from central city congestion. Wide colony roads make material delivery smooth, yet plot owners still face delayed local contractors and vague estimates. As an accountable house construction company in Lucknow, we lock cement brands, steel grades, and completion timelines in writing before excavation starts.</p>
+          <p class="mb-4">Whether you are comparing residential construction contractors in Lucknow for a single storey starter house or planning a G+1 duplex on a corner plot, one qualified civil engineer remains responsible for your site from soil check to final key handover.</p>
+          <div class="mt-8">
+            <a href="/contact-us/" class="btn btn-primary">Book a Free Site Visit</a>
+          </div>
+        </div>
+        <div class="service-image fade-in-up" style="animation-delay: 0.2s;">
+          <img src="/images/home-locations/home-construction-jankipuram-lucknow.webp" alt="Home Construction Company in Jankipuram, Lucknow building a turnkey duplex house" width="1280" height="853" loading="eager" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Types of Homes Section -->
+  <section class="alt-section">
+    <div class="container">
+      <h2 class="section-title">Types of Homes We Build in Jankipuram</h2>
+      <div class="loc-intro">
+        <p class="snapshot">Working as dependable independent house builders in Lucknow, we design Jankipuram residences for cool summer interiors, front lawn setbacks, and straightforward future floor expansion.</p>
+      </div>
+      <div class="grid gap-8 build-grid">
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Single Storey Starter Homes</h3>
+            <p class="card-text">Practical 2BHK and 3BHK ground floor homes engineered with M25 columns and heavy footings so a first floor can be added years later without structural alterations.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Two Storey Duplex Villas</h3>
+            <p class="card-text">Double height living spaces, internal staircases, front balconies, and Vastu aligned kitchens tailored to 1,250 sq ft and 1,800 sq ft plots in Jankipuram Extension.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Rental Ready G+1 Houses</h3>
+            <p class="card-text">Independent ground and first floor units with separate staircases and utility meters suited for families renting a floor near Kursi Road institutes.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Solar Ready Turnkey Homes</h3>
+            <p class="card-text">AAC block masonry for cooler rooms, roof terrace thermal waterproofing, and pre laid conduits prepared for rooftop solar panels.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Soil & Approvals Section -->
+  <section class="soil-section">
+    <div class="container loc-text">
+      <h2 class="section-title">Soil, Map Approvals and Site Execution in Jankipuram</h2>
+      <p class="mb-4 snapshot">Plots in Jankipuram and Jankipuram Extension sit on Gangetic alluvial soil with bearing capacities around 8 to 11 tonnes per sq m, while low lying blocks near Kursi Road require raised plinths and proper backfilling compaction. This upfront planning keeps your house construction cost in Lucknow predictable from excavation to handover.</p>
+      <p class="mb-4">Before digging foundation trenches, our civil team verifies street crown elevation so heavy monsoon water drains away from your porch rather than pooling near the gate. We pour isolated or combined RCC footings to IS 1893 Seismic Zone III standards, fill plinth earth in watered layers, and apply anti termite treatment plus three layer waterproofing across foundations, toilets, and terraces. With turnkey house construction in Lucknow managed under one contract, you get full material transparency from start to handover.</p>
+      <p class="mb-4">For LDA planned sectors, we submit OBPAS drawings aligned with setback rules and assist homeowners in outer Kursi Road colonies with structural safety documentation. Learn more about our citywide process on our <a href="/services/home-construction-company-in-lucknow/" class="inline-link">Home Construction Company in Lucknow</a> page, explore two floor plans with our <a href="/services/duplex-construction-company-in-lucknow/" class="inline-link">duplex construction service</a>, or integrate rooftop power via our <a href="/services/solar-installation/" class="inline-link">UPNEDA solar installation</a> division.</p>
+      <div class="nearby">
+        <p>Explore nearby home construction areas we serve:</p>
+        <div class="area-links">
+          <a href="/services/home-construction-company-in-sitapur-road-lucknow/">Home Construction in Sitapur Road</a>
+          <a href="/services/home-construction-company-in-aliganj-lucknow/">Home Construction in Aliganj</a>
+          <a href="/services/home-construction-company-in-mahanagar-lucknow/">Home Construction in Mahanagar</a>
+          <a href="/services/home-construction-company-in-indira-nagar-lucknow/">Home Construction in Indira Nagar</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="alt-section">
+    <div class="container">
+      <h2 class="section-title">Frequently Asked Questions About Home Construction in Jankipuram</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>How Is House Construction Cost Estimated in Jankipuram, Lucknow?</h3>
+          <p>House construction cost in Jankipuram and Jankipuram Extension depends on soil test depth, plinth height above road level, total built up area, and your selected material brand tier. Following a free site visit, VP Infra prepares a custom written Bill of Quantities detailing structural specs, finishes, exclusions, and milestone schedules.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Do You Build on Both LDA Sectors and Private Plots Near Kursi Road?</h3>
+          <p>Yes. We construct homes across LDA planned Jankipuram Sectors A to J, Jankipuram Extension, and approved residential colonies along Kursi Road. Our engineers verify road width, setback limits, and drainage levels before drafting your floor plan.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Why Is Plinth Height Important in Jankipuram Extension Plots?</h3>
+          <p>Several developing blocks in Jankipuram Extension sit below future road grades, which can cause rainwater runoff during heavy monsoons. We level the site against adjacent roads, raise the plinth 3 to 4 feet above crown level, and install damp proofing before brickwork begins.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Can NRIs or Working Families Monitor Jankipuram Site Progress Remotely?</h3>
+          <p>Yes. A dedicated site engineer sends weekly WhatsApp photo and video logs, concrete cube test receipts, and milestone bills matched to your written Bill of Quantities so you never need daily site visits.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Conclusion Section -->
+  <section class="conclusion-section">
+    <div class="container loc-text">
+      <h2 class="section-title">Why Choose Our Home Construction Company in Jankipuram, Lucknow</h2>
+      <p class="mb-4">Building on your plot in Jankipuram or along Kursi Road should give your family lasting peace of mind, not contractor delays or material compromises. As a reliable Home Construction Company in Jankipuram, Lucknow, V.P. Infra Properties (OPC) Private Limited combines ISO 9001:2015 site checks, written BOQ transparency, and a 10 year structural guarantee. Schedule a free plot visit today to receive an itemised cost and timeline plan for your Jankipuram house.</p>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Plan Your Jankipuram Home With VP Infra</h2>
+      <p>Share your sector or Kursi Road plot size and preferred floor layout. Our civil engineer will inspect your site and send a written BOQ quote.</p>
+      <a href="/contact-us/" class="btn btn-primary">Get a Quote</a>
+      <p class="phone">Call or WhatsApp 8840069902</p>
+    </div>
+  </section>
+
+  <!-- Other Areas -->
+  <section>
+    <div class="container text-center">
+      <h2 class="section-title" style="font-size:1.8rem">Other Areas We Serve in Lucknow</h2>
+      <div class="area-links">
+        <a href="/services/home-construction-company-in-gomti-nagar-lucknow/">Gomti Nagar</a>
+        <a href="/services/home-construction-company-in-gomti-nagar-extension-lucknow/">Gomti Nagar Extension</a>
+        <a href="/services/home-construction-company-in-hazratganj-lucknow/">Hazratganj</a>
+        <a href="/services/home-construction-company-in-aliganj-lucknow/">Aliganj</a>
+        <a href="/services/home-construction-company-in-indira-nagar-lucknow/">Indira Nagar</a>
+        <a href="/services/home-construction-company-in-mahanagar-lucknow/">Mahanagar</a>
+        <a href="/services/home-construction-company-in-ashiyana-lucknow/">Ashiyana</a>
+        <a href="/services/home-construction-company-in-alambagh-lucknow/">Alambagh</a>
+        <a href="/services/home-construction-company-in-rajajipuram-lucknow/">Rajajipuram</a>
+        <a href="/services/home-construction-company-in-chinhat-lucknow/">Chinhat</a>
+        <a href="/services/home-construction-company-in-faizabad-road-lucknow/">Faizabad Road</a>
+        <a href="/services/home-construction-company-in-sultanpur-road-lucknow/">Sultanpur Road</a>
+        <a href="/services/home-construction-company-in-shaheed-path-lucknow/">Shaheed Path</a>
+        <a href="/services/home-construction-company-in-kanpur-road-lucknow/">Kanpur Road</a>
+        <a href="/services/home-construction-company-in-vrindavan-yojana-lucknow/">Vrindavan Yojana</a>
+        <a href="/services/home-construction-company-in-sushant-golf-city-lucknow/">Sushant Golf City</a>
+        <a href="/services/home-construction-company-in-krishna-nagar-lucknow/">Krishna Nagar</a>
+        <a href="/services/home-construction-company-in-amausi-lucknow/">Amausi</a>
+        <a href="/services/home-construction-company-in-sitapur-road-lucknow/">Sitapur Road</a>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .page-header {
+    background-size: cover;
+    background-position: center;
+    color: var(--text-light);
+    padding: 8rem 0 6rem;
+  }
+  .page-header h1 {
+    color: var(--text-light);
+    font-size: 3.5rem;
+  }
+  .service-grid {
+    grid-template-columns: 3fr 2fr;
+    align-items: center;
+  }
+  @media (max-width: 992px) {
+    .service-grid { grid-template-columns: 1fr; }
+    .page-header h1 { font-size: 2.4rem; }
+  }
+  .service-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: var(--shadow-lg);
+  }
+  .service-content p,
+  .loc-text p,
+  .loc-body,
+  .snapshot,
+  .card-text,
+  .faq-item p,
+  .conclusion-section p {
+    text-align: justify;
+    overflow-wrap: break-word;
+  }
+  .snapshot {
+    border-left: 4px solid var(--primary);
+    padding-left: 1rem;
+    color: var(--secondary);
+    font-weight: 500;
+  }
+  .inline-link {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .alt-section {
+    background: var(--bg-gray);
+  }
+  .loc-intro {
+    max-width: 880px;
+    margin: 0 auto 2.5rem;
+    color: var(--text-gray);
+  }
+  .loc-body {
+    max-width: 900px;
+    margin: 1.5rem auto 0;
+    color: var(--text-gray);
+  }
+  .loc-text {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .build-grid {
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  }
+  .build-grid .card-content {
+    padding: 1.75rem;
+  }
+  .build-grid .card-title {
+    border-top: 3px solid var(--primary);
+    padding-top: 1rem;
+  }
+  .build-grid .card-text {
+    margin-bottom: 0;
+  }
+  .faq-list {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    gap: 1.25rem;
+  }
+  .faq-item {
+    background: var(--bg-main);
+    border-radius: 8px;
+    box-shadow: var(--shadow-sm);
+    padding: 1.5rem 1.75rem;
+    border-left: 4px solid var(--primary);
+  }
+  .faq-item h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.6rem;
+  }
+  .faq-item p {
+    color: var(--text-gray);
+  }
+  .cta-banner {
+    background: var(--secondary);
+    color: var(--text-light);
+    text-align: center;
+    padding: 4rem 0;
+  }
+  .cta-banner h2 {
+    color: var(--text-light);
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+  }
+  .cta-banner p {
+    color: #cbd5e1;
+    max-width: 700px;
+    margin: 0 auto 1.75rem;
+  }
+  .cta-banner .phone {
+    margin-top: 1.25rem;
+    color: var(--accent);
+    font-weight: 600;
+  }
+  .area-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    justify-content: center;
+    margin-top: 1.5rem;
+  }
+  .area-links a {
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--bg-gray);
+    background: var(--bg-main);
+    border-radius: 999px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--secondary);
+    box-shadow: var(--shadow-sm);
+  }
+  .area-links a:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+  }
+  .nearby {
+    margin-top: 2rem;
+    text-align: center;
+    color: var(--text-gray);
+  }
+  .nearby p {
+    text-align: center;
+  }
+  .nearby .area-links {
+    margin-top: 0.75rem;
+  }
+
+  @media (max-width: 768px) {
+    .page-header { padding: 4.5rem 0 3.5rem; }
+    .page-header h1 { font-size: 1.95rem; line-height: 1.25; }
+    .cta-banner { padding: 3rem 0; }
+    .cta-banner h2 { font-size: 1.65rem; }
+  }
+  @media (max-width: 640px) {
+    .page-header h1 { font-size: 1.65rem; }
+    .build-grid { grid-template-columns: 1fr; }
+    .faq-item { padding: 1.25rem; }
+    .faq-item h3 { font-size: 1.05rem; }
+    .area-links { gap: 0.5rem; }
+    .area-links a { padding: 0.48rem 0.9rem; font-size: 0.85rem; }
+  }
+  @media (max-width: 480px) {
+    .service-content .btn,
+    .cta-banner .btn {
+      width: 100%;
+    }
+  }
+</style>

@@ -1,0 +1,423 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const schemas = [
+  {
+    "@context": "https://schema.org",
+    "@type": "ConstructionBusiness",
+    "name": "V.P. Infra Properties (OPC) Private Limited",
+    "url": "https://vpinfra.co.in/",
+    "logo": "https://vpinfra.co.in/images/logo.jpg",
+    "telephone": "+91 8840069902",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "M 652, Sector M, Ashiyana Colony, Kanpur Road",
+      "addressLocality": "Lucknow",
+      "postalCode": "226012",
+      "addressRegion": "UP",
+      "addressCountry": "IN"
+    },
+    "areaServed": {
+      "@type": "Place",
+      "name": "Kanpur Road, Lucknow, Uttar Pradesh"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Home Construction",
+    "name": "Home Construction Company in Kanpur Road, Lucknow",
+    "url": "https://vpinfra.co.in/services/home-construction-company-in-kanpur-road-lucknow/",
+    "areaServed": {
+      "@type": "Place",
+      "name": "Kanpur Road, Lucknow, Uttar Pradesh"
+    },
+    "provider": {
+      "@type": "ConstructionBusiness",
+      "name": "V.P. Infra Properties (OPC) Private Limited",
+      "url": "https://vpinfra.co.in/"
+    },
+    "description": "Local Home Construction Company in Kanpur Road, Lucknow. VP Infra builds ISO 9001:2015 turnkey family homes and villas with clear BOQ scope. Call 8840069902."
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Why Hire a Local Home Construction Company in Kanpur Road, Lucknow?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "V.P. Infra Properties has its registered office at M 652, Sector M, Ashiyana Colony, Kanpur Road and a branch at Khazana Complex. Our engineers visit your Kanpur Road site quickly, manage material deliveries efficiently, and remain available locally long after handover."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How Is House Construction Cost Estimated in Kanpur Road, Lucknow?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We start with a free site inspection from our Ashiyana Colony office to check plot size, road height, and neighbouring foundations along Kanpur Road. Based on your floor layout and chosen material brand tier, we prepare an itemised written Bill of Quantities (BOQ) listing civil specs, brands, and payment stages."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do You Handle UPAVP and LDA Map Sanctions Along Kanpur Road?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Colonies along Kanpur Road fall under LDA, UPAVP, or Nagar Nigam jurisdictions depending on the sector. Our architects prepare compliant drawings and assist with smooth OBPAS or authority map approvals."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I Visit an Active VP Infra Site Near Ashiyana and Kanpur Road?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. You can walk into our Ashiyana Colony office to review sample Bill of Quantities agreements and visit ongoing residential sites around Kanpur Road before finalizing your builder."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://vpinfra.co.in/" },
+      { "@type": "ListItem", "position": 2, "name": "Home Construction Company in Lucknow", "item": "https://vpinfra.co.in/services/home-construction-company-in-lucknow/" },
+      { "@type": "ListItem", "position": 3, "name": "Home Construction Company in Kanpur Road, Lucknow", "item": "https://vpinfra.co.in/services/home-construction-company-in-kanpur-road-lucknow/" }
+    ]
+  }
+];
+---
+
+<Layout
+  titleOverride="Home Construction Company in Kanpur Road, Lucknow | VP Infra"
+  description="Local Home Construction Company in Kanpur Road, Lucknow. VP Infra builds ISO 9001:2015 turnkey family homes and villas with clear BOQ scope. Call 8840069902."
+>
+  {schemas.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
+
+  <!-- Page Header -->
+  <section class="page-header text-center" style="background-image: linear-gradient(rgba(10, 25, 47, 0.8), rgba(10, 25, 47, 0.8)), url('/images/home-locations/home-construction-kanpur-road-lucknow.webp');">
+    <div class="container">
+      <h1 class="fade-in-up">Home Construction Company in Kanpur Road, Lucknow</h1>
+      <p class="fade-in-up mt-4">Neighbourhood turnkey family homes and custom villas backed by our registered engineering office right on Kanpur Road.</p>
+    </div>
+  </section>
+
+  <!-- Service Details -->
+  <section class="service-details">
+    <div class="container">
+      <div class="grid gap-8 service-grid">
+        <div class="service-content fade-in-up">
+          <h2 class="section-title" style="text-align: left; margin-bottom: 2rem;">Your Local Kanpur Road Home Builders Based in Ashiyana</h2>
+          <p class="mb-4 snapshot">V.P. Infra Properties (OPC) Private Limited is an ISO 9001:2015 certified Home Construction Company in Kanpur Road, Lucknow, operating directly from our registered office at M 652, Sector M, Ashiyana Colony and our branch at FF 72, Khazana Complex. Registered under MSME Udyam (UDYAM UP 50 0085926), we build family homes across Hind Nagar, Transport Nagar, Eldeco Udyan, and Banthra.</p>
+          <p class="mb-4">Having your builder's main office right inside Ashiyana on Kanpur Road removes the biggest worry homeowners face: chasing an unreachable contractor after slab work begins. You can meet our engineers in person over drawings, inspect sample tiles and steel gauges at our office, and walk through ongoing nearby sites before signing anything.</p>
+          <p class="mb-4">As a trusted house construction company in Lucknow, we deliver written Bill of Quantities specifications and predictable schedules. Whether you need experienced independent house builders in Lucknow to rebuild an older family plot or complete turnkey house construction in Lucknow on a newly bought sector parcel, one local team handles every stage cleanly.</p>
+          <div class="mt-8">
+            <a href="/contact-us/" class="btn btn-primary">Book a Free Site Visit</a>
+          </div>
+        </div>
+        <div class="service-image fade-in-up" style="animation-delay: 0.2s;">
+          <img src="/images/home-locations/home-construction-kanpur-road-lucknow.webp" alt="Home Construction Company in Kanpur Road, Lucknow showing family home near Ashiyana" width="1280" height="853" loading="eager" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Types of Homes -->
+  <section class="alt-section">
+    <div class="container">
+      <h2 class="section-title">Types of Homes We Build in Kanpur Road</h2>
+      <div class="loc-intro">
+        <p class="snapshot">Colonies along Kanpur Road include established LDA and UPAVP sectors alongside newer plotted layouts extending toward Amausi and Banthra. We build four primary home formats tailored to local plot sizes. Working with experienced residential construction contractors in Lucknow ensures every slab and finishing detail passes strict quality checks.</p>
+      </div>
+      <div class="grid gap-8 build-grid">
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Independent Family Houses</h3>
+            <p class="card-text">Ground floor and G+1 Vastu compliant homes planned with airy courtyards, front car parking, and durable exterior finishes.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Old House Rebuilds</h3>
+            <p class="card-text">Careful dismantling of ageing structures in settled colonies, neighbour wall protection, and fresh seismic compliant RCC homes.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Multi Floor Duplex Homes</h3>
+            <p class="card-text">Two self contained living floors on one plot with separate electric meters, privacy doors, and spacious terrace sit outs.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Solar Ready Residences</h3>
+            <p class="card-text">Parapet spacing and roof conduits built into the structure so UPNEDA solar panels mount cleanly without drilling slabs.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Soil & Approvals Section -->
+  <section>
+    <div class="container loc-text">
+      <h2 class="section-title">Soil, Map Approvals and Site Execution in Kanpur Road</h2>
+      <p class="mb-4 snapshot">Because our engineering base sits right in Ashiyana Colony on Kanpur Road, we know local LDA and UPAVP sector rules, drainage levels, and Gangetic alluvial soil profiles across every nearby pocket. This upfront planning keeps your house construction cost in Lucknow predictable from excavation to handover.</p>
+      <p class="mb-4">Plots along Kanpur Road vary from well compacted sector plots in Ashiyana and Eldeco Udyan to older lanes near Hind Nagar and Transport Nagar where neighbouring foundations sit close. Within 48 hours of your call, our engineer checks road height, adjacent boundary walls, and soil bearing capacity before sizing M25 concrete columns and Fe 500D steel cages to seismic Zone III norms (IS 1893 and IS 13920). Three layer waterproofing protects your plinth, bathrooms, and roof terrace.</p>
+      <p class="mb-4">We assist with OBPAS and authority map sanctions while keeping material deliveries on time with minimal lane disruption. Explore our full <a href="/services/home-construction-company-in-lucknow/" class="inline-link">Lucknow home construction services</a>, plan two independent floors with our <a href="/services/duplex-construction-company-in-lucknow/" class="inline-link">duplex construction specialists</a>, or include <a href="/services/solar-installation/" class="inline-link">PM Surya Ghar rooftop solar</a> during finishing.</p>
+      <div class="nearby">
+        <p>We also build homes in neighbouring areas:</p>
+        <div class="area-links">
+          <a href="/services/home-construction-company-in-ashiyana-lucknow/">Ashiyana</a>
+          <a href="/services/home-construction-company-in-krishna-nagar-lucknow/">Krishna Nagar</a>
+          <a href="/services/home-construction-company-in-alambagh-lucknow/">Alambagh</a>
+          <a href="/services/home-construction-company-in-amausi-lucknow/">Amausi</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="alt-section">
+    <div class="container">
+      <h2 class="section-title">Frequently Asked Questions About Home Construction in Kanpur Road</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>Why Hire a Local Home Construction Company in Kanpur Road, Lucknow?</h3>
+          <p>V.P. Infra Properties has its registered office at M 652, Sector M, Ashiyana Colony, Kanpur Road and a branch at Khazana Complex. Our engineers visit your Kanpur Road site quickly, manage material deliveries efficiently, and remain available locally long after handover.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How Is House Construction Cost Estimated in Kanpur Road, Lucknow?</h3>
+          <p>We start with a free site inspection from our Ashiyana Colony office to check plot size, road height, and neighbouring foundations along Kanpur Road. Based on your floor layout and chosen material brand tier, we prepare an itemised written Bill of Quantities (BOQ) listing civil specs, brands, and payment stages.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Do You Handle UPAVP and LDA Map Sanctions Along Kanpur Road?</h3>
+          <p>Yes. Colonies along Kanpur Road fall under LDA, UPAVP, or Nagar Nigam jurisdictions depending on the sector. Our architects prepare compliant drawings and assist with smooth OBPAS or authority map approvals.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Can I Visit an Active VP Infra Site Near Ashiyana and Kanpur Road?</h3>
+          <p>Yes. You can walk into our Ashiyana Colony office to review sample Bill of Quantities agreements and visit ongoing residential sites around Kanpur Road before finalizing your builder.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Conclusion Section -->
+  <section class="conclusion-section">
+    <div class="container loc-text">
+      <h2 class="section-title">Why Choose Our Home Construction Company in Kanpur Road, Lucknow</h2>
+      <p class="mb-4">Working with a nearby, accountable Home Construction Company in Kanpur Road, Lucknow gives your family clear written specifications, faster site decisions, and lasting support right from Ashiyana Colony. V.P. Infra Properties pairs ISO 9001:2015 construction quality with a written BOQ, a 10 year structural warranty, and a 3 year waterproofing guarantee. Call +91 8840069902 or visit our Ashiyana office today to plan your Kanpur Road home.</p>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Plan Your Kanpur Road Home With VP Infra</h2>
+      <p>Visit our Ashiyana Colony office or share your Kanpur Road plot details. Our engineer will inspect your site and prepare an itemised BOQ estimate.</p>
+      <a href="/contact-us/" class="btn btn-primary">Get a Quote</a>
+      <p class="phone">Call or WhatsApp 8840069902</p>
+    </div>
+  </section>
+
+  <!-- Other Areas -->
+  <section>
+    <div class="container text-center">
+      <h2 class="section-title" style="font-size: 1.8rem;">Other Areas We Serve in Lucknow</h2>
+      <div class="area-links">
+        <a href="/services/home-construction-company-in-gomti-nagar-lucknow/">Gomti Nagar</a>
+        <a href="/services/home-construction-company-in-gomti-nagar-extension-lucknow/">Gomti Nagar Extension</a>
+        <a href="/services/home-construction-company-in-hazratganj-lucknow/">Hazratganj</a>
+        <a href="/services/home-construction-company-in-aliganj-lucknow/">Aliganj</a>
+        <a href="/services/home-construction-company-in-indira-nagar-lucknow/">Indira Nagar</a>
+        <a href="/services/home-construction-company-in-mahanagar-lucknow/">Mahanagar</a>
+        <a href="/services/home-construction-company-in-jankipuram-lucknow/">Jankipuram</a>
+        <a href="/services/home-construction-company-in-ashiyana-lucknow/">Ashiyana</a>
+        <a href="/services/home-construction-company-in-alambagh-lucknow/">Alambagh</a>
+        <a href="/services/home-construction-company-in-rajajipuram-lucknow/">Rajajipuram</a>
+        <a href="/services/home-construction-company-in-chinhat-lucknow/">Chinhat</a>
+        <a href="/services/home-construction-company-in-faizabad-road-lucknow/">Faizabad Road</a>
+        <a href="/services/home-construction-company-in-sultanpur-road-lucknow/">Sultanpur Road</a>
+        <a href="/services/home-construction-company-in-shaheed-path-lucknow/">Shaheed Path</a>
+        <a href="/services/home-construction-company-in-vrindavan-yojana-lucknow/">Vrindavan Yojana</a>
+        <a href="/services/home-construction-company-in-sushant-golf-city-lucknow/">Sushant Golf City</a>
+        <a href="/services/home-construction-company-in-krishna-nagar-lucknow/">Krishna Nagar</a>
+        <a href="/services/home-construction-company-in-amausi-lucknow/">Amausi</a>
+        <a href="/services/home-construction-company-in-sitapur-road-lucknow/">Sitapur Road</a>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .page-header {
+    background-size: cover;
+    background-position: center;
+    color: var(--text-light);
+    padding: 8rem 0 6rem;
+  }
+  .page-header h1 {
+    color: var(--text-light);
+    font-size: 3.5rem;
+  }
+  .service-grid {
+    grid-template-columns: 3fr 2fr;
+    align-items: center;
+  }
+  @media (max-width: 992px) {
+    .service-grid { grid-template-columns: 1fr; }
+    .page-header h1 { font-size: 2.4rem; }
+  }
+  .service-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: var(--shadow-lg);
+  }
+  .service-content p,
+  .loc-text p,
+  .loc-body,
+  .snapshot,
+  .card-text,
+  .faq-item p,
+  .conclusion-section p {
+    text-align: justify;
+    overflow-wrap: break-word;
+  }
+  .snapshot {
+    border-left: 4px solid var(--primary);
+    padding-left: 1rem;
+    color: var(--secondary);
+    font-weight: 500;
+  }
+  .inline-link {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .alt-section {
+    background: var(--bg-gray);
+  }
+  .loc-intro {
+    max-width: 880px;
+    margin: 0 auto 2.5rem;
+    color: var(--text-gray);
+  }
+  .loc-body {
+    max-width: 900px;
+    margin: 1.5rem auto 0;
+    color: var(--text-gray);
+  }
+  .loc-text {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .build-grid {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  }
+  .build-grid .card-content {
+    padding: 1.75rem;
+  }
+  .build-grid .card-title {
+    border-top: 3px solid var(--primary);
+    padding-top: 1rem;
+  }
+  .build-grid .card-text {
+    margin-bottom: 0;
+  }
+  .faq-list {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    gap: 1.25rem;
+  }
+  .faq-item {
+    background: var(--bg-main);
+    border-radius: 8px;
+    box-shadow: var(--shadow-sm);
+    padding: 1.5rem 1.75rem;
+    border-left: 4px solid var(--primary);
+  }
+  .faq-item h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.6rem;
+  }
+  .faq-item p {
+    color: var(--text-gray);
+  }
+  .cta-banner {
+    background: var(--secondary);
+    color: var(--text-light);
+    text-align: center;
+    padding: 4rem 0;
+  }
+  .cta-banner h2 {
+    color: var(--text-light);
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+  }
+  .cta-banner p {
+    color: #cbd5e1;
+    max-width: 700px;
+    margin: 0 auto 1.75rem;
+  }
+  .cta-banner .phone {
+    margin-top: 1.25rem;
+    color: var(--accent);
+    font-weight: 600;
+  }
+  .area-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    justify-content: center;
+    margin-top: 1.5rem;
+  }
+  .area-links a {
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--bg-gray);
+    background: var(--bg-main);
+    border-radius: 999px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--secondary);
+    box-shadow: var(--shadow-sm);
+  }
+  .area-links a:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+  }
+  .nearby {
+    margin-top: 2rem;
+    text-align: center;
+    color: var(--text-gray);
+  }
+  .nearby p {
+    text-align: center;
+  }
+  .nearby .area-links {
+    margin-top: 0.75rem;
+  }
+
+  @media (max-width: 768px) {
+    .page-header { padding: 4.5rem 0 3.5rem; }
+    .page-header h1 { font-size: 1.95rem; line-height: 1.25; }
+    .cta-banner { padding: 3rem 0; }
+    .cta-banner h2 { font-size: 1.65rem; }
+  }
+  @media (max-width: 640px) {
+    .page-header h1 { font-size: 1.65rem; }
+    .build-grid { grid-template-columns: 1fr; }
+    .faq-item { padding: 1.25rem; }
+    .faq-item h3 { font-size: 1.05rem; }
+    .area-links { gap: 0.5rem; }
+    .area-links a { padding: 0.48rem 0.9rem; font-size: 0.85rem; }
+  }
+  @media (max-width: 480px) {
+    .service-content .btn,
+    .cta-banner .btn {
+      width: 100%;
+    }
+  }
+</style>

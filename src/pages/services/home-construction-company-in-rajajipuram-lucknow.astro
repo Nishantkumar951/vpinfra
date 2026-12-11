@@ -1,0 +1,423 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const schemas = [
+  {
+    "@context": "https://schema.org",
+    "@type": "ConstructionBusiness",
+    "name": "V.P. Infra Properties (OPC) Private Limited",
+    "url": "https://vpinfra.co.in/",
+    "logo": "https://vpinfra.co.in/images/logo.jpg",
+    "telephone": "+91 8840069902",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "M 652, Sector M, Ashiyana Colony, Kanpur Road",
+      "addressLocality": "Lucknow",
+      "postalCode": "226012",
+      "addressRegion": "UP",
+      "addressCountry": "IN"
+    },
+    "areaServed": {
+      "@type": "Place",
+      "name": "Rajajipuram, Lucknow, Uttar Pradesh"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Home Construction",
+    "name": "Home Construction Company in Rajajipuram, Lucknow",
+    "url": "https://vpinfra.co.in/services/home-construction-company-in-rajajipuram-lucknow/",
+    "areaServed": {
+      "@type": "Place",
+      "name": "Rajajipuram, Lucknow, Uttar Pradesh"
+    },
+    "provider": {
+      "@type": "ConstructionBusiness",
+      "name": "V.P. Infra Properties (OPC) Private Limited",
+      "url": "https://vpinfra.co.in/"
+    },
+    "description": "Trusted Home Construction Company in Rajajipuram, Lucknow. VP Infra builds ISO 9001:2015 turnkey houses on compact plots with clear BOQ scope. Call 8840069902."
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How Is House Construction Cost Estimated in Rajajipuram, Lucknow?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "House construction cost on a compact Rajajipuram plot depends on soil bearing depth, dismantling of any existing structure, built up floor area, and selected material brand tiers. After a free site visit, VP Infra shares an itemised written Bill of Quantities covering all material specifications, exclusions, and milestone stages."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do You Design Bright, Airy Homes on Compact UPAVP Plots in Rajajipuram?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Compact UPAVP blocks in Rajajipuram such as Sectors C, D, E, F, 11, and 12 often share walls on three sides. Our architects place central OTS light ducts, stacked staircase shafts, and cross ventilation louvers so every room stays bright without wasting carpet area."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can You Handle UPAVP Map Approvals and Old Awas Vikas House Rebuilds?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. We prepare compliant building drawings aligned with UPAVP rules and safely replace ageing load bearing Awas Vikas structures with seismic resistant M25 RCC frames while shielding adjoining neighbour walls."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How Do You Prevent Dampness Between Shared Walls in Rajajipuram?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "When building between two existing houses, moisture easily travels through boundary mortar joints. We apply waterproof exterior plaster coats, seal side expansion gaps with flexible sealant, and install plinth damp proofing so interior bedroom paint stays dry."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://vpinfra.co.in/" },
+      { "@type": "ListItem", "position": 2, "name": "Home Construction Company in Lucknow", "item": "https://vpinfra.co.in/services/home-construction-company-in-lucknow/" },
+      { "@type": "ListItem", "position": 3, "name": "Home Construction Company in Rajajipuram, Lucknow", "item": "https://vpinfra.co.in/services/home-construction-company-in-rajajipuram-lucknow/" }
+    ]
+  }
+];
+---
+
+<Layout
+  titleOverride="Home Construction Company in Rajajipuram, Lucknow | VP Infra"
+  description="Trusted Home Construction Company in Rajajipuram, Lucknow. VP Infra builds ISO 9001:2015 turnkey houses on compact plots with clear BOQ scope. Call 8840069902."
+>
+  {schemas.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
+
+  <!-- Page Header -->
+  <section class="page-header text-center" style="background-image: linear-gradient(rgba(10, 25, 47, 0.8), rgba(10, 25, 47, 0.8)), url('/images/home-locations/home-construction-rajajipuram-lucknow.webp');">
+    <div class="container">
+      <h1 class="fade-in-up">Home Construction Company in Rajajipuram, Lucknow</h1>
+      <p class="fade-in-up mt-4">Space smart turnkey houses, G+1 extensions, and safe Awas Vikas rebuilds across compact Rajajipuram blocks.</p>
+    </div>
+  </section>
+
+  <!-- Service Details -->
+  <section class="service-details">
+    <div class="container">
+      <div class="grid gap-8 service-grid">
+        <div class="service-content fade-in-up">
+          <h2 class="section-title" style="text-align: left; margin-bottom: 2rem;">Smart Turnkey Houses Designed for Compact UPAVP Plots</h2>
+          <p class="mb-4 snapshot">V.P. Infra Properties (OPC) Private Limited is an ISO 9001:2015 certified Home Construction Company in Rajajipuram, Lucknow, registered under MSME UDYAM UP 50 0085926. Across UPAVP compact blocks in Sectors C, D, E, F, 11, and 12 as well as lanes near Talkatora and Mini Stadium, we build space efficient family homes and safe structural rebuilds with transparent written BOQ scope.</p>
+          <p class="mb-4">Rajajipuram is a densely settled UPAVP township where plots commonly measure 600 to 1,250 sq ft and sit bounded on three sides by neighbour houses. Designing on a compact footprint leaves zero room for wasted corridors, dark bedrooms, or oversized columns blocking furniture. As a seasoned house construction company in Lucknow, we plan every inch for daylight, airflow, and storage.</p>
+          <p class="mb-4">Families comparing residential construction contractors in Lucknow often struggle with hidden cost add ons on small plots. Our engineers lock exact material brands, tile allowances, and stage wise payment schedules on paper before dismantling or excavation begins.</p>
+          <div class="mt-8">
+            <a href="/contact-us/" class="btn btn-primary">Book a Free Site Visit</a>
+          </div>
+        </div>
+        <div class="service-image fade-in-up" style="animation-delay: 0.2s;">
+          <img src="/images/home-locations/home-construction-rajajipuram-lucknow.webp" alt="Home Construction Company in Rajajipuram, Lucknow building a compact G+1 house" width="1280" height="853" loading="eager" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Types of Homes Section -->
+  <section class="alt-section">
+    <div class="container">
+      <h2 class="section-title">Types of Homes We Build in Rajajipuram</h2>
+      <div class="loc-intro">
+        <p class="snapshot">As experienced independent house builders in Lucknow, we tailor Rajajipuram residences for compact UPAVP block dimensions, vertical living across G+1 or G+2 floors, and dry shared walls.</p>
+      </div>
+      <div class="grid gap-8 build-grid">
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Compact UPAVP Plot Homes</h3>
+            <p class="card-text">Clever 600 to 1,000 sq ft floor plans using OTS ventilation shafts, built in wardrobe niches, and neat two wheeler or small car parking at street level.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Awas Vikas Old House Rebuilds</h3>
+            <p class="card-text">Controlled dismantling of old single storey brick quarters in Sector E, F, and Sector 11, replaced by earthquake resistant M25 RCC frames.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Multi Generation G+1 and G+2 Houses</h3>
+            <p class="card-text">Two or three self contained residential floors stacked cleanly with external staircases, separate utility meters, and sound insulated floor slabs.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Solar Ready Turnkey Finishing</h3>
+            <p class="card-text">Turnkey interiors featuring bright light colour palettes, heat insulated terrace coatings, and roof conduits ready for PM Surya Ghar solar panels.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Soil & Approvals Section -->
+  <section class="soil-section">
+    <div class="container loc-text">
+      <h2 class="section-title">Soil, Map Approvals and Site Execution in Rajajipuram</h2>
+      <p class="mb-4 snapshot">Rajajipuram rests on settled alluvial soil with bearing capacities of 8 to 11 tonnes per sq m, where older UPAVP blocks require careful side wall waterproofing and compact lane delivery planning. This upfront planning keeps your house construction cost in Lucknow predictable from excavation to handover.</p>
+      <p class="mb-4">When building between two occupied houses in Sector 11, Sector 12, or lanes near Talkatora Road, our engineers protect adjacent foundations with step by step trench excavation and waterproof side mortar joints before raising walls. Three layer damp proofing at plinth, bathroom, and roof slabs ensures interior wall putty stays dry year after year. With turnkey house construction in Lucknow managed under one contract, you get full material transparency from start to handover.</p>
+      <p class="mb-4">Our team manages UPAVP and OBPAS drawing checks for compact plots so setback and height controls remain compliant for future bank loans. Explore our citywide construction standards on our <a href="/services/home-construction-company-in-lucknow/" class="inline-link">Home Construction Company in Lucknow</a> page, check multi unit layouts via our <a href="/services/duplex-construction-company-in-lucknow/" class="inline-link">duplex construction service</a>, or add clean rooftop electricity with our <a href="/services/solar-installation/" class="inline-link">UPNEDA solar installation</a> team.</p>
+      <div class="nearby">
+        <p>Explore nearby home construction areas we serve:</p>
+        <div class="area-links">
+          <a href="/services/home-construction-company-in-alambagh-lucknow/">Home Construction in Alambagh</a>
+          <a href="/services/home-construction-company-in-hazratganj-lucknow/">Home Construction in Hazratganj</a>
+          <a href="/services/home-construction-company-in-kanpur-road-lucknow/">Home Construction in Kanpur Road</a>
+          <a href="/services/home-construction-company-in-sitapur-road-lucknow/">Home Construction in Sitapur Road</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="alt-section">
+    <div class="container">
+      <h2 class="section-title">Frequently Asked Questions About Home Construction in Rajajipuram</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>How Is House Construction Cost Estimated in Rajajipuram, Lucknow?</h3>
+          <p>House construction cost on a compact Rajajipuram plot depends on soil bearing depth, dismantling of any existing structure, built up floor area, and selected material brand tiers. After a free site visit, VP Infra shares an itemised written Bill of Quantities covering all material specifications, exclusions, and milestone stages.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Do You Design Bright, Airy Homes on Compact UPAVP Plots in Rajajipuram?</h3>
+          <p>Yes. Compact UPAVP blocks in Rajajipuram such as Sectors C, D, E, F, 11, and 12 often share walls on three sides. Our architects place central OTS light ducts, stacked staircase shafts, and cross ventilation louvers so every room stays bright without wasting carpet area.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Can You Handle UPAVP Map Approvals and Old Awas Vikas House Rebuilds?</h3>
+          <p>Yes. We prepare compliant building drawings aligned with UPAVP rules and safely replace ageing load bearing Awas Vikas structures with seismic resistant M25 RCC frames while shielding adjoining neighbour walls.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How Do You Prevent Dampness Between Shared Walls in Rajajipuram?</h3>
+          <p>When building between two existing houses, moisture easily travels through boundary mortar joints. We apply waterproof exterior plaster coats, seal side expansion gaps with flexible sealant, and install plinth damp proofing so interior bedroom paint stays dry.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Conclusion Section -->
+  <section class="conclusion-section">
+    <div class="container loc-text">
+      <h2 class="section-title">Why Choose Our Home Construction Company in Rajajipuram, Lucknow</h2>
+      <p class="mb-4">Building on a compact Rajajipuram plot takes thoughtful space planning, clean lane logistics, and strict damp protection along shared boundaries. As a dependable Home Construction Company in Rajajipuram, Lucknow, V.P. Infra Properties (OPC) Private Limited delivers ISO 9001:2015 supervision, signed Bill of Quantities scope, and a 10 year structural guarantee. Book your free plot visit today and receive a practical floor and BOQ plan.</p>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Plan Your Rajajipuram Home With VP Infra</h2>
+      <p>Tell us your block and plot dimensions in Rajajipuram. Our civil engineer will inspect your site and send a written BOQ estimate.</p>
+      <a href="/contact-us/" class="btn btn-primary">Get a Quote</a>
+      <p class="phone">Call or WhatsApp 8840069902</p>
+    </div>
+  </section>
+
+  <!-- Other Areas -->
+  <section>
+    <div class="container text-center">
+      <h2 class="section-title" style="font-size:1.8rem">Other Areas We Serve in Lucknow</h2>
+      <div class="area-links">
+        <a href="/services/home-construction-company-in-gomti-nagar-lucknow/">Gomti Nagar</a>
+        <a href="/services/home-construction-company-in-gomti-nagar-extension-lucknow/">Gomti Nagar Extension</a>
+        <a href="/services/home-construction-company-in-hazratganj-lucknow/">Hazratganj</a>
+        <a href="/services/home-construction-company-in-aliganj-lucknow/">Aliganj</a>
+        <a href="/services/home-construction-company-in-indira-nagar-lucknow/">Indira Nagar</a>
+        <a href="/services/home-construction-company-in-mahanagar-lucknow/">Mahanagar</a>
+        <a href="/services/home-construction-company-in-jankipuram-lucknow/">Jankipuram</a>
+        <a href="/services/home-construction-company-in-ashiyana-lucknow/">Ashiyana</a>
+        <a href="/services/home-construction-company-in-alambagh-lucknow/">Alambagh</a>
+        <a href="/services/home-construction-company-in-chinhat-lucknow/">Chinhat</a>
+        <a href="/services/home-construction-company-in-faizabad-road-lucknow/">Faizabad Road</a>
+        <a href="/services/home-construction-company-in-sultanpur-road-lucknow/">Sultanpur Road</a>
+        <a href="/services/home-construction-company-in-shaheed-path-lucknow/">Shaheed Path</a>
+        <a href="/services/home-construction-company-in-kanpur-road-lucknow/">Kanpur Road</a>
+        <a href="/services/home-construction-company-in-vrindavan-yojana-lucknow/">Vrindavan Yojana</a>
+        <a href="/services/home-construction-company-in-sushant-golf-city-lucknow/">Sushant Golf City</a>
+        <a href="/services/home-construction-company-in-krishna-nagar-lucknow/">Krishna Nagar</a>
+        <a href="/services/home-construction-company-in-amausi-lucknow/">Amausi</a>
+        <a href="/services/home-construction-company-in-sitapur-road-lucknow/">Sitapur Road</a>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .page-header {
+    background-size: cover;
+    background-position: center;
+    color: var(--text-light);
+    padding: 8rem 0 6rem;
+  }
+  .page-header h1 {
+    color: var(--text-light);
+    font-size: 3.5rem;
+  }
+  .service-grid {
+    grid-template-columns: 3fr 2fr;
+    align-items: center;
+  }
+  @media (max-width: 992px) {
+    .service-grid { grid-template-columns: 1fr; }
+    .page-header h1 { font-size: 2.4rem; }
+  }
+  .service-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: var(--shadow-lg);
+  }
+  .service-content p,
+  .loc-text p,
+  .loc-body,
+  .snapshot,
+  .card-text,
+  .faq-item p,
+  .conclusion-section p {
+    text-align: justify;
+    overflow-wrap: break-word;
+  }
+  .snapshot {
+    border-left: 4px solid var(--primary);
+    padding-left: 1rem;
+    color: var(--secondary);
+    font-weight: 500;
+  }
+  .inline-link {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .alt-section {
+    background: var(--bg-gray);
+  }
+  .loc-intro {
+    max-width: 880px;
+    margin: 0 auto 2.5rem;
+    color: var(--text-gray);
+  }
+  .loc-body {
+    max-width: 900px;
+    margin: 1.5rem auto 0;
+    color: var(--text-gray);
+  }
+  .loc-text {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .build-grid {
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  }
+  .build-grid .card-content {
+    padding: 1.75rem;
+  }
+  .build-grid .card-title {
+    border-top: 3px solid var(--primary);
+    padding-top: 1rem;
+  }
+  .build-grid .card-text {
+    margin-bottom: 0;
+  }
+  .faq-list {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    gap: 1.25rem;
+  }
+  .faq-item {
+    background: var(--bg-main);
+    border-radius: 8px;
+    box-shadow: var(--shadow-sm);
+    padding: 1.5rem 1.75rem;
+    border-left: 4px solid var(--primary);
+  }
+  .faq-item h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.6rem;
+  }
+  .faq-item p {
+    color: var(--text-gray);
+  }
+  .cta-banner {
+    background: var(--secondary);
+    color: var(--text-light);
+    text-align: center;
+    padding: 4rem 0;
+  }
+  .cta-banner h2 {
+    color: var(--text-light);
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+  }
+  .cta-banner p {
+    color: #cbd5e1;
+    max-width: 700px;
+    margin: 0 auto 1.75rem;
+  }
+  .cta-banner .phone {
+    margin-top: 1.25rem;
+    color: var(--accent);
+    font-weight: 600;
+  }
+  .area-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    justify-content: center;
+    margin-top: 1.5rem;
+  }
+  .area-links a {
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--bg-gray);
+    background: var(--bg-main);
+    border-radius: 999px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--secondary);
+    box-shadow: var(--shadow-sm);
+  }
+  .area-links a:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+  }
+  .nearby {
+    margin-top: 2rem;
+    text-align: center;
+    color: var(--text-gray);
+  }
+  .nearby p {
+    text-align: center;
+  }
+  .nearby .area-links {
+    margin-top: 0.75rem;
+  }
+
+  @media (max-width: 768px) {
+    .page-header { padding: 4.5rem 0 3.5rem; }
+    .page-header h1 { font-size: 1.95rem; line-height: 1.25; }
+    .cta-banner { padding: 3rem 0; }
+    .cta-banner h2 { font-size: 1.65rem; }
+  }
+  @media (max-width: 640px) {
+    .page-header h1 { font-size: 1.65rem; }
+    .build-grid { grid-template-columns: 1fr; }
+    .faq-item { padding: 1.25rem; }
+    .faq-item h3 { font-size: 1.05rem; }
+    .area-links { gap: 0.5rem; }
+    .area-links a { padding: 0.48rem 0.9rem; font-size: 0.85rem; }
+  }
+  @media (max-width: 480px) {
+    .service-content .btn,
+    .cta-banner .btn {
+      width: 100%;
+    }
+  }
+</style>

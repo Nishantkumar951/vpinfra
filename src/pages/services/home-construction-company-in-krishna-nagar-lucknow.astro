@@ -1,0 +1,417 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const schemas = [
+  {
+    "@context": "https://schema.org",
+    "@type": "ConstructionBusiness",
+    "name": "V.P. Infra Properties (OPC) Private Limited",
+    "url": "https://vpinfra.co.in/",
+    "logo": "https://vpinfra.co.in/images/logo.jpg",
+    "telephone": "+91 8840069902",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "M 652, Sector M, Ashiyana Colony, Kanpur Road",
+      "addressLocality": "Lucknow",
+      "postalCode": "226012",
+      "addressRegion": "UP",
+      "addressCountry": "IN"
+    },
+    "areaServed": {
+      "@type": "Place",
+      "name": "Krishna Nagar, Lucknow, Uttar Pradesh"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "serviceType": "Home Construction",
+    "name": "Home Construction Company in Krishna Nagar, Lucknow",
+    "url": "https://vpinfra.co.in/services/home-construction-company-in-krishna-nagar-lucknow/",
+    "areaServed": {
+      "@type": "Place",
+      "name": "Krishna Nagar, Lucknow, Uttar Pradesh"
+    },
+    "provider": {
+      "@type": "ConstructionBusiness",
+      "name": "V.P. Infra Properties (OPC) Private Limited",
+      "url": "https://vpinfra.co.in/"
+    },
+    "description": "Local Home Construction Company in Krishna Nagar, Lucknow. VP Infra builds ISO 9001:2015 turnkey homes and duplexes with a clear written BOQ. Call 8840069902."
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How Is House Construction Cost Estimated in Krishna Nagar, Lucknow?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "House construction cost in Krishna Nagar is estimated after a free plot inspection and written BOQ review. Our engineers check soil test depth, existing structure demolition or neighbour wall shoring needs, floor layout, and your chosen material brand tiers so every item from foundation to finishing is specified transparently before construction begins."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can VP Infra Demolish an Old House in Krishna Nagar and Build a New One?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Many lanes near Krishna Nagar Metro Station and Sindhu Nagar have 30 to 40 year old load bearing houses. Our team handles safe manual dismantling, protects shared neighbour boundary walls, clears debris, and builds a fresh Seismic Zone III RCC frame house on the cleared plot."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do You Design Ground Plus Rental Floors Near Krishna Nagar Metro Station?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Because Krishna Nagar sits directly on the Lucknow Metro Red Line near Alambagh and Phoenix United Mall, upper floor 1 BHK and 2 BHK units stay in steady demand. We plan front exterior stairs, separate electric meters, and independent water tanks so your family enjoys privacy downstairs while earning steady rent."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How Do You Manage Material Delivery in Narrow Lanes of Krishna Nagar?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Interior lanes off Kanpur Road often cannot take heavy 12 wheeler trucks. From our Ashiyana Colony hub just ten minutes away, we schedule smaller tractor trolleys and mini trucks during quiet morning hours so neighbours face zero traffic blockage."
+        }
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://vpinfra.co.in/" },
+      { "@type": "ListItem", "position": 2, "name": "Home Construction Company in Lucknow", "item": "https://vpinfra.co.in/services/home-construction-company-in-lucknow/" },
+      { "@type": "ListItem", "position": 3, "name": "Home Construction Company in Krishna Nagar, Lucknow", "item": "https://vpinfra.co.in/services/home-construction-company-in-krishna-nagar-lucknow/" }
+    ]
+  }
+];
+---
+
+<Layout
+  titleOverride="Home Construction Company in Krishna Nagar, Lucknow | VP Infra"
+  description="Local Home Construction Company in Krishna Nagar, Lucknow. VP Infra builds ISO 9001:2015 turnkey homes and duplexes with a clear written BOQ. Call 8840069902."
+>
+  {schemas.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
+
+  <!-- Page Header -->
+  <section class="page-header text-center" style="background-image: linear-gradient(rgba(10, 25, 47, 0.8), rgba(10, 25, 47, 0.8)), url('/images/home-locations/home-construction-krishna-nagar-lucknow.webp');">
+    <div class="container">
+      <h1 class="fade-in-up">Home Construction Company in Krishna Nagar, Lucknow</h1>
+      <p class="fade-in-up mt-4">Turnkey family houses, old home rebuilds, and metro side rental floor homes built with a clear written BOQ.</p>
+    </div>
+  </section>
+
+  <!-- Service Details -->
+  <section class="service-details">
+    <div class="container">
+      <div class="grid gap-8 service-grid">
+        <div class="service-content fade-in-up">
+          <h2 class="section-title" style="text-align: left; margin-bottom: 2rem;">Practical Family Houses and Rental Floors in Krishna Nagar</h2>
+          <p class="mb-4 snapshot">V.P. Infra Properties (OPC) Private Limited is an ISO 9001:2015 certified Home Construction Company in Krishna Nagar, Lucknow, located just ten minutes away in Ashiyana Colony. We build independent houses, duplexes, and rental floor homes across Krishna Nagar, Sindhu Nagar, and Vijay Nagar with fixed Bill of Quantities pricing.</p>
+          <p class="mb-4">Krishna Nagar is a well settled residential pocket along Kanpur Road, valued for walking access to Krishna Nagar Metro Station, Phoenix United Mall, schools, and local markets. Most projects here involve either rebuilding an ageing brick house or constructing a compact G+1 or G+2 home between existing neighbour walls. As a trusted house construction company in Lucknow, we inspect adjacent foundations, underground sewer lines, and lane width before drafting your structural plan.</p>
+          <p class="mb-4">Homeowners here often look for independent house builders in Lucknow who can balance family living space with one or two upper rental units without crowding parking. With our team acting as your dedicated residential construction contractors in Lucknow, you get proper cross ventilation via OTS shafts, zero dampness in shared wall zones, and punctual stage delivery.</p>
+          <div class="mt-8">
+            <a href="/contact-us/" class="btn btn-primary">Book a Free Site Visit</a>
+          </div>
+        </div>
+        <div class="service-image fade-in-up" style="animation-delay: 0.2s;">
+          <img src="/images/home-locations/home-construction-krishna-nagar-lucknow.webp" alt="Home Construction Company in Krishna Nagar, Lucknow completing a modern G+1 residential house" width="1280" height="853" loading="eager" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Types of Homes Section -->
+  <section class="alt-section">
+    <div class="container">
+      <h2 class="section-title">Types of Homes We Build in Krishna Nagar</h2>
+      <div class="grid gap-8 build-grid">
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Old House Rebuilds</h3>
+            <p class="card-text">Safe dismantling of ageing structures with neighbour wall shoring, followed by a fresh earthquake resistant RCC frame home.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Family Plus Metro Rental Homes</h3>
+            <p class="card-text">Owner occupied ground floor with independent first and second floor rental units, separate meters, and neat bike or car parking.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Compact Urban Duplexes</h3>
+            <p class="card-text">Bright 800 to 1,500 sq ft infill houses designed with central light shafts so middle rooms never feel dark or damp.</p>
+          </div>
+        </div>
+        <div class="card fade-in-up">
+          <div class="card-content">
+            <h3 class="card-title">Stilt Plus Upper Floors</h3>
+            <p class="card-text">Covered ground parking under living floors for families with two cars on tighter interior residential streets.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Soil & Approvals Section -->
+  <section class="soil-section">
+    <div class="container loc-text">
+      <h2 class="section-title">Soil, Map Approvals and Site Execution in Krishna Nagar</h2>
+      <p class="mb-4 snapshot">Settled Kanpur Road colonies sit on consolidated alluvial soil, yet older plots often hide filled soak pits, old brick footings, or shallow municipal lines beneath the surface. Careful excavation and proper compaction prevent floor sinking after handover. This upfront planning keeps your house construction cost in Lucknow predictable from excavation to handover.</p>
+      <p class="mb-4">For plots up to 100 sq m, map sanction moves quickly through LDA OBPAS Fastpass, while larger residential plots use licensed architect certification. Because Krishna Nagar homes typically touch neighbour boundaries on two or three sides, our site crew uses vertical waterproof plaster and chemical damp proof courses along side walls before masonry closes gaps. We also coordinate morning tractor deliveries so narrow colony lanes stay clear for school buses and commuters. With turnkey house construction in Lucknow managed under one contract, you get full material transparency from start to handover.</p>
+      <p class="mb-4">Explore citywide specifications on our <a href="/services/home-construction-company-in-lucknow/" class="inline-link">home construction company in Lucknow</a> page, plan separate family and rental floors with our <a href="/services/duplex-construction-company-in-lucknow/" class="inline-link">duplex construction service</a>, or pair your roof with <a href="/services/solar-installation/" class="inline-link">solar panel installation under PM Surya Ghar</a>. You can also read our <a href="/blog/home-construction-company-in-lucknow/" class="inline-link">home construction checklist for Lucknow plots</a> before finalising your builder.</p>
+
+      <div class="nearby">
+        <p>We also build across neighbouring Kanpur Road colonies:</p>
+        <div class="area-links">
+          <a href="/services/home-construction-company-in-alambagh-lucknow/">Home Construction in Alambagh</a>
+          <a href="/services/home-construction-company-in-ashiyana-lucknow/">Home Construction in Ashiyana</a>
+          <a href="/services/home-construction-company-in-kanpur-road-lucknow/">Home Construction in Kanpur Road</a>
+          <a href="/services/home-construction-company-in-amausi-lucknow/">Home Construction in Amausi</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="alt-section">
+    <div class="container">
+      <h2 class="section-title">Frequently Asked Questions About Home Construction in Krishna Nagar</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <h3>How Is House Construction Cost Estimated in Krishna Nagar, Lucknow?</h3>
+          <p>House construction cost in Krishna Nagar is estimated after a free plot inspection and written BOQ review. Our engineers check soil test depth, existing structure demolition or neighbour wall shoring needs, floor layout, and your chosen material brand tiers so every item from foundation to finishing is specified transparently before construction begins.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Can VP Infra Demolish an Old House in Krishna Nagar and Build a New One?</h3>
+          <p>Yes. Many lanes near Krishna Nagar Metro Station and Sindhu Nagar have 30 to 40 year old load bearing houses. Our team handles safe manual dismantling, protects shared neighbour boundary walls, clears debris, and builds a fresh Seismic Zone III RCC frame house on the cleared plot.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Do You Design Ground Plus Rental Floors Near Krishna Nagar Metro Station?</h3>
+          <p>Yes. Because Krishna Nagar sits directly on the Lucknow Metro Red Line near Alambagh and Phoenix United Mall, upper floor 1 BHK and 2 BHK units stay in steady demand. We plan front exterior stairs, separate electric meters, and independent water tanks so your family enjoys privacy downstairs while earning steady rent.</p>
+        </div>
+        <div class="faq-item">
+          <h3>How Do You Manage Material Delivery in Narrow Lanes of Krishna Nagar?</h3>
+          <p>Interior lanes off Kanpur Road often cannot take heavy 12 wheeler trucks. From our Ashiyana Colony hub just ten minutes away, we schedule smaller tractor trolleys and mini trucks during quiet morning hours so neighbours face zero traffic blockage.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Conclusion Section -->
+  <section class="conclusion-section">
+    <div class="container loc-text">
+      <h2 class="section-title">Why Choose Our Home Construction Company in Krishna Nagar, Lucknow</h2>
+      <p class="mb-4">Working with a local Home Construction Company in Krishna Nagar, Lucknow gives you faster supervision, respectful neighbour handling, and a cleaner build from day one. V.P. Infra Properties (OPC) Private Limited brings ISO 9001:2015 discipline, MSME registration (UDYAM UP 50 0085926), and honest Bill of Quantities pricing right around the corner from our Ashiyana Colony office. Call +91 8840069902 to book a free plot inspection and written estimate.</p>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Plan Your Krishna Nagar Home With VP Infra</h2>
+      <p>Tell us whether you are building on an empty plot or replacing an old house. We will inspect your site and send a written BOQ quote.</p>
+      <a href="/contact-us/" class="btn btn-primary">Get a Quote</a>
+      <p class="phone">Call or WhatsApp 8840069902</p>
+    </div>
+  </section>
+
+  <!-- Other Areas -->
+  <section>
+    <div class="container text-center">
+      <h2 class="section-title" style="font-size: 1.8rem;">Other Areas We Serve in Lucknow</h2>
+      <div class="area-links">
+        <a href="/services/home-construction-company-in-gomti-nagar-lucknow/">Gomti Nagar</a>
+        <a href="/services/home-construction-company-in-gomti-nagar-extension-lucknow/">Gomti Nagar Extension</a>
+        <a href="/services/home-construction-company-in-hazratganj-lucknow/">Hazratganj</a>
+        <a href="/services/home-construction-company-in-aliganj-lucknow/">Aliganj</a>
+        <a href="/services/home-construction-company-in-indira-nagar-lucknow/">Indira Nagar</a>
+        <a href="/services/home-construction-company-in-mahanagar-lucknow/">Mahanagar</a>
+        <a href="/services/home-construction-company-in-jankipuram-lucknow/">Jankipuram</a>
+        <a href="/services/home-construction-company-in-ashiyana-lucknow/">Ashiyana</a>
+        <a href="/services/home-construction-company-in-alambagh-lucknow/">Alambagh</a>
+        <a href="/services/home-construction-company-in-rajajipuram-lucknow/">Rajajipuram</a>
+        <a href="/services/home-construction-company-in-chinhat-lucknow/">Chinhat</a>
+        <a href="/services/home-construction-company-in-faizabad-road-lucknow/">Faizabad Road</a>
+        <a href="/services/home-construction-company-in-sultanpur-road-lucknow/">Sultanpur Road</a>
+        <a href="/services/home-construction-company-in-shaheed-path-lucknow/">Shaheed Path</a>
+        <a href="/services/home-construction-company-in-kanpur-road-lucknow/">Kanpur Road</a>
+        <a href="/services/home-construction-company-in-vrindavan-yojana-lucknow/">Vrindavan Yojana</a>
+        <a href="/services/home-construction-company-in-sushant-golf-city-lucknow/">Sushant Golf City</a>
+        <a href="/services/home-construction-company-in-amausi-lucknow/">Amausi</a>
+        <a href="/services/home-construction-company-in-sitapur-road-lucknow/">Sitapur Road</a>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .page-header {
+    background-size: cover;
+    background-position: center;
+    color: var(--text-light);
+    padding: 8rem 0 6rem;
+  }
+  .page-header h1 {
+    color: var(--text-light);
+    font-size: 3.5rem;
+  }
+  .service-grid {
+    grid-template-columns: 3fr 2fr;
+    align-items: center;
+  }
+  @media (max-width: 992px) {
+    .service-grid { grid-template-columns: 1fr; }
+    .page-header h1 { font-size: 2.4rem; }
+  }
+  .service-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: var(--shadow-lg);
+  }
+  .service-content p,
+  .loc-text p,
+  .loc-body,
+  .snapshot,
+  .card-text,
+  .faq-item p,
+  .conclusion-section p {
+    text-align: justify;
+    overflow-wrap: break-word;
+  }
+  .snapshot {
+    border-left: 4px solid var(--primary);
+    padding-left: 1rem;
+    color: var(--secondary);
+    font-weight: 500;
+  }
+  .inline-link {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .alt-section {
+    background: var(--bg-gray);
+  }
+  .loc-intro {
+    max-width: 880px;
+    margin: 0 auto 2.5rem;
+    color: var(--text-gray);
+  }
+  .loc-text {
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .build-grid {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  }
+  .build-grid .card-content {
+    padding: 1.75rem;
+  }
+  .build-grid .card-title {
+    border-top: 3px solid var(--primary);
+    padding-top: 1rem;
+  }
+  .build-grid .card-text {
+    margin-bottom: 0;
+    color: var(--text-gray);
+  }
+  .faq-list {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    gap: 1.25rem;
+  }
+  .faq-item {
+    background: var(--bg-main);
+    border-radius: 8px;
+    box-shadow: var(--shadow-sm);
+    padding: 1.5rem 1.75rem;
+    border-left: 4px solid var(--primary);
+  }
+  .faq-item h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.6rem;
+  }
+  .faq-item p {
+    color: var(--text-gray);
+  }
+  .cta-banner {
+    background: var(--secondary);
+    color: var(--text-light);
+    text-align: center;
+    padding: 4rem 0;
+  }
+  .cta-banner h2 {
+    color: var(--text-light);
+    font-size: 2.2rem;
+    margin-bottom: 1rem;
+  }
+  .cta-banner p {
+    color: #cbd5e1;
+    max-width: 700px;
+    margin: 0 auto 1.75rem;
+  }
+  .cta-banner .phone {
+    margin-top: 1.25rem;
+    color: var(--accent);
+    font-weight: 600;
+  }
+  .area-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    justify-content: center;
+    margin-top: 1.5rem;
+  }
+  .area-links a {
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--bg-gray);
+    background: var(--bg-main);
+    border-radius: 999px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--secondary);
+    box-shadow: var(--shadow-sm);
+  }
+  .area-links a:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+  }
+  .nearby {
+    margin-top: 2rem;
+    text-align: center;
+    color: var(--text-gray);
+  }
+  .nearby p {
+    text-align: center;
+  }
+  .nearby .area-links {
+    margin-top: 0.75rem;
+  }
+
+  @media (max-width: 768px) {
+    .page-header { padding: 4.5rem 0 3.5rem; }
+    .page-header h1 { font-size: 1.95rem; line-height: 1.25; }
+    .cta-banner { padding: 3rem 0; }
+    .cta-banner h2 { font-size: 1.65rem; }
+  }
+  @media (max-width: 640px) {
+    .page-header h1 { font-size: 1.65rem; }
+    .build-grid { grid-template-columns: 1fr; }
+    .faq-item { padding: 1.25rem; }
+    .faq-item h3 { font-size: 1.05rem; }
+    .area-links { gap: 0.5rem; }
+    .area-links a { padding: 0.48rem 0.9rem; font-size: 0.85rem; }
+  }
+  @media (max-width: 480px) {
+    .service-content .btn,
+    .cta-banner .btn {
+      width: 100%;
+    }
+  }
+</style>
